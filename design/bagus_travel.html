@@ -7,7 +7,7 @@
   <meta name="description" content="Private journeys by Bagus Travel. Villas, boutique hotels and private guides across Indonesia. Every price is checked live when you ask for it.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     /* Ortasys S4 storefront · Bagus Travel brand tokens (design/bagus_travel_design.md) */
@@ -42,6 +42,7 @@
     };
   </script>
   <style>
+    html input::placeholder, html textarea::placeholder { color: #6b7280; opacity: 1; }
     :root { color-scheme: light; }
     body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
     .tnum { font-variant-numeric: tabular-nums; font-feature-settings: 'tnum' on; }
@@ -72,7 +73,7 @@
   <header class="sticky top-0 z-40 bg-canvas/95 border-b border-line">
     <div class="max-w-container mx-auto px-5 lg:px-6 h-[72px] flex items-center justify-between gap-6">
       <a href="#home" class="flex items-center gap-3 shrink-0" aria-label="Bagus Travel, home">
-        <span class="grid place-items-center w-10 h-10 rounded-md bg-primary text-white font-display text-xl font-bold leading-none">B</span>
+        <span class="grid place-items-center w-10 h-10 rounded-md bg-primary text-white font-display text-xl font-medium leading-none">B</span>
         <span class="font-display text-[22px] font-semibold tracking-tight">Bagus Travel</span>
       </a>
 
@@ -81,9 +82,9 @@
         <a href="#tours" class="px-3 py-2 rounded-md text-secondary hover:text-ink hover:bg-surface-muted transition-colors">Tours</a>
         <a href="#things-to-do" class="px-3 py-2 rounded-md text-secondary hover:text-ink hover:bg-surface-muted transition-colors">Things to do</a>
         <a href="#hotels" class="px-3 py-2 rounded-md text-secondary hover:text-ink hover:bg-surface-muted transition-colors">Hotels</a>
-        <button type="button" data-open-trip class="ml-3 inline-flex items-center gap-2 h-10 px-5 rounded-full bg-tertiary text-white hover:bg-tertiary-hover active:scale-[.98] transition">
+        <button type="button" data-open-trip class="ml-3 inline-flex items-center gap-2 h-10 px-5 rounded-lg bg-tertiary text-white hover:bg-tertiary-hover active:scale-[.98] transition">
           Build your trip
-          <span data-trip-count class="tnum font-mono text-[12px] bg-white/20 rounded-full min-w-[22px] h-[22px] grid place-items-center px-1.5">0</span>
+          <span data-trip-count class="tnum font-mono text-[12px] bg-white/20 rounded-lg min-w-[22px] h-[22px] grid place-items-center px-1.5">0</span>
         </button>
       </nav>
 
@@ -97,7 +98,7 @@
         <a href="#tours" class="py-3 text-secondary">Tours</a>
         <a href="#things-to-do" class="py-3 text-secondary">Things to do</a>
         <a href="#hotels" class="py-3 text-secondary">Hotels</a>
-        <button type="button" data-open-trip class="my-2 h-12 rounded-full bg-tertiary text-white">Build your trip · <span data-trip-count class="tnum">0</span></button>
+        <button type="button" data-open-trip class="my-2 h-12 rounded-lg bg-tertiary text-white">Build your trip · <span data-trip-count class="tnum">0</span></button>
       </div>
     </nav>
   </header>
@@ -109,7 +110,7 @@
            onerror="this.remove()">
       <div class="absolute inset-0 bg-gradient-to-r from-[#0b1d22]/80 via-[#0b1d22]/45 to-transparent" aria-hidden="true"></div>
       <div class="relative max-w-container mx-auto px-5 lg:px-6 h-full flex flex-col justify-center pb-16">
-        <h1 id="heroTitle" class="font-display text-white text-[40px] leading-[1.1] md:text-[56px] md:leading-[1.08] font-bold tracking-[-0.02em] max-w-[620px] reveal">Private journeys by Bagus Travel</h1>
+        <h1 id="heroTitle" class="font-display text-white text-[40px] leading-[1.1] md:text-[56px] md:leading-[1.08] font-medium tracking-[-0.02em] max-w-[620px] reveal">Private journeys by Bagus Travel</h1>
         <p class="mt-6 text-white/90 text-[18px] leading-[1.65] max-w-[520px] reveal">Villas, boutique hotels and private guides across Indonesia, put together by people who plan every day of the trip with you.</p>
         <p class="mt-8 text-white/85 text-[14px] reveal">Pura Tanah Lot, Tabanan · Bali</p>
       </div>
@@ -121,9 +122,9 @@
         <form id="searchForm" class="bg-surface rounded-lg shadow-float border border-line p-6" novalidate>
           <div class="flex flex-wrap items-center justify-between gap-4">
             <h2 id="searchTitle" class="font-display text-[24px] font-semibold tracking-[-0.01em]">Plan your stay</h2>
-            <div class="inline-flex p-1 rounded-full bg-surface-muted" role="tablist" aria-label="What are you looking for">
-              <button type="button" role="tab" data-mode="hotels" aria-selected="true" class="mode-tab h-10 px-5 rounded-full text-[14px] font-semibold transition-colors">Hotels</button>
-              <button type="button" role="tab" data-mode="activities" aria-selected="false" class="mode-tab h-10 px-5 rounded-full text-[14px] font-semibold transition-colors">Activities</button>
+            <div class="inline-flex p-1 rounded-lg bg-surface-muted" role="tablist" aria-label="What are you looking for">
+              <button type="button" role="tab" data-mode="hotels" aria-selected="true" class="mode-tab h-10 px-5 rounded-lg text-[14px] font-semibold transition-colors">Hotels</button>
+              <button type="button" role="tab" data-mode="activities" aria-selected="false" class="mode-tab h-10 px-5 rounded-lg text-[14px] font-semibold transition-colors">Activities</button>
             </div>
           </div>
 
@@ -182,13 +183,13 @@
 
           <div class="mt-5 pt-5 border-t border-line flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div class="flex items-start gap-3">
-              <span class="relative mt-1.5 flex h-2.5 w-2.5" aria-hidden="true"><span class="absolute inline-flex h-full w-full rounded-full bg-success opacity-60 animate-ping motion-reduce:animate-none"></span><span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-success"></span></span>
+              <span class="relative mt-1.5 flex h-2.5 w-2.5" aria-hidden="true"><span class="absolute inline-flex h-full w-full rounded-lg bg-success opacity-60 hidden motion-reduce:animate-none"></span><span class="relative inline-flex h-2.5 w-2.5 rounded-lg bg-success"></span></span>
               <div>
                 <p class="text-[14px] font-semibold">Every price is checked live when you ask for it</p>
                 <p id="summary" class="tnum font-mono text-[13px] text-secondary mt-0.5" aria-live="polite">Choose your dates to see prices</p>
               </div>
             </div>
-            <button id="checkBtn" type="submit" class="h-12 px-7 rounded-md bg-tertiary text-white text-[14px] font-semibold tracking-[0.02em] hover:bg-tertiary-hover active:scale-[.98] transition disabled:opacity-70 disabled:cursor-wait inline-flex items-center justify-center gap-2">
+            <button id="checkBtn" type="submit" class="h-12 px-7 rounded-md bg-tertiary text-white text-[14px] font-semibold hover:bg-tertiary-hover active:scale-[.98] transition disabled:opacity-70 disabled:cursor-wait inline-flex items-center justify-center gap-2">
               <span data-btn-label>Check live price</span>
             </button>
           </div>
@@ -203,7 +204,7 @@
           <h2 id="resultsTitle" class="font-display text-[32px] md:text-[36px] font-semibold leading-[1.18] tracking-[-0.015em]">Curated stays</h2>
           <p id="resultsNote" class="mt-3 text-[16px] text-secondary max-w-[560px]">Houses and hotels we have stayed in ourselves. Prices appear once you pick dates.</p>
         </div>
-        <span class="self-start md:self-auto inline-flex items-center gap-2 rounded-full bg-surface-muted px-3 py-1.5 text-[12px] font-semibold text-secondary">Illustrative sample data</span>
+        <span class="self-start md:self-auto inline-flex items-center gap-2 rounded-lg bg-surface-muted px-3 py-1.5 text-[12px] font-semibold text-secondary">Illustrative sample data</span>
       </div>
       <div id="results" class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </section>
@@ -322,7 +323,7 @@
   <footer class="border-t border-line bg-surface-muted">
     <div class="max-w-container mx-auto px-5 lg:px-6 py-14">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
-        <p class="font-display text-[44px] md:text-[64px] font-bold tracking-[-0.02em] leading-none">Bagus Travel</p>
+        <p class="font-display text-[44px] md:text-[64px] font-medium tracking-[-0.02em] leading-none">Bagus Travel</p>
         <nav class="flex gap-6 text-[14px] font-semibold text-secondary" aria-label="Footer">
           <a href="#about" class="hover:text-ink">About us</a>
           <a href="#contact" class="hover:text-ink">Contact</a>
@@ -456,7 +457,7 @@
 
     /* ---------- render: results ---------- */
     function priceBlock(total, sub) {
-      if (state.checking) return `<div class="h-12 w-40 rounded-sm bg-surface-muted animate-pulse motion-reduce:animate-none" aria-hidden="true"></div>`;
+      if (state.checking) return `<div class="h-12 w-40 rounded-sm bg-surface-muted motion-reduce:animate-none" aria-hidden="true"></div>`;
       if (!state.priced) return `<p class="text-[14px] text-secondary">Price shown after you check your dates</p>`;
       return `<p class="tnum font-mono text-[22px] font-semibold text-ink">${idr.format(total)}</p><p class="tnum font-mono text-[13px] text-secondary mt-0.5">${sub}</p>`;
     }
@@ -483,10 +484,10 @@
           ? `<p class="text-[14px] text-secondary">${it.room} · ${it.meal}</p><p class="text-[13px] text-secondary mt-1">${it.policy}</p>`
           : `<p class="text-[14px] text-secondary">${it.duration}</p>`;
         return `
-        <article class="group bg-surface border border-line rounded-lg shadow-card overflow-hidden flex flex-col ${big ? 'md:col-span-2 lg:row-span-1' : ''} transition hover:-translate-y-0.5 hover:shadow-float">
+        <article class="group bg-surface border border-line rounded-lg shadow-card overflow-hidden flex flex-col ${big ? 'md:col-span-2 lg:row-span-1' : ''} transition hover:shadow-float">
           <div class="relative ${big ? 'aspect-[16/9]' : 'aspect-[4/3]'} overflow-hidden bg-surface-muted">
-            <img src="${it.img}" alt="${it.alt}" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.04]">
-            ${isHotels ? `<span class="absolute top-3 left-3 bg-surface/95 text-ink rounded-full px-3 py-1 text-[12px] font-semibold" aria-label="${it.stars} star hotel">${'★'.repeat(it.stars)}</span>` : ''}
+            <img src="${it.img}" alt="${it.alt}" loading="lazy" class="w-full h-full object-cover transition-transform duration-700">
+            ${isHotels ? `<span class="absolute top-3 left-3 bg-surface/95 text-ink rounded-lg px-3 py-1 text-[12px] font-semibold" aria-label="${it.stars} star hotel">${'★'.repeat(it.stars)}</span>` : ''}
           </div>
           <div class="p-6 flex flex-col gap-3 flex-1">
             <div>

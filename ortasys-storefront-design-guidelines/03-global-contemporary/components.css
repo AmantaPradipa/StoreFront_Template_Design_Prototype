@@ -84,7 +84,7 @@
 .ui-select-option:is([aria-selected="true"], [aria-pressed="true"]) {
   background: var(--primary);
   color: var(--onPrimary);
-  font-weight: 700;
+  font-weight: 600;
 }
 .ui-select-trigger:focus-visible,
 .ui-select-option:focus-visible {

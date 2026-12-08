@@ -5,12 +5,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Zelatan · Overseas Holiday Solutions</title>
-  <meta name="description" content="Zelatan — Premier nature luxury and overseas adventure holiday solutions. Curated safari, alpine chalets, river rafting, and seamless ticket ordering powered by Ortasys distribution engine." />
+  <meta name="description" content="Zelatan — Premier nature luxury and overseas adventure holiday solutions. safari, alpine chalets, river rafting, and seamless ticket ordering powered by Ortasys distribution engine." />
 
   <!-- Google Fonts: Plus Jakarta Sans & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS v4 CDN -->
   <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
@@ -50,7 +50,7 @@
     }
     ::-webkit-scrollbar-thumb {
       background: #CBD5E1;
-      border-radius: 9999px;
+      border-radius: 10px;
     }
     ::-webkit-scrollbar-track {
       background: transparent;
@@ -74,7 +74,7 @@
            src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=2000&q=85"
            onerror="this.src='../../assets/khatulistiwa_explorer/rinjani-trail.jpg'"
            alt="Misty Alpine Conifer Forest with wooden chalet nestled in green valley"
-           class="w-full h-full object-cover object-center scale-105 transition-all duration-1000 ease-out" />
+           class="w-full h-full object-cover object-center scale-105 transition-colors duration-1000 ease-out" />
       <!-- Subtle top and bottom dark gradients for contrast -->
       <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/25 to-black/80 pointer-events-none"></div>
     </div>
@@ -83,7 +83,7 @@
     <header class="relative z-30 w-full pt-6 px-6 sm:px-12 lg:px-20">
       <div class="max-w-7xl mx-auto h-20 flex items-center justify-between gap-6">
         <!-- Left: Wordmark "ZELATAN" -->
-        <a href="#hero-section" class="font-display font-extrabold text-2xl tracking-wider text-white hover:opacity-90 transition cursor-pointer" aria-label="Zelatan Home">
+        <a href="#hero-section" class="font-display font-medium text-2xl text-white hover:opacity-90 transition cursor-pointer" aria-label="Zelatan Home">
           ZELATAN
         </a>
 
@@ -100,9 +100,9 @@
         <div class="flex items-center gap-3 sm:gap-4">
           <!-- Currency Toggle Pill ($ USD ↔ Rp IDR) -->
           <button type="button" id="currencyToggleBtn" onclick="toggleCurrency()"
-                  class="flex items-center gap-1.5 bg-black/35 hover:bg-black/50 backdrop-blur-md px-3 py-1.5 rounded-full text-xs font-semibold text-white border border-white/20 transition active:scale-95 cursor-pointer"
+                  class="flex items-center gap-1.5 bg-black/35 hover:bg-black/50 backdrop-blur-md px-3 py-1.5 rounded-lg text-xs font-semibold text-white border border-white/20 transition active:scale-[0.98] cursor-pointer"
                   title="Toggle Currency (USD / IDR)">
-            <span id="currSymbol" class="font-mono text-emerald-300 font-bold">$ USD</span>
+            <span id="currSymbol" class="font-mono text-emerald-300 font-medium">$ USD</span>
             <span class="text-white/40">▾</span>
           </button>
 
@@ -112,7 +112,7 @@
               Sign In
             </button>
             <button type="button" onclick="openAuthModal('register')"
-                    class="bg-white hover:bg-slate-100 active:scale-95 text-zinc-900 px-5 py-2 rounded-full text-xs font-bold shadow-md transition cursor-pointer">
+                    class="bg-white hover:bg-slate-100 active:scale-[0.98] text-zinc-900 px-5 py-2 rounded-lg text-xs font-medium shadow-md transition cursor-pointer">
               Register Now
             </button>
           </div>
@@ -120,15 +120,15 @@
           <!-- Logged-in Profile State (Active after login simulation) -->
           <div id="authUserProfile" class="hidden relative">
             <button type="button" onclick="toggleUserDropdown(event)"
-                    class="flex items-center gap-2 bg-white/20 hover:bg-white/30 backdrop-blur-md pl-1.5 pr-3 py-1 rounded-full border border-white/30 text-xs font-bold text-white transition cursor-pointer">
-              <span class="w-6 h-6 rounded-full bg-[#273303] text-white flex items-center justify-center text-[10px] font-bold">AR</span>
+                    class="flex items-center gap-2 bg-white/20 hover:bg-white/30 backdrop-blur-md pl-1.5 pr-3 py-1 rounded-lg border border-white/30 text-xs font-medium text-white transition cursor-pointer">
+              <span class="w-6 h-6 rounded-full bg-[#273303] text-white flex items-center justify-center text-xs font-medium">AR</span>
               <span id="navUserName">Alex Rivera</span>
               <span class="text-white/60">▾</span>
             </button>
             <div id="userDropdownMenu" class="hidden absolute right-0 mt-2 w-52 bg-white rounded-2xl shadow-2xl border border-slate-200 text-zinc-900 py-2 z-50 text-xs">
               <div class="px-4 py-2 border-b border-slate-100">
-                <p class="font-bold text-zinc-900">Alex Rivera</p>
-                <p class="text-[11px] text-slate-400">alex@zelatan.travel</p>
+                <p class="font-medium text-zinc-900">Alex Rivera</p>
+                <p class="text-xs text-slate-600">alex@zelatan.travel</p>
               </div>
               <a href="#popular-tours-section" onclick="toggleUserDropdown(event)" class="block px-4 py-2 hover:bg-slate-50 text-slate-700">My Booked Expeditions (1)</a>
               <a href="#ticket-process-section" onclick="toggleUserDropdown(event)" class="block px-4 py-2 hover:bg-slate-50 text-slate-700">Ticket Vouchers</a>
@@ -147,8 +147,8 @@
       </div>
 
       <!-- Mobile Navigation Drawer -->
-      <div id="mobileDrawer" class="hidden md:hidden fixed inset-x-4 top-24 bg-white/95 backdrop-blur-xl rounded-3xl p-6 shadow-2xl border border-slate-200 text-zinc-900 z-50 space-y-4">
-        <nav class="flex flex-col space-y-3 font-display font-bold text-sm">
+      <div id="mobileDrawer" class="hidden md:hidden fixed inset-x-4 top-24 bg-white/95 backdrop-blur-xl rounded-2xl p-6 shadow-2xl border border-slate-200 text-zinc-900 z-50 space-y-4">
+        <nav class="flex flex-col space-y-3 font-display font-medium text-sm">
           <a href="#hero-section" onclick="toggleMobileMenu()" class="py-2 border-b border-slate-100">Home</a>
           <a href="#beautiful-places-section" onclick="toggleMobileMenu()" class="py-2 border-b border-slate-100">Destinations</a>
           <a href="#tailored-destinations-section" onclick="toggleMobileMenu()" class="py-2 border-b border-slate-100">About</a>
@@ -156,8 +156,8 @@
           <a href="#ticket-process-section" onclick="toggleMobileMenu()" class="py-2 border-b border-slate-100">How It Works</a>
         </nav>
         <div class="pt-2 flex items-center justify-between">
-          <button type="button" onclick="openAuthModal('signin'); toggleMobileMenu();" class="font-bold text-xs">Sign In</button>
-          <button type="button" onclick="openAuthModal('register'); toggleMobileMenu();" class="bg-[#273303] text-white px-5 py-2 rounded-full text-xs font-bold">Register Now</button>
+          <button type="button" onclick="openAuthModal('signin'); toggleMobileMenu();" class="font-medium text-xs">Sign In</button>
+          <button type="button" onclick="openAuthModal('register'); toggleMobileMenu();" class="bg-[#273303] text-white px-5 py-2 rounded-lg text-xs font-medium">Register Now</button>
         </div>
       </div>
     </header>
@@ -165,22 +165,22 @@
     <!-- Hero Center / Left-Aligned Copywriting (DESIGN.md §4.1) -->
     <div class="relative z-10 w-full max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 my-auto py-10 sm:py-14">
       <div class="max-w-2xl">
-        <h1 class="font-display text-5xl sm:text-7xl lg:text-8xl font-extrabold text-white tracking-tight leading-[1.05]">
+        <h1 class="font-display text-5xl sm:text-7xl lg:text-8xl font-medium text-white tracking-tight leading-[1.05]">
           Overseas<br />
           Holiday<br />
           Solutions.
         </h1>
         <p class="text-white/85 text-sm sm:text-base mt-4 max-w-md leading-relaxed font-normal">
-          Curated eco-adventure luxury expeditions across Alpine valleys, hidden rainforest waterfalls, and untamed coastlines worldwide.
+          Eco-adventure expeditions across alpine valleys, rainforest waterfalls and coastlines.
         </p>
 
         <div class="mt-6 flex flex-wrap items-center gap-4">
           <a href="#beautiful-places-section"
-             class="bg-white hover:bg-slate-100 active:scale-95 text-zinc-900 font-display font-bold text-xs sm:text-sm px-7 py-3 rounded-full shadow-xl transition inline-block">
+             class="bg-white hover:bg-slate-100 active:scale-[0.98] text-zinc-900 font-display font-medium text-xs sm:text-sm px-7 py-3 rounded-lg shadow-xl transition inline-block">
             Explore Now
           </a>
           <button type="button" onclick="openCustomPlanModal()"
-                  class="bg-black/30 hover:bg-black/50 backdrop-blur-md border border-white/25 text-white font-display font-bold text-xs sm:text-sm px-6 py-3 rounded-full transition cursor-pointer">
+                  class="bg-black/30 hover:bg-black/50 backdrop-blur-md border border-white/25 text-white font-display font-medium text-xs sm:text-sm px-6 py-3 rounded-lg transition cursor-pointer">
             Custom Trip Request
           </button>
         </div>
@@ -191,24 +191,24 @@
     <div class="relative z-20 w-full max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 pb-16 sm:pb-20">
       <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <!-- Kiri Bawah: Social Proof Pill Badge -->
-        <div class="bg-black/40 backdrop-blur-md border border-white/20 text-white text-xs px-4 py-2.5 rounded-full flex items-center gap-3 shadow-lg">
+        <div class="bg-black/40 backdrop-blur-md border border-white/20 text-white text-xs px-4 py-2.5 rounded-lg flex items-center gap-3 shadow-lg">
           <div class="flex -space-x-2">
-            <span class="w-6 h-6 rounded-full bg-emerald-500 text-white text-[9px] font-bold flex items-center justify-center border border-white/40">JL</span>
-            <span class="w-6 h-6 rounded-full bg-amber-500 text-white text-[9px] font-bold flex items-center justify-center border border-white/40">MT</span>
-            <span class="w-6 h-6 rounded-full bg-sky-500 text-white text-[9px] font-bold flex items-center justify-center border border-white/40">RK</span>
+            <span class="w-6 h-6 rounded-full bg-emerald-500 text-white text-xs font-medium flex items-center justify-center border border-white/40">JL</span>
+            <span class="w-6 h-6 rounded-full bg-amber-500 text-white text-xs font-medium flex items-center justify-center border border-white/40">MT</span>
+            <span class="w-6 h-6 rounded-full bg-sky-700 text-white text-xs font-medium flex items-center justify-center border border-white/40">RK</span>
           </div>
-          <span class="font-bold text-amber-300">★ 4.9</span>
+          <span class="font-medium text-amber-300">★ 4.9</span>
           <span class="text-white/40">|</span>
-          <span class="text-white/90 font-medium">10k+ Travelers Satisfied</span>
+          <span class="text-white/90 font-medium">Instant confirmation on most trips</span>
         </div>
 
         <!-- Kanan Bawah: Kapsul Filter Kategori Wisata Alam -->
-        <div class="bg-white/20 backdrop-blur-md border border-white/30 text-white text-xs px-4 py-2 rounded-full flex items-center gap-3 font-semibold shadow-lg overflow-x-auto">
-          <button type="button" onclick="filterCatalogByTag('Nature')" class="hero-cat-btn hover:text-emerald-300 transition cursor-pointer">🌲 Nature</button>
+        <div class="bg-white/20 backdrop-blur-md border border-white/30 text-white text-xs px-4 py-2 rounded-lg flex items-center gap-3 font-semibold shadow-lg overflow-x-auto">
+          <button type="button" onclick="filterCatalogByTag('Nature')" class="hero-cat-btn hover:text-emerald-300 transition cursor-pointer">Nature</button>
           <span class="text-white/40">•</span>
-          <button type="button" onclick="filterCatalogByTag('Forest')" class="hero-cat-btn hover:text-emerald-300 transition cursor-pointer">🏔️ Forest</button>
+          <button type="button" onclick="filterCatalogByTag('Forest')" class="hero-cat-btn hover:text-emerald-300 transition cursor-pointer">Forest</button>
           <span class="text-white/40">•</span>
-          <button type="button" onclick="filterCatalogByTag('Safari')" class="hero-cat-btn hover:text-emerald-300 transition cursor-pointer">🏕️ Safari</button>
+          <button type="button" onclick="filterCatalogByTag('Safari')" class="hero-cat-btn hover:text-emerald-300 transition cursor-pointer">Safari</button>
         </div>
       </div>
     </div>
@@ -219,24 +219,24 @@
   <!-- FLOATING ORTASYS B2C STOREFRONT SEARCH ENGINE (BRAND COMPLIANT)           -->
   <!-- ========================================================================= -->
   <div class="relative z-30 max-w-6xl mx-auto px-4 sm:px-8 -mt-12 sm:-mt-16">
-    <div class="bg-white/98 backdrop-blur-xl rounded-3xl p-5 sm:p-6 shadow-2xl border border-white/60 text-zinc-900">
+    <div class="bg-white/98 backdrop-blur-xl rounded-2xl p-5 sm:p-6 shadow-2xl border border-white/60 text-zinc-900">
       
       <!-- Segmented Mode Header (Activities vs Chalets / Hotels per Ortasys PRD) -->
       <div class="flex items-center justify-between pb-3.5 border-b border-slate-200/80 mb-4">
         <div class="flex items-center gap-3 sm:gap-6 text-xs font-display font-semibold" role="tablist">
           <button type="button" onclick="switchSearchMode('activities')" id="tabBtnActivities"
-                  class="search-mode-pill pb-2 border-b-2 border-[#273303] text-[#273303] font-bold flex items-center gap-2 cursor-pointer transition">
-            <span class="text-sm">🏕️</span>
+                  class="search-mode-pill pb-2 border-b-2 border-[#273303] text-[#273303] font-medium flex items-center gap-2 cursor-pointer transition">
+            <span class="text-sm"><svg class="w-4 h-4 inline-block shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20L12 4l9 16z"/><path d="M12 20v-6"/></svg></span>
             <span>Activities &amp; Expeditions</span>
           </button>
           <button type="button" onclick="switchSearchMode('chalets')" id="tabBtnChalets"
-                  class="search-mode-pill pb-2 border-b-2 border-transparent text-slate-400 hover:text-zinc-900 flex items-center gap-2 cursor-pointer transition">
-            <span class="text-sm">🏡</span>
+                  class="search-mode-pill pb-2 border-b-2 border-transparent text-slate-600 hover:text-zinc-900 flex items-center gap-2 cursor-pointer transition">
+            <span class="text-sm"><svg class="w-4 h-4 inline-block shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg></span>
             <span>Alpine Chalets &amp; Lodges</span>
           </button>
         </div>
-        <div class="hidden sm:flex items-center gap-1.5 text-[11px] font-mono text-[#273303] font-bold">
-          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+        <div class="hidden sm:flex items-center gap-1.5 text-xs font-mono text-[#273303] font-medium">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
           <span>Multi-Supplier Live Engine (RateHawk / ETG)</span>
         </div>
       </div>
@@ -246,75 +246,75 @@
         
         <!-- Col 1: Destination / Sanctuary with Custom Quick-Pick Popover -->
         <div class="lg:col-span-3 relative px-3 py-1.5 border border-slate-200 rounded-2xl bg-slate-50/70 focus-within:bg-white focus-within:border-[#273303] transition">
-          <label for="searchDestInput" class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 font-sans cursor-pointer">Destination</label>
+          <label for="searchDestInput" class="block text-xs font-medium text-slate-600 font-sans cursor-pointer">Destination</label>
           <div class="flex items-center gap-2 mt-0.5">
             <svg class="w-4 h-4 text-[#273303] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
             <input id="searchDestInput" type="text" placeholder="Where to explore?" autocomplete="off"
                    onclick="openDestPopover(event)" onfocus="openDestPopover(event)" oninput="filterDestSuggestions(this.value)"
-                   class="w-full text-xs sm:text-sm font-bold text-zinc-900 bg-transparent focus:outline-none placeholder:text-slate-400" />
-            <button type="button" id="clearDestBtn" onclick="clearDestInput()" class="hidden text-slate-400 hover:text-zinc-900 text-xs p-1 cursor-pointer" title="Clear destination">✕</button>
+                   class="w-full text-xs sm:text-sm font-medium text-zinc-900 bg-transparent focus:outline-none placeholder:text-slate-600" />
+            <button type="button" id="clearDestBtn" onclick="clearDestInput()" class="hidden text-slate-600 hover:text-zinc-900 text-xs p-1 cursor-pointer" title="Clear destination">✕</button>
           </div>
 
           <!-- Quick-Pick Dropdown Popover (Deep Olive Green accents) -->
-          <div id="destQuickPickPopover" class="hidden absolute left-0 right-0 sm:-right-24 top-full mt-2 bg-white rounded-3xl shadow-2xl border border-slate-200 p-4 z-50 text-xs max-h-80 overflow-y-auto">
+          <div id="destQuickPickPopover" class="hidden absolute left-0 right-0 sm:-right-24 top-full mt-2 bg-white rounded-2xl shadow-2xl border border-slate-200 p-4 z-50 text-xs max-h-80 overflow-y-auto">
             <div class="flex items-center justify-between pb-2 mb-2 border-b border-slate-100">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Curated Eco-Sanctuaries</span>
-              <span class="text-[10px] font-mono text-[#273303] font-bold">Live Availability</span>
+              <span class="text-xs font-medium text-slate-600">Eco-sanctuaries</span>
+              <span class="text-xs font-mono text-[#273303] font-medium">Live Availability</span>
             </div>
             <div id="destSuggestionsList" class="space-y-1.5">
               <div onclick="selectDestination('Cameron Highlands, Tea Plantation')" class="dest-item p-2.5 hover:bg-[#273303]/5 border border-transparent hover:border-[#273303]/30 rounded-2xl cursor-pointer flex items-center justify-between transition">
                 <div class="flex items-center gap-2.5">
-                  <span class="w-8 h-8 rounded-xl bg-emerald-50 text-[#273303] font-bold text-xs flex items-center justify-center shrink-0 border border-emerald-200">🌲</span>
+                  <span class="w-8 h-8 rounded-xl bg-emerald-50 text-[#273303] font-medium text-xs flex items-center justify-center shrink-0 border border-emerald-200"><svg class="w-4 h-4 inline-block shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-6"/><path d="M12 3l5 7h-3l4 6H6l4-6H7z"/></svg></span>
                   <div>
-                    <span class="font-display font-bold text-zinc-900 block text-xs">Cameron Highlands</span>
-                    <span class="text-[11px] text-slate-400">Tea Plantation Safari · 4x4 Trail</span>
+                    <span class="font-display font-medium text-zinc-900 block text-xs">Cameron Highlands</span>
+                    <span class="text-xs text-slate-600">Tea Plantation Safari · 4x4 Trail</span>
                   </div>
                 </div>
-                <span class="text-[10px] font-mono bg-emerald-50 text-[#273303] px-2 py-0.5 rounded-full font-bold">4 slots left</span>
+                <span class="text-xs font-mono bg-emerald-50 text-[#273303] px-2 py-0.5 rounded-lg font-medium">4 slots left</span>
               </div>
 
               <div onclick="selectDestination('Jungle Rapids, Emerald River')" class="dest-item p-2.5 hover:bg-[#273303]/5 border border-transparent hover:border-[#273303]/30 rounded-2xl cursor-pointer flex items-center justify-between transition">
                 <div class="flex items-center gap-2.5">
-                  <span class="w-8 h-8 rounded-xl bg-sky-50 text-sky-800 font-bold text-xs flex items-center justify-center shrink-0 border border-sky-200">🌊</span>
+                  <span class="w-8 h-8 rounded-xl bg-sky-50 text-sky-800 font-medium text-xs flex items-center justify-center shrink-0 border border-sky-200"><svg class="w-4 h-4 inline-block shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c2.5 0 2.5 2 5 2s2.5-2 5-2 2.5 2 5 2 2.5-2 5-2"/><path d="M2 15c2.5 0 2.5 2 5 2s2.5-2 5-2 2.5 2 5 2 2.5-2 5-2"/></svg></span>
                   <div>
-                    <span class="font-display font-bold text-zinc-900 block text-xs">Jungle Rapids</span>
-                    <span class="text-[11px] text-slate-400">White Water River Rafting Gorge</span>
+                    <span class="font-display font-medium text-zinc-900 block text-xs">Jungle Rapids</span>
+                    <span class="text-xs text-slate-600">White Water River Rafting Gorge</span>
                   </div>
                 </div>
-                <span class="text-[10px] font-mono bg-sky-50 text-sky-700 px-2 py-0.5 rounded-full font-bold">Instant Confirm</span>
+                <span class="text-xs font-mono bg-sky-50 text-sky-700 px-2 py-0.5 rounded-lg font-medium">Instant Confirm</span>
               </div>
 
               <div onclick="selectDestination('Emerald Canyon, Secret Waterfall')" class="dest-item p-2.5 hover:bg-[#273303]/5 border border-transparent hover:border-[#273303]/30 rounded-2xl cursor-pointer flex items-center justify-between transition">
                 <div class="flex items-center gap-2.5">
-                  <span class="w-8 h-8 rounded-xl bg-teal-50 text-teal-800 font-bold text-xs flex items-center justify-center shrink-0 border border-teal-200">🏔️</span>
+                  <span class="w-8 h-8 rounded-xl bg-teal-50 text-teal-800 font-medium text-xs flex items-center justify-center shrink-0 border border-teal-200"><svg class="w-4 h-4 inline-block shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l6-11 4 6 2-3 6 8z"/></svg></span>
                   <div>
-                    <span class="font-display font-bold text-zinc-900 block text-xs">Emerald Canyon Waterfall</span>
-                    <span class="text-[11px] text-slate-400">Misty Rainforest Cliff Trek</span>
+                    <span class="font-display font-medium text-zinc-900 block text-xs">Emerald Canyon Waterfall</span>
+                    <span class="text-xs text-slate-600">Misty Rainforest Cliff Trek</span>
                   </div>
                 </div>
-                <span class="text-[10px] font-mono bg-teal-50 text-teal-700 px-2 py-0.5 rounded-full font-bold">Eco Trek</span>
+                <span class="text-xs font-mono bg-teal-50 text-teal-700 px-2 py-0.5 rounded-lg font-medium">Eco Trek</span>
               </div>
 
               <div onclick="selectDestination('French Alps, Chamonix Valley')" class="dest-item p-2.5 hover:bg-[#273303]/5 border border-transparent hover:border-[#273303]/30 rounded-2xl cursor-pointer flex items-center justify-between transition">
                 <div class="flex items-center gap-2.5">
-                  <span class="w-8 h-8 rounded-xl bg-indigo-50 text-indigo-800 font-bold text-xs flex items-center justify-center shrink-0 border border-indigo-200">🇫🇷</span>
+                  <span class="w-8 h-8 rounded-xl bg-indigo-50 text-indigo-800 font-medium text-xs flex items-center justify-center shrink-0 border border-indigo-200">🇫🇷</span>
                   <div>
-                    <span class="font-display font-bold text-zinc-900 block text-xs">French Alps Chamonix</span>
-                    <span class="text-[11px] text-slate-400">Alpine Conifer Chalet &amp; Glacial Trail</span>
+                    <span class="font-display font-medium text-zinc-900 block text-xs">French Alps Chamonix</span>
+                    <span class="text-xs text-slate-600">Alpine Conifer Chalet &amp; Glacial Trail</span>
                   </div>
                 </div>
-                <span class="text-[10px] font-mono bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded-full font-bold">Exclusive</span>
+                <span class="text-xs font-mono bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded-lg font-medium">Exclusive</span>
               </div>
 
               <div onclick="selectDestination('Komodo & Flores, Karst Island')" class="dest-item p-2.5 hover:bg-[#273303]/5 border border-transparent hover:border-[#273303]/30 rounded-2xl cursor-pointer flex items-center justify-between transition">
                 <div class="flex items-center gap-2.5">
-                  <span class="w-8 h-8 rounded-xl bg-rose-50 text-rose-800 font-bold text-xs flex items-center justify-center shrink-0 border border-rose-200">🇮🇩</span>
+                  <span class="w-8 h-8 rounded-xl bg-rose-50 text-rose-800 font-medium text-xs flex items-center justify-center shrink-0 border border-rose-200">🇮🇩</span>
                   <div>
-                    <span class="font-display font-bold text-zinc-900 block text-xs">Komodo &amp; Flores Islands</span>
-                    <span class="text-[11px] text-slate-400">Turquoise Lagoon &amp; Karst Safari</span>
+                    <span class="font-display font-medium text-zinc-900 block text-xs">Komodo &amp; Flores Islands</span>
+                    <span class="text-xs text-slate-600">Turquoise Lagoon &amp; Karst Safari</span>
                   </div>
                 </div>
-                <span class="text-[10px] font-mono bg-rose-50 text-rose-700 px-2 py-0.5 rounded-full font-bold">Best Value</span>
+                <span class="text-xs font-mono bg-rose-50 text-rose-700 px-2 py-0.5 rounded-lg font-medium">Budget pick</span>
               </div>
             </div>
           </div>
@@ -323,40 +323,40 @@
         <!-- Col 2: Custom Date Range Picker (Check-in & Check-out) -->
         <div class="lg:col-span-3 relative px-3 py-1.5 border border-slate-200 rounded-2xl bg-slate-50/70 focus-within:bg-white focus-within:border-[#273303] transition">
           <div class="flex items-center justify-between cursor-pointer" onclick="toggleCalendarPopover(event)">
-            <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 font-sans">Dates &amp; Duration</span>
-            <span id="durationBadge" class="text-[10px] font-mono text-[#273303] font-bold bg-[#273303]/10 px-2 py-0.5 rounded-full">7 Nights</span>
+            <span class="block text-xs font-medium text-slate-600 font-sans">Dates &amp; Duration</span>
+            <span id="durationBadge" class="text-xs font-mono text-[#273303] font-medium bg-[#273303]/10 px-2 py-0.5 rounded-lg">7 Nights</span>
           </div>
           <button type="button" id="datePickerBtn" onclick="toggleCalendarPopover(event)" class="w-full text-left mt-0.5 flex items-center justify-between cursor-pointer focus:outline-none">
             <div class="flex items-center gap-2">
               <svg class="w-4 h-4 text-[#273303] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-              <span id="dateRangeSummaryText" class="text-xs sm:text-sm font-bold text-zinc-900 truncate">13 Nov – 20 Nov 2026</span>
+              <span id="dateRangeSummaryText" class="text-xs sm:text-sm font-medium text-zinc-900 truncate">13 Nov – 20 Nov 2026</span>
             </div>
-            <svg id="calChevron" class="w-3.5 h-3.5 text-slate-400 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            <svg id="calChevron" class="w-3.5 h-3.5 text-slate-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </button>
 
           <!-- Custom Calendar Popover (Deep Olive Green styling) -->
-          <div id="calendarPopover" class="hidden absolute left-0 sm:-left-8 top-full mt-2 w-80 bg-white rounded-3xl shadow-2xl border border-slate-200 p-4 z-50 text-xs space-y-3">
+          <div id="calendarPopover" class="hidden absolute left-0 sm:-left-8 top-full mt-2 w-80 bg-white rounded-2xl shadow-2xl border border-slate-200 p-4 z-50 text-xs space-y-3">
             <div class="flex items-center gap-1.5 pb-2 border-b border-slate-100 overflow-x-auto">
-              <button type="button" onclick="applyDatePreset(3)" class="preset-btn px-2.5 py-1 rounded-full bg-slate-100 hover:bg-[#273303]/10 hover:text-[#273303] text-[10px] font-bold transition cursor-pointer">Weekend (3D2N)</button>
-              <button type="button" onclick="applyDatePreset(7)" class="preset-btn px-2.5 py-1 rounded-full bg-[#273303]/15 text-[#273303] text-[10px] font-bold transition cursor-pointer">1 Week (7N)</button>
-              <button type="button" onclick="applyDatePreset(14)" class="preset-btn px-2.5 py-1 rounded-full bg-slate-100 hover:bg-[#273303]/10 hover:text-[#273303] text-[10px] font-bold transition cursor-pointer">2 Weeks (14N)</button>
+              <button type="button" onclick="applyDatePreset(3)" class="preset-btn px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-[#273303]/10 hover:text-[#273303] text-xs font-medium transition cursor-pointer">Weekend (3D2N)</button>
+              <button type="button" onclick="applyDatePreset(7)" class="preset-btn px-2.5 py-1 rounded-lg bg-[#273303]/15 text-[#273303] text-xs font-medium transition cursor-pointer">1 Week (7N)</button>
+              <button type="button" onclick="applyDatePreset(14)" class="preset-btn px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-[#273303]/10 hover:text-[#273303] text-xs font-medium transition cursor-pointer">2 Weeks (14N)</button>
             </div>
 
             <div class="flex items-center justify-between px-1">
-              <button type="button" onclick="changeCalMonth(-1)" class="w-7 h-7 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold flex items-center justify-center transition cursor-pointer">‹</button>
-              <span id="calMonthTitle" class="font-display font-extrabold text-sm text-zinc-900">November 2026</span>
-              <button type="button" onclick="changeCalMonth(1)" class="w-7 h-7 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold flex items-center justify-center transition cursor-pointer">›</button>
+              <button type="button" onclick="changeCalMonth(-1)" class="w-7 h-7 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium flex items-center justify-center transition cursor-pointer">‹</button>
+              <span id="calMonthTitle" class="font-display font-medium text-sm text-zinc-900">November 2026</span>
+              <button type="button" onclick="changeCalMonth(1)" class="w-7 h-7 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium flex items-center justify-center transition cursor-pointer">›</button>
             </div>
 
-            <div class="grid grid-cols-7 text-center font-bold text-[10px] text-slate-400">
+            <div class="grid grid-cols-7 text-center font-medium text-xs text-slate-600">
               <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
             </div>
 
             <div id="calDaysGrid" class="grid grid-cols-7 text-center gap-1 text-xs font-medium"></div>
 
             <div class="flex items-center justify-between border-t border-slate-100 pt-2.5">
-              <span id="calSelectedInfo" class="text-[11px] font-mono text-slate-500">7 Nights selected</span>
-              <button type="button" onclick="closeCalendarPopover()" class="bg-[#273303] hover:bg-[#344405] text-white px-4 py-1.5 rounded-full font-bold text-xs shadow-sm transition cursor-pointer">
+              <span id="calSelectedInfo" class="text-xs font-mono text-slate-600">7 Nights selected</span>
+              <button type="button" onclick="closeCalendarPopover()" class="bg-[#273303] hover:bg-[#344405] text-white px-4 py-1.5 rounded-lg font-medium text-xs shadow-sm transition cursor-pointer">
                 Apply Dates
               </button>
             </div>
@@ -365,66 +365,66 @@
 
         <!-- Col 3: Travelers & Rooms Setup Stepper (PRD Section 6.1) -->
         <div class="lg:col-span-2 relative px-3 py-1.5 border border-slate-200 rounded-2xl bg-slate-50/70 focus-within:bg-white focus-within:border-[#273303] transition">
-          <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 font-sans cursor-pointer" onclick="toggleGuestPopover(event)">Travelers &amp; Rooms</span>
+          <span class="block text-xs font-medium text-slate-600 font-sans cursor-pointer" onclick="toggleGuestPopover(event)">Travelers &amp; Rooms</span>
           <button type="button" onclick="toggleGuestPopover(event)" class="w-full text-left mt-0.5 flex items-center justify-between cursor-pointer focus:outline-none">
-            <span id="guestSummaryText" class="text-xs sm:text-sm font-bold text-zinc-900 truncate">1 Rm · 2 Adults</span>
-            <svg id="guestChevron" class="w-3.5 h-3.5 text-slate-400 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            <span id="guestSummaryText" class="text-xs sm:text-sm font-medium text-zinc-900 truncate">1 Rm · 2 Adults</span>
+            <svg id="guestChevron" class="w-3.5 h-3.5 text-slate-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </button>
 
           <!-- Stepper Popover -->
-          <div id="guestStepperPopover" class="hidden absolute left-0 sm:right-0 sm:left-auto top-full mt-2 w-72 bg-white rounded-3xl shadow-2xl border border-slate-200 p-4 z-50 text-xs space-y-3.5">
+          <div id="guestStepperPopover" class="hidden absolute left-0 sm:right-0 sm:left-auto top-full mt-2 w-72 bg-white rounded-2xl shadow-2xl border border-slate-200 p-4 z-50 text-xs space-y-3.5">
             <div class="flex items-center justify-between pb-1 border-b border-slate-100">
-              <span class="font-bold text-zinc-900">Explorer Capacity</span>
-              <span class="text-[10px] font-mono text-[#273303] font-bold">Max 30 Guests</span>
+              <span class="font-medium text-zinc-900">Explorer Capacity</span>
+              <span class="text-xs font-mono text-[#273303] font-medium">Max 30 Guests</span>
             </div>
 
             <!-- Stepper 1: Rooms (1 to 9 per PRD) -->
             <div class="flex items-center justify-between">
               <div>
-                <p class="font-bold text-zinc-900 text-xs">Rooms</p>
-                <p class="text-[10px] text-slate-400">1 to 9 rooms</p>
+                <p class="font-medium text-zinc-900 text-xs">Rooms</p>
+                <p class="text-xs text-slate-600">1 to 9 rooms</p>
               </div>
               <div class="flex items-center gap-2">
-                <button type="button" onclick="stepGuest('rooms', -1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-[#273303] hover:text-white font-bold text-xs flex items-center justify-center transition cursor-pointer">−</button>
-                <span id="valRooms" class="font-mono font-bold w-5 text-center text-zinc-900">1</span>
-                <button type="button" onclick="stepGuest('rooms', 1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-[#273303] hover:text-white font-bold text-xs flex items-center justify-center transition cursor-pointer">+</button>
+                <button type="button" onclick="stepGuest('rooms', -1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-[#273303] hover:text-white font-medium text-xs flex items-center justify-center transition cursor-pointer">−</button>
+                <span id="valRooms" class="font-mono font-medium w-5 text-center text-zinc-900">1</span>
+                <button type="button" onclick="stepGuest('rooms', 1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-[#273303] hover:text-white font-medium text-xs flex items-center justify-center transition cursor-pointer">+</button>
               </div>
             </div>
 
             <!-- Stepper 2: Adults (1 to 20 per PRD) -->
             <div class="flex items-center justify-between border-t border-slate-100 pt-2">
               <div>
-                <p class="font-bold text-zinc-900 text-xs">Adults</p>
-                <p class="text-[10px] text-slate-400">Age 13+</p>
+                <p class="font-medium text-zinc-900 text-xs">Adults</p>
+                <p class="text-xs text-slate-600">Age 13+</p>
               </div>
               <div class="flex items-center gap-2">
-                <button type="button" onclick="stepGuest('adults', -1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-[#273303] hover:text-white font-bold text-xs flex items-center justify-center transition cursor-pointer">−</button>
-                <span id="valAdults" class="font-mono font-bold w-5 text-center text-zinc-900">2</span>
-                <button type="button" onclick="stepGuest('adults', 1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-[#273303] hover:text-white font-bold text-xs flex items-center justify-center transition cursor-pointer">+</button>
+                <button type="button" onclick="stepGuest('adults', -1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-[#273303] hover:text-white font-medium text-xs flex items-center justify-center transition cursor-pointer">−</button>
+                <span id="valAdults" class="font-mono font-medium w-5 text-center text-zinc-900">2</span>
+                <button type="button" onclick="stepGuest('adults', 1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-[#273303] hover:text-white font-medium text-xs flex items-center justify-center transition cursor-pointer">+</button>
               </div>
             </div>
 
             <!-- Stepper 3: Children (0 to 20 per PRD) -->
             <div class="flex items-center justify-between border-t border-slate-100 pt-2">
               <div>
-                <p class="font-bold text-zinc-900 text-xs">Children</p>
-                <p class="text-[10px] text-slate-400">Age 0 - 12</p>
+                <p class="font-medium text-zinc-900 text-xs">Children</p>
+                <p class="text-xs text-slate-600">Age 0 - 12</p>
               </div>
               <div class="flex items-center gap-2">
-                <button type="button" onclick="stepGuest('children', -1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-[#273303] hover:text-white font-bold text-xs flex items-center justify-center transition cursor-pointer">−</button>
-                <span id="valChildren" class="font-mono font-bold w-5 text-center text-zinc-900">0</span>
-                <button type="button" onclick="stepGuest('children', 1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-[#273303] hover:text-white font-bold text-xs flex items-center justify-center transition cursor-pointer">+</button>
+                <button type="button" onclick="stepGuest('children', -1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-[#273303] hover:text-white font-medium text-xs flex items-center justify-center transition cursor-pointer">−</button>
+                <span id="valChildren" class="font-mono font-medium w-5 text-center text-zinc-900">0</span>
+                <button type="button" onclick="stepGuest('children', 1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-[#273303] hover:text-white font-medium text-xs flex items-center justify-center transition cursor-pointer">+</button>
               </div>
             </div>
 
             <!-- Quick Presets -->
             <div class="flex items-center gap-1.5 pt-1">
-              <button type="button" onclick="setGuestPreset(1, 1, 0)" class="flex-1 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-[10px] font-bold text-slate-600 transition cursor-pointer">Solo</button>
-              <button type="button" onclick="setGuestPreset(1, 2, 0)" class="flex-1 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-[10px] font-bold text-slate-600 transition cursor-pointer">Couple</button>
-              <button type="button" onclick="setGuestPreset(2, 4, 1)" class="flex-1 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-[10px] font-bold text-slate-600 transition cursor-pointer">Family</button>
+              <button type="button" onclick="setGuestPreset(1, 1, 0)" class="flex-1 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-medium text-slate-600 transition cursor-pointer">Solo</button>
+              <button type="button" onclick="setGuestPreset(1, 2, 0)" class="flex-1 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-medium text-slate-600 transition cursor-pointer">Couple</button>
+              <button type="button" onclick="setGuestPreset(2, 4, 1)" class="flex-1 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-medium text-slate-600 transition cursor-pointer">Family</button>
             </div>
 
-            <button type="button" onclick="closeGuestPopover()" class="w-full bg-[#273303] hover:bg-[#344405] text-white py-2 rounded-full font-bold text-xs shadow-sm transition cursor-pointer">
+            <button type="button" onclick="closeGuestPopover()" class="w-full bg-[#273303] hover:bg-[#344405] text-white py-2 rounded-lg font-medium text-xs shadow-sm transition cursor-pointer">
               Apply Selection
             </button>
           </div>
@@ -432,41 +432,41 @@
 
         <!-- Col 4: Budget Tier Dropdown -->
         <div class="lg:col-span-2 relative px-3 py-1.5 border border-slate-200 rounded-2xl bg-slate-50/70 focus-within:bg-white focus-within:border-[#273303] transition">
-          <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 font-sans cursor-pointer" onclick="toggleBudgetPopover(event)">Budget Tier</span>
+          <span class="block text-xs font-medium text-slate-600 font-sans cursor-pointer" onclick="toggleBudgetPopover(event)">Budget Tier</span>
           <button type="button" id="budgetDropdownBtn" onclick="toggleBudgetPopover(event)" class="w-full text-left mt-0.5 flex items-center justify-between cursor-pointer focus:outline-none">
-            <span id="budgetSelectedText" class="text-xs sm:text-sm font-bold text-zinc-900 truncate">All Tiers</span>
-            <svg id="budgetChevron" class="w-3.5 h-3.5 text-slate-400 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            <span id="budgetSelectedText" class="text-xs sm:text-sm font-medium text-zinc-900 truncate">All Tiers</span>
+            <svg id="budgetChevron" class="w-3.5 h-3.5 text-slate-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </button>
 
           <!-- Budget Popover -->
-          <div id="budgetPopover" class="hidden absolute left-0 right-0 sm:-right-4 top-full mt-2 bg-white rounded-3xl shadow-2xl border border-slate-200 p-2 z-50 text-xs space-y-1">
-            <div onclick="selectBudgetOption('all', 'All Tiers')" class="budget-option-item px-3 py-2 rounded-2xl cursor-pointer flex items-center justify-between bg-[#273303]/10 text-[#273303] font-bold transition" data-val="all">
+          <div id="budgetPopover" class="hidden absolute left-0 right-0 sm:-right-4 top-full mt-2 bg-white rounded-2xl shadow-2xl border border-slate-200 p-2 z-50 text-xs space-y-1">
+            <div onclick="selectBudgetOption('all', 'All Tiers')" class="budget-option-item px-3 py-2 rounded-2xl cursor-pointer flex items-center justify-between bg-[#273303]/10 text-[#273303] font-medium transition" data-val="all">
               <div>
                 <p class="text-xs">All Price Tiers</p>
-                <p class="text-[10px] opacity-75 font-normal">Explore all curated packages</p>
+                <p class="text-xs opacity-75 font-normal">Explore all packages</p>
               </div>
-              <span class="budget-check text-[#273303] font-bold">✓</span>
+              <span class="budget-check text-[#273303] font-medium">✓</span>
             </div>
             <div onclick="selectBudgetOption('budget', '< $180 (Eco Pass)')" class="budget-option-item px-3 py-2 rounded-2xl cursor-pointer flex items-center justify-between hover:bg-slate-50 text-zinc-800 transition font-medium" data-val="budget">
               <div>
-                <p class="font-bold text-xs">&lt; $180 (Eco Pass)</p>
-                <p class="text-[10px] text-slate-400 font-normal">Day treks &amp; waterfall excursions</p>
+                <p class="font-medium text-xs">&lt; $180 (Eco Pass)</p>
+                <p class="text-xs text-slate-600 font-normal">Day treks &amp; waterfall excursions</p>
               </div>
-              <span class="budget-check hidden text-[#273303] font-bold">✓</span>
+              <span class="budget-check hidden text-[#273303] font-medium">✓</span>
             </div>
             <div onclick="selectBudgetOption('popular', '$180 - $220 (Popular)')" class="budget-option-item px-3 py-2 rounded-2xl cursor-pointer flex items-center justify-between hover:bg-slate-50 text-zinc-800 transition font-medium" data-val="popular">
               <div>
-                <p class="font-bold text-xs">$180 - $220</p>
-                <p class="text-[10px] text-slate-400 font-normal">Safari &amp; rafting adventures</p>
+                <p class="font-medium text-xs">$180 - $220</p>
+                <p class="text-xs text-slate-600 font-normal">Safari &amp; rafting adventures</p>
               </div>
-              <span class="budget-check hidden text-[#273303] font-bold">✓</span>
+              <span class="budget-check hidden text-[#273303] font-medium">✓</span>
             </div>
             <div onclick="selectBudgetOption('luxury', '> $220 (Luxury Chalet)')" class="budget-option-item px-3 py-2 rounded-2xl cursor-pointer flex items-center justify-between hover:bg-slate-50 text-zinc-800 transition font-medium" data-val="luxury">
               <div>
-                <p class="font-bold text-xs">&gt; $220 (Luxury Chalet)</p>
-                <p class="text-[10px] text-slate-400 font-normal">Alpine summits &amp; island retreats</p>
+                <p class="font-medium text-xs">&gt; $220 (Luxury Chalet)</p>
+                <p class="text-xs text-slate-600 font-normal">Alpine summits &amp; island retreats</p>
               </div>
-              <span class="budget-check hidden text-[#273303] font-bold">✓</span>
+              <span class="budget-check hidden text-[#273303] font-medium">✓</span>
             </div>
           </div>
         </div>
@@ -474,7 +474,7 @@
         <!-- Col 5: Search Tours Action Pill Button -->
         <div class="lg:col-span-2">
           <button id="heroSearchBtn" type="submit"
-                  class="w-full h-12 bg-[#273303] hover:bg-[#344405] active:scale-95 text-white font-display font-bold text-xs sm:text-sm px-5 rounded-full shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer">
+                  class="w-full h-12 bg-[#273303] hover:bg-[#344405] active:scale-[0.98] text-white font-display font-medium text-xs sm:text-sm px-5 rounded-lg shadow-lg transition-colors flex items-center justify-center gap-2 cursor-pointer">
             <span id="searchBtnIcon">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
             </span>
@@ -486,19 +486,19 @@
     </div>
 
     <!-- Ortasys System Trust & Multi-Supplier Strip (PRD §6.1 & 9.1) -->
-    <div class="flex flex-col sm:flex-row items-center justify-between gap-3 mt-3 px-3 text-[11px] text-slate-500">
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-3 mt-3 px-3 text-xs text-slate-600">
       <div class="flex items-center gap-2">
-        <span class="w-1.5 h-1.5 rounded-full bg-[#273303]"></span>
+        <span class="w-1.5 h-1.5 rounded-lg bg-[#273303]"></span>
         <span class="font-medium text-slate-600">"Every price is checked live when you ask for it"</span>
       </div>
-      <div class="flex items-center gap-3 font-mono text-[10px] text-slate-400 flex-wrap justify-center">
+      <div class="flex items-center gap-3 font-mono text-xs text-slate-600 flex-wrap justify-center">
         <span>RateHawk</span>
         <span>•</span>
         <span>MyAllocator</span>
         <span>•</span>
         <span>Cloudbeds</span>
         <span>•</span>
-        <span class="text-[#273303] font-bold">GuestPro (Coming soon)</span>
+        <span class="text-[#273303] font-medium">GuestPro (Coming soon)</span>
         <span>•</span>
         <span>DOKU / SNAP BI</span>
       </div>
@@ -513,35 +513,35 @@
     <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20">
 
       <!-- Active Search Results Feedback Banner -->
-      <div id="searchResultsBanner" class="hidden mb-10 bg-white border border-slate-200 rounded-3xl p-4 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-sm">
+      <div id="searchResultsBanner" class="hidden mb-10 bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-sm">
         <div>
           <div class="flex items-center gap-2">
-            <span class="inline-flex items-center gap-1.5 bg-[#273303]/10 text-[#273303] px-2.5 py-0.5 rounded-full text-xs font-bold font-mono">
-              <span class="w-1.5 h-1.5 rounded-full bg-[#273303] animate-ping"></span>
+            <span class="inline-flex items-center gap-1.5 bg-[#273303]/10 text-[#273303] px-2.5 py-0.5 rounded-lg text-xs font-medium font-mono">
+              <span class="w-1.5 h-1.5 rounded-lg bg-[#273303] hidden"></span>
               Live Rate Verified
             </span>
-            <span class="text-xs text-slate-500 font-medium">Checked live via Ortasys multi-supplier inventory</span>
+            <span class="text-xs text-slate-600 font-medium">Checked live via Ortasys multi-supplier inventory</span>
           </div>
-          <p id="searchResultsCount" class="font-display font-extrabold text-base sm:text-lg text-zinc-900 mt-1">
+          <p id="searchResultsCount" class="font-display font-medium text-base sm:text-lg text-zinc-900 mt-1">
             Showing all nature destinations
           </p>
         </div>
         <div class="flex items-center gap-3">
-          <span id="searchActiveTag" class="bg-slate-100 border border-slate-200 px-3 py-1 rounded-full text-xs font-bold text-zinc-800">Filter Active</span>
-          <button type="button" onclick="resetAllFilters()" class="text-xs font-bold text-[#273303] hover:underline flex items-center gap-1 cursor-pointer">
-            <span>✕ Reset Filter</span>
+          <span id="searchActiveTag" class="bg-slate-100 border border-slate-200 px-3 py-1 rounded-lg text-xs font-medium text-zinc-800">Filter Active</span>
+          <button type="button" onclick="resetAllFilters()" class="text-xs font-medium text-[#273303] hover:underline flex items-center gap-1 cursor-pointer">
+            <span>Reset filter</span>
           </button>
         </div>
       </div>
 
       <!-- Header Seksi (Dua Kolom Horisontal) -->
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
-        <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-zinc-900 tracking-tight leading-snug max-w-md">
+        <h2 class="font-display text-2xl sm:text-4xl font-medium text-zinc-900 tracking-tight leading-snug max-w-md">
           Come here and explore the<br />
           beautiful places here.
         </h2>
         <a href="#popular-tours-section"
-           class="bg-[#273303] hover:bg-[#344405] text-white px-6 py-3 rounded-full font-bold text-xs flex items-center gap-2 shadow-sm transition active:scale-95 shrink-0">
+           class="bg-[#273303] hover:bg-[#344405] text-white px-6 py-3 rounded-lg font-medium text-xs flex items-center gap-2 shadow-sm transition active:scale-[0.98] shrink-0">
           <span>Explore more</span>
           <span>→</span>
         </a>
@@ -551,7 +551,7 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
 
         <!-- Card 1: Off-Road Safari Jeep -->
-        <article class="place-card bg-white rounded-3xl p-4 border border-slate-200/80 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group cursor-pointer"
+        <article class="place-card bg-white rounded-2xl p-4 border border-slate-200/80 shadow-xs hover:shadow-xl transition-colors duration-300 flex flex-col justify-between group cursor-pointer"
                  data-category="Safari" data-title="Off-Road Safari Tea Plantation Cameron Highlands" data-price="180"
                  onclick="openTourModal('Off-Road Safari Expedition', 'Tea Plantation Highlands', 180, 'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=80')">
           <div>
@@ -559,28 +559,28 @@
               <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=80"
                    onerror="this.src='../../assets/khatulistiwa_explorer/bromo.jpg'"
                    alt="Off-Road 4x4 Safari Jeep on highland slope"
-                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-              <span class="absolute top-3 left-3 bg-[#273303] text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                   class="w-full h-full object-cover transition-transform duration-500" />
+              <span class="absolute top-3 left-3 bg-[#273303] text-white text-xs font-medium px-3 py-1 rounded-lg">
                 Safari Highland
               </span>
             </div>
             <div class="px-1">
-              <h3 class="font-display font-bold text-base sm:text-lg text-zinc-900 group-hover:text-[#273303] transition-colors">
+              <h3 class="font-display font-medium text-base sm:text-lg text-zinc-900 group-hover:text-[#273303] transition-colors">
                 Off-Road Safari
               </h3>
-              <p class="text-xs text-slate-500 mt-0.5">Tea Plantation, Cameron Highlands</p>
+              <p class="text-xs text-slate-600 mt-0.5">Tea Plantation, Cameron Highlands</p>
             </div>
           </div>
           <div class="px-1 pt-4 mt-3 border-t border-slate-100 flex items-center justify-between">
-            <span class="text-amber-500 text-xs font-bold flex items-center gap-1">
-              ★ 4.8 <span class="text-slate-400 font-normal">(140 reviews)</span>
+            <span class="text-amber-700 text-xs font-medium flex items-center gap-1">
+              ★ 4.8 <span class="text-slate-600 font-normal">(140 reviews)</span>
             </span>
-            <span class="font-display font-extrabold text-sm text-zinc-900 live-tour-price" data-usd="180">$180 / pax</span>
+            <span class="font-display font-medium text-sm text-zinc-900 live-tour-price" data-usd="180">$180 / pax</span>
           </div>
         </article>
 
         <!-- Card 2: White Water Rafting -->
-        <article class="place-card bg-white rounded-3xl p-4 border border-slate-200/80 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group cursor-pointer"
+        <article class="place-card bg-white rounded-2xl p-4 border border-slate-200/80 shadow-xs hover:shadow-xl transition-colors duration-300 flex flex-col justify-between group cursor-pointer"
                  data-category="Nature" data-title="River Rafting Jungle Rapids Gorge" data-price="210"
                  onclick="openTourModal('White Water River Rafting', 'Jungle Rapids Gorge', 210, 'https://images.unsplash.com/photo-1530866495561-507c9faab2ed?auto=format&fit=crop&w=900&q=80')">
           <div>
@@ -588,28 +588,28 @@
               <img src="https://images.unsplash.com/photo-1530866495561-507c9faab2ed?auto=format&fit=crop&w=900&q=80"
                    onerror="this.src='../../assets/mandalika_escape/gili-boat.jpg'"
                    alt="White Water River Rafting through lush canyon"
-                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-              <span class="absolute top-3 left-3 bg-[#273303] text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                   class="w-full h-full object-cover transition-transform duration-500" />
+              <span class="absolute top-3 left-3 bg-[#273303] text-white text-xs font-medium px-3 py-1 rounded-lg">
                 Water Adventure
               </span>
             </div>
             <div class="px-1">
-              <h3 class="font-display font-bold text-base sm:text-lg text-zinc-900 group-hover:text-[#273303] transition-colors">
+              <h3 class="font-display font-medium text-base sm:text-lg text-zinc-900 group-hover:text-[#273303] transition-colors">
                 River Rafting
               </h3>
-              <p class="text-xs text-slate-500 mt-0.5">Jungle Rapids &amp; Emerald River</p>
+              <p class="text-xs text-slate-600 mt-0.5">Jungle Rapids &amp; Emerald River</p>
             </div>
           </div>
           <div class="px-1 pt-4 mt-3 border-t border-slate-100 flex items-center justify-between">
-            <span class="text-amber-500 text-xs font-bold flex items-center gap-1">
-              ★ 4.9 <span class="text-slate-400 font-normal">(210 reviews)</span>
+            <span class="text-amber-700 text-xs font-medium flex items-center gap-1">
+              ★ 4.9 <span class="text-slate-600 font-normal">(210 reviews)</span>
             </span>
-            <span class="font-display font-extrabold text-sm text-zinc-900 live-tour-price" data-usd="210">$210 / pax</span>
+            <span class="font-display font-medium text-sm text-zinc-900 live-tour-price" data-usd="210">$210 / pax</span>
           </div>
         </article>
 
         <!-- Card 3: Majestic Canyon Waterfall -->
-        <article class="place-card bg-white rounded-3xl p-4 border border-slate-200/80 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group cursor-pointer"
+        <article class="place-card bg-white rounded-2xl p-4 border border-slate-200/80 shadow-xs hover:shadow-xl transition-colors duration-300 flex flex-col justify-between group cursor-pointer"
                  data-category="Forest" data-title="Secret Waterfall Emerald Canyon Mist Trail" data-price="150"
                  onclick="openTourModal('Secret Canyon Waterfall Trek', 'Emerald Gorge Sanctuary', 150, 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=900&q=80')">
           <div>
@@ -617,36 +617,36 @@
               <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=900&q=80"
                    onerror="this.src='../../assets/mandalika_escape/rinjani.jpg'"
                    alt="Majestic towering waterfall with misty gorge"
-                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-              <span class="absolute top-3 left-3 bg-[#273303] text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                   class="w-full h-full object-cover transition-transform duration-500" />
+              <span class="absolute top-3 left-3 bg-[#273303] text-white text-xs font-medium px-3 py-1 rounded-lg">
                 Eco Trek
               </span>
             </div>
             <div class="px-1">
-              <h3 class="font-display font-bold text-base sm:text-lg text-zinc-900 group-hover:text-[#273303] transition-colors">
+              <h3 class="font-display font-medium text-base sm:text-lg text-zinc-900 group-hover:text-[#273303] transition-colors">
                 Secret Waterfall
               </h3>
-              <p class="text-xs text-slate-500 mt-0.5">Emerald Canyon Mist Trail</p>
+              <p class="text-xs text-slate-600 mt-0.5">Emerald Canyon Mist Trail</p>
             </div>
           </div>
           <div class="px-1 pt-4 mt-3 border-t border-slate-100 flex items-center justify-between">
-            <span class="text-amber-500 text-xs font-bold flex items-center gap-1">
-              ★ 4.9 <span class="text-slate-400 font-normal">(185 reviews)</span>
+            <span class="text-amber-700 text-xs font-medium flex items-center gap-1">
+              ★ 4.9 <span class="text-slate-600 font-normal">(185 reviews)</span>
             </span>
-            <span class="font-display font-extrabold text-sm text-zinc-900 live-tour-price" data-usd="150">$150 / pax</span>
+            <span class="font-display font-medium text-sm text-zinc-900 live-tour-price" data-usd="150">$150 / pax</span>
           </div>
         </article>
 
       </div>
 
       <!-- Empty State UI if no search matches -->
-      <div id="noResultsBox" class="hidden text-center py-16 px-4 bg-white rounded-3xl border border-dashed border-slate-300 my-8">
-        <div class="w-16 h-16 mx-auto rounded-full bg-slate-100 flex items-center justify-center text-slate-400 mb-3">
+      <div id="noResultsBox" class="hidden text-center py-16 px-4 bg-white rounded-2xl border border-dashed border-slate-300 my-8">
+        <div class="w-16 h-16 mx-auto rounded-full bg-slate-100 flex items-center justify-center text-slate-600 mb-3">
           <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
         </div>
-        <h3 class="font-display font-bold text-lg text-zinc-800">No Matching Eco-Tours Found</h3>
-        <p class="text-xs text-slate-500 max-w-sm mx-auto mt-1">We couldn't find expeditions matching your exact criteria. Try adjusting your destination or budget tier.</p>
-        <button type="button" onclick="resetAllFilters()" class="mt-4 bg-[#273303] text-white px-6 py-2 rounded-full text-xs font-bold shadow-md hover:bg-[#344405] transition cursor-pointer">
+        <h3 class="font-display font-medium text-lg text-zinc-800">No Matching Eco-Tours Found</h3>
+        <p class="text-xs text-slate-600 max-w-sm mx-auto mt-1">We couldn't find expeditions matching your exact criteria. Try adjusting your destination or budget tier.</p>
+        <button type="button" onclick="resetAllFilters()" class="mt-4 bg-[#273303] text-white px-6 py-2 rounded-lg text-xs font-medium shadow-md hover:bg-[#344405] transition cursor-pointer">
           Reset All Filters
         </button>
       </div>
@@ -664,90 +664,90 @@
       <!-- Header Seksi (Dua Kolom) -->
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
         <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-[#273303] block mb-2">SERVICES</span>
-          <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-zinc-900 tracking-tight">
+          <span class="text-xs font-medium text-[#273303] block mb-2">SERVICES</span>
+          <h2 class="font-display text-2xl sm:text-4xl font-medium text-zinc-900 tracking-tight">
             Our tailored destinations just for you
           </h2>
         </div>
-        <p class="text-slate-500 text-xs sm:text-sm max-w-sm leading-relaxed">
-          We have curated different destinations for you to explore and find unforgettable moments.
+        <p class="text-slate-600 text-xs sm:text-sm max-w-sm leading-relaxed">
+          Destinations to explore, from alpine valleys to river gorges.
         </p>
       </div>
 
-      <!-- 2x2 Grid Kartu Lanskap (4 Kartu rounded-3xl dengan Overlay) -->
+      <!-- 2x2 Grid Kartu Lanskap (4 Kartu rounded-2xl dengan Overlay) -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
 
         <!-- Card 1 (Top-Left): Tropical Jungle Waterfall -->
-        <div class="bento-destination relative h-64 sm:h-72 rounded-3xl overflow-hidden group shadow-md cursor-pointer"
+        <div class="bento-destination relative h-64 sm:h-72 rounded-2xl overflow-hidden group shadow-md cursor-pointer"
              data-title="Tropical Jungle Waterfall Hidden Forest Falls" data-price="160"
              onclick="openTourModal('Tropical Jungle Waterfall', 'Hidden Forest Falls', 160, 'https://images.unsplash.com/photo-1546587348-d12660c30c50?auto=format&fit=crop&w=1000&q=80')">
           <img src="https://images.unsplash.com/photo-1546587348-d12660c30c50?auto=format&fit=crop&w=1000&q=80"
                onerror="this.src='../../assets/bagus_travel/ubud.jpg'"
                alt="Tropical Jungle Waterfall"
-               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+               class="w-full h-full object-cover transition-transform duration-700" />
           <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent flex items-end justify-between p-6">
             <div>
-              <span class="text-[10px] font-mono uppercase text-emerald-300 font-bold tracking-wider block mb-1">Canyon Oasis</span>
-              <span class="text-white font-display font-extrabold text-lg sm:text-xl">Waterfall</span>
+              <span class="text-xs font-mono text-emerald-300 font-medium block mb-1">Canyon Oasis</span>
+              <span class="text-white font-display font-medium text-lg sm:text-xl">Waterfall</span>
             </div>
-            <button type="button" class="bg-white/90 hover:bg-white text-zinc-900 font-bold text-xs px-5 py-2 rounded-full shadow-xs transition cursor-pointer">
+            <button type="button" class="bg-white/90 hover:bg-white text-zinc-900 font-medium text-xs px-5 py-2 rounded-lg shadow-xs transition cursor-pointer">
               Explore
             </button>
           </div>
         </div>
 
         <!-- Card 2 (Top-Right): Secret Beach Cove -->
-        <div class="bento-destination relative h-64 sm:h-72 rounded-3xl overflow-hidden group shadow-md cursor-pointer"
+        <div class="bento-destination relative h-64 sm:h-72 rounded-2xl overflow-hidden group shadow-md cursor-pointer"
              data-title="Secret Beach Cove Caves Turquoise Sea" data-price="230"
              onclick="openTourModal('Secret Beach Cove &amp; Caves', 'Turquoise Sea Sanctuary', 230, 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80')">
           <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80"
                onerror="this.src='../../assets/mandalika_escape/palm-bay.jpg'"
                alt="Secret Beach Cove"
-               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+               class="w-full h-full object-cover transition-transform duration-700" />
           <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent flex items-end justify-between p-6">
             <div>
-              <span class="text-[10px] font-mono uppercase text-emerald-300 font-bold tracking-wider block mb-1">Island Coast</span>
-              <span class="text-white font-display font-extrabold text-lg sm:text-xl">Beach</span>
+              <span class="text-xs font-mono text-emerald-300 font-medium block mb-1">Island Coast</span>
+              <span class="text-white font-display font-medium text-lg sm:text-xl">Beach</span>
             </div>
-            <button type="button" class="bg-white/90 hover:bg-white text-zinc-900 font-bold text-xs px-5 py-2 rounded-full shadow-xs transition cursor-pointer">
+            <button type="button" class="bg-white/90 hover:bg-white text-zinc-900 font-medium text-xs px-5 py-2 rounded-lg shadow-xs transition cursor-pointer">
               Explore
             </button>
           </div>
         </div>
 
         <!-- Card 3 (Bottom-Left): Ancient Moss Temple -->
-        <div class="bento-destination relative h-64 sm:h-72 rounded-3xl overflow-hidden group shadow-md cursor-pointer"
+        <div class="bento-destination relative h-64 sm:h-72 rounded-2xl overflow-hidden group shadow-md cursor-pointer"
              data-title="Ancient Moss Forest Temple Canopy" data-price="175"
              onclick="openTourModal('Ancient Moss Forest Temple', 'Sacred Canopy Sanctuary', 175, 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=80')">
           <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=80"
                onerror="this.src='../../assets/bagus_travel/borobudur.jpg'"
                alt="Ancient Moss Forest Temple"
-               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+               class="w-full h-full object-cover transition-transform duration-700" />
           <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent flex items-end justify-between p-6">
             <div>
-              <span class="text-[10px] font-mono uppercase text-emerald-300 font-bold tracking-wider block mb-1">Cultural Heritage</span>
-              <span class="text-white font-display font-extrabold text-lg sm:text-xl">Temple &amp; Forest</span>
+              <span class="text-xs font-mono text-emerald-300 font-medium block mb-1">Cultural Heritage</span>
+              <span class="text-white font-display font-medium text-lg sm:text-xl">Temple &amp; Forest</span>
             </div>
-            <button type="button" class="bg-white/90 hover:bg-white text-zinc-900 font-bold text-xs px-5 py-2 rounded-full shadow-xs transition cursor-pointer">
+            <button type="button" class="bg-white/90 hover:bg-white text-zinc-900 font-medium text-xs px-5 py-2 rounded-lg shadow-xs transition cursor-pointer">
               Explore
             </button>
           </div>
         </div>
 
         <!-- Card 4 (Bottom-Right): Misty Mountain Fjord -->
-        <div class="bento-destination relative h-64 sm:h-72 rounded-3xl overflow-hidden group shadow-md cursor-pointer"
+        <div class="bento-destination relative h-64 sm:h-72 rounded-2xl overflow-hidden group shadow-md cursor-pointer"
              data-title="Misty Alpine Mountain Fjord Highland Glacial Valley" data-price="220"
              onclick="openTourModal('Misty Alpine Mountain Fjord', 'Highland Glacial Valley', 220, 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80')">
           <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80"
                onerror="this.src='../../assets/khatulistiwa_explorer/padar.jpg'"
                alt="Misty Mountain Fjord"
-               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+               class="w-full h-full object-cover transition-transform duration-700" />
           <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent flex items-end justify-between p-6">
             <div>
-              <span class="text-[10px] font-mono uppercase text-emerald-300 font-bold tracking-wider block mb-1">Glacial Heights</span>
-              <span class="text-white font-display font-extrabold text-lg sm:text-xl">Mountain</span>
+              <span class="text-xs font-mono text-emerald-300 font-medium block mb-1">Glacial Heights</span>
+              <span class="text-white font-display font-medium text-lg sm:text-xl">Mountain</span>
             </div>
-            <button type="button" class="bg-white/90 hover:bg-white text-zinc-900 font-bold text-xs px-5 py-2 rounded-full shadow-xs transition cursor-pointer">
+            <button type="button" class="bg-white/90 hover:bg-white text-zinc-900 font-medium text-xs px-5 py-2 rounded-lg shadow-xs transition cursor-pointer">
               Explore
             </button>
           </div>
@@ -766,12 +766,12 @@
 
       <!-- Header Terpusat (DESIGN.md §4.4) -->
       <div class="text-center max-w-xl mx-auto mb-12">
-        <span class="text-xs font-bold tracking-widest text-[#273303] uppercase block mb-2">DESTINATION</span>
-        <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-zinc-900 tracking-tight">
-          Discover our most popular tours!
+        <span class="text-xs font-medium text-[#273303] block mb-2">DESTINATION</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-medium text-zinc-900 tracking-tight">
+          Popular tours
         </h2>
-        <p class="text-slate-500 text-xs sm:text-sm mt-3 leading-relaxed">
-          Recommended tours, carefully curated for an unforgettable holiday experience.
+        <p class="text-slate-600 text-xs sm:text-sm mt-3 leading-relaxed">
+          Recommended tours for your next holiday.
         </p>
       </div>
 
@@ -779,7 +779,7 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
 
         <!-- Card 1: Green Earth -->
-        <article class="tour-item bg-white rounded-2xl p-3.5 border border-slate-200/80 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group cursor-pointer"
+        <article class="tour-item bg-white rounded-2xl p-3.5 border border-slate-200/80 shadow-xs hover:shadow-xl transition-colors duration-300 flex flex-col justify-between group cursor-pointer"
                  data-title="Green Earth Valleys Scenic Roadways" data-price="180"
                  onclick="openTourModal('Green Earth Highland Expedition', 'Valleys &amp; Scenic Roadways', 180, 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80')">
           <div>
@@ -787,24 +787,24 @@
               <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80"
                    onerror="this.src='../../assets/bagus_travel/toba.jpg'"
                    alt="Green Earth Valley"
-                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                   class="w-full h-full object-cover transition-transform duration-500" />
             </div>
             <div class="px-1">
               <div class="flex justify-between items-center">
-                <h3 class="font-display font-bold text-sm text-zinc-900 group-hover:text-[#273303] transition-colors">Green Earth</h3>
-                <span class="text-amber-500 text-xs font-semibold flex items-center gap-1">★ 4.8</span>
+                <h3 class="font-display font-medium text-sm text-zinc-900 group-hover:text-[#273303] transition-colors">Green Earth</h3>
+                <span class="text-amber-700 text-xs font-semibold flex items-center gap-1">★ 4.8</span>
               </div>
-              <p class="text-[11px] text-slate-400 mt-0.5">120 verified reviews</p>
+              <p class="text-xs text-slate-600 mt-0.5">120 verified reviews</p>
             </div>
           </div>
           <div class="px-1 mt-3 flex justify-between items-baseline pt-2.5 border-t border-slate-100">
-            <span class="text-[11px] text-slate-400">Price</span>
-            <span class="font-display font-extrabold text-sm text-zinc-900 tabular-nums live-tour-price" data-usd="180">$180 / pax</span>
+            <span class="text-xs text-slate-600">Price</span>
+            <span class="font-display font-medium text-sm text-zinc-900 tabular-nums live-tour-price" data-usd="180">$180 / pax</span>
           </div>
         </article>
 
         <!-- Card 2: Mountain View -->
-        <article class="tour-item bg-white rounded-2xl p-3.5 border border-slate-200/80 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group cursor-pointer"
+        <article class="tour-item bg-white rounded-2xl p-3.5 border border-slate-200/80 shadow-xs hover:shadow-xl transition-colors duration-300 flex flex-col justify-between group cursor-pointer"
                  data-title="Mountain View Alpine Summit Cloud Peak Passages" data-price="220"
                  onclick="openTourModal('Mountain View Alpine Summit', 'Cloud Peak Passages', 220, 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80')">
           <div>
@@ -812,24 +812,24 @@
               <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80"
                    onerror="this.src='../../assets/khatulistiwa_explorer/rinjani-trail.jpg'"
                    alt="Mountain View Alpine"
-                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                   class="w-full h-full object-cover transition-transform duration-500" />
             </div>
             <div class="px-1">
               <div class="flex justify-between items-center">
-                <h3 class="font-display font-bold text-sm text-zinc-900 group-hover:text-[#273303] transition-colors">Mountain View</h3>
-                <span class="text-amber-500 text-xs font-semibold flex items-center gap-1">★ 4.9</span>
+                <h3 class="font-display font-medium text-sm text-zinc-900 group-hover:text-[#273303] transition-colors">Mountain View</h3>
+                <span class="text-amber-700 text-xs font-semibold flex items-center gap-1">★ 4.9</span>
               </div>
-              <p class="text-[11px] text-slate-400 mt-0.5">240 verified reviews</p>
+              <p class="text-xs text-slate-600 mt-0.5">240 verified reviews</p>
             </div>
           </div>
           <div class="px-1 mt-3 flex justify-between items-baseline pt-2.5 border-t border-slate-100">
-            <span class="text-[11px] text-slate-400">Price</span>
-            <span class="font-display font-extrabold text-sm text-zinc-900 tabular-nums live-tour-price" data-usd="220">$220 / pax</span>
+            <span class="text-xs text-slate-600">Price</span>
+            <span class="font-display font-medium text-sm text-zinc-900 tabular-nums live-tour-price" data-usd="220">$220 / pax</span>
           </div>
         </article>
 
         <!-- Card 3: Island Beach -->
-        <article class="tour-item bg-white rounded-2xl p-3.5 border border-slate-200/80 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group cursor-pointer"
+        <article class="tour-item bg-white rounded-2xl p-3.5 border border-slate-200/80 shadow-xs hover:shadow-xl transition-colors duration-300 flex flex-col justify-between group cursor-pointer"
                  data-title="Island Beach Turquoise Archipelago Karst Lagoon" data-price="250"
                  onclick="openTourModal('Island Beach Turquoise Archipelago', 'Karst Lagoon Retreat', 250, 'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=800&q=80')">
           <div>
@@ -837,24 +837,24 @@
               <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=800&q=80"
                    onerror="this.src='../../assets/bagus_travel/nusa-penida.jpg'"
                    alt="Island Beach Lagoon"
-                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                   class="w-full h-full object-cover transition-transform duration-500" />
             </div>
             <div class="px-1">
               <div class="flex justify-between items-center">
-                <h3 class="font-display font-bold text-sm text-zinc-900 group-hover:text-[#273303] transition-colors">Island Beach</h3>
-                <span class="text-amber-500 text-xs font-semibold flex items-center gap-1">★ 4.9</span>
+                <h3 class="font-display font-medium text-sm text-zinc-900 group-hover:text-[#273303] transition-colors">Island Beach</h3>
+                <span class="text-amber-700 text-xs font-semibold flex items-center gap-1">★ 4.9</span>
               </div>
-              <p class="text-[11px] text-slate-400 mt-0.5">185 verified reviews</p>
+              <p class="text-xs text-slate-600 mt-0.5">185 verified reviews</p>
             </div>
           </div>
           <div class="px-1 mt-3 flex justify-between items-baseline pt-2.5 border-t border-slate-100">
-            <span class="text-[11px] text-slate-400">Price</span>
-            <span class="font-display font-extrabold text-sm text-zinc-900 tabular-nums live-tour-price" data-usd="250">$250 / pax</span>
+            <span class="text-xs text-slate-600">Price</span>
+            <span class="font-display font-medium text-sm text-zinc-900 tabular-nums live-tour-price" data-usd="250">$250 / pax</span>
           </div>
         </article>
 
         <!-- Card 4: Giant Waterfall -->
-        <article class="tour-item bg-white rounded-2xl p-3.5 border border-slate-200/80 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group cursor-pointer"
+        <article class="tour-item bg-white rounded-2xl p-3.5 border border-slate-200/80 shadow-xs hover:shadow-xl transition-colors duration-300 flex flex-col justify-between group cursor-pointer"
                  data-title="Giant Waterfall Plunge Great Valley Waterfalls" data-price="150"
                  onclick="openTourModal('Giant Waterfall Plunge', 'Great Valley Waterfalls', 150, 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=800&q=80')">
           <div>
@@ -862,19 +862,19 @@
               <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=800&q=80"
                    onerror="this.src='../../assets/mandalika_escape/rinjani-from-gili.jpg'"
                    alt="Giant Waterfall"
-                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                   class="w-full h-full object-cover transition-transform duration-500" />
             </div>
             <div class="px-1">
               <div class="flex justify-between items-center">
-                <h3 class="font-display font-bold text-sm text-zinc-900 group-hover:text-[#273303] transition-colors">Giant Waterfall</h3>
-                <span class="text-amber-500 text-xs font-semibold flex items-center gap-1">★ 4.7</span>
+                <h3 class="font-display font-medium text-sm text-zinc-900 group-hover:text-[#273303] transition-colors">Giant Waterfall</h3>
+                <span class="text-amber-700 text-xs font-semibold flex items-center gap-1">★ 4.7</span>
               </div>
-              <p class="text-[11px] text-slate-400 mt-0.5">95 verified reviews</p>
+              <p class="text-xs text-slate-600 mt-0.5">95 verified reviews</p>
             </div>
           </div>
           <div class="px-1 mt-3 flex justify-between items-baseline pt-2.5 border-t border-slate-100">
-            <span class="text-[11px] text-slate-400">Price</span>
-            <span class="font-display font-extrabold text-sm text-zinc-900 tabular-nums live-tour-price" data-usd="150">$150 / pax</span>
+            <span class="text-xs text-slate-600">Price</span>
+            <span class="font-display font-medium text-sm text-zinc-900 tabular-nums live-tour-price" data-usd="150">$150 / pax</span>
           </div>
         </article>
 
@@ -883,7 +883,7 @@
       <!-- Bottom Action CTA Pill -->
       <div class="text-center mt-10">
         <button type="button" onclick="showAllToursAlert()"
-                class="bg-[#273303] hover:bg-[#344405] text-white px-8 py-3.5 rounded-full font-bold text-xs shadow-md transition active:scale-95 inline-flex items-center gap-2 cursor-pointer">
+                class="bg-[#273303] hover:bg-[#344405] text-white px-8 py-3.5 rounded-lg font-medium text-xs shadow-md transition active:scale-[0.98] inline-flex items-center gap-2 cursor-pointer">
           <span>See all tours</span>
           <span>→</span>
         </button>
@@ -901,15 +901,15 @@
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
 
         <!-- Kolom Kiri (Foto Eksplorasi: Pendaki di Tepi Tebing) -->
-        <div class="lg:col-span-5 relative h-[440px] sm:h-[500px] rounded-3xl overflow-hidden shadow-lg group">
+        <div class="lg:col-span-5 relative h-[440px] sm:h-[500px] rounded-2xl overflow-hidden shadow-lg group">
           <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1000&q=85"
                onerror="this.src='../../assets/khatulistiwa_explorer/ijen.jpg'"
                alt="Mountain explorer standing on dramatic cliff facing sea of clouds"
-               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+               class="w-full h-full object-cover transition-transform duration-700" />
           <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end p-6">
             <div class="text-white">
-              <span class="text-[10px] font-mono uppercase tracking-widest text-emerald-300 font-bold block">Certified Eco Guides</span>
-              <p class="font-display font-bold text-base mt-0.5">Safety &amp; Wonder in Every Step</p>
+              <span class="text-xs font-mono text-emerald-300 font-medium block">Certified Eco Guides</span>
+              <p class="font-display font-medium text-base mt-0.5">Safety on every trip</p>
             </div>
           </div>
         </div>
@@ -917,33 +917,33 @@
         <!-- Kolom Kanan (Stack 4 Langkah Pemesanan) -->
         <div class="lg:col-span-7 space-y-4">
           <div>
-            <span class="text-xs font-bold uppercase tracking-wider text-[#273303] block mb-1">HOW IT WORKS</span>
-            <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-zinc-900 tracking-tight">
+            <span class="text-xs font-medium text-[#273303] block mb-1">HOW IT WORKS</span>
+            <h2 class="font-display text-2xl sm:text-4xl font-medium text-zinc-900 tracking-tight">
               Ticket ordering process
             </h2>
           </div>
 
           <!-- Step 1 (Active/Highlighted by default) -->
           <div class="step-card bg-white rounded-2xl p-4 sm:p-5 border-2 border-[#273303] shadow-sm flex items-start gap-4 transition cursor-pointer" onclick="activateStep(this, 1)">
-            <div class="step-badge w-9 h-9 rounded-full bg-[#273303] text-white flex items-center justify-center shrink-0 font-bold text-xs shadow-xs">
+            <div class="step-badge w-9 h-9 rounded-full bg-[#273303] text-white flex items-center justify-center shrink-0 font-medium text-xs shadow-xs">
               1
             </div>
             <div>
-              <h3 class="font-display font-bold text-sm text-zinc-900">Select your destination</h3>
-              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
-                Browse our curated packages and select the destination that matches your travel dreams.
+              <h3 class="font-display font-medium text-sm text-zinc-900">Select your destination</h3>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                Browse the packages and select a destination.
               </p>
             </div>
           </div>
 
           <!-- Step 2 -->
           <div class="step-card bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-xs flex items-start gap-4 hover:border-slate-300 transition cursor-pointer" onclick="activateStep(this, 2)">
-            <div class="step-badge w-9 h-9 rounded-full bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 font-bold text-xs shadow-xs">
+            <div class="step-badge w-9 h-9 rounded-full bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 font-medium text-xs shadow-xs">
               2
             </div>
             <div>
-              <h3 class="font-display font-bold text-sm text-zinc-900">Book tickets</h3>
-              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+              <h3 class="font-display font-medium text-sm text-zinc-900">Book tickets</h3>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed">
                 Choose your departure dates, number of travelers, and accommodation preferences.
               </p>
             </div>
@@ -951,12 +951,12 @@
 
           <!-- Step 3 -->
           <div class="step-card bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-xs flex items-start gap-4 hover:border-slate-300 transition cursor-pointer" onclick="activateStep(this, 3)">
-            <div class="step-badge w-9 h-9 rounded-full bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 font-bold text-xs shadow-xs">
+            <div class="step-badge w-9 h-9 rounded-full bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 font-medium text-xs shadow-xs">
               3
             </div>
             <div>
-              <h3 class="font-display font-bold text-sm text-zinc-900">Make payment</h3>
-              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+              <h3 class="font-display font-medium text-sm text-zinc-900">Make payment</h3>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed">
                 Pay safely through our integrated payment gateways with multiple currency options.
               </p>
             </div>
@@ -964,13 +964,13 @@
 
           <!-- Step 4 -->
           <div class="step-card bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-xs flex items-start gap-4 hover:border-slate-300 transition cursor-pointer" onclick="activateStep(this, 4)">
-            <div class="step-badge w-9 h-9 rounded-full bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 font-bold text-xs shadow-xs">
+            <div class="step-badge w-9 h-9 rounded-full bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 font-medium text-xs shadow-xs">
               4
             </div>
             <div>
-              <h3 class="font-display font-bold text-sm text-zinc-900">Pack your bags &amp; enjoy</h3>
-              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
-                Receive your electronic ticket and itinerary, and get ready for an extraordinary journey.
+              <h3 class="font-display font-medium text-sm text-zinc-900">Pack your bags &amp; enjoy</h3>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                Receive your electronic ticket and itinerary.
               </p>
             </div>
           </div>
@@ -988,19 +988,19 @@
   <section id="cta-banner-section" class="w-full bg-[#F9FAF6] py-16 sm:py-24 border-t border-slate-200/60">
     <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 text-center">
 
-      <span class="text-xs font-bold uppercase tracking-widest text-[#273303] block mb-2">GET STARTED</span>
-      <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-zinc-900 tracking-tight max-w-2xl mx-auto leading-tight">
+      <span class="text-xs font-medium text-[#273303] block mb-2">GET STARTED</span>
+      <h2 class="font-display text-3xl sm:text-5xl font-medium text-zinc-900 tracking-tight max-w-2xl mx-auto leading-tight">
         Explore your favorite places and book your tickets now
       </h2>
-      <p class="text-slate-500 text-xs sm:text-sm mt-3 max-w-md mx-auto">
-        Start planning your ideal vacation today with exclusive perks and live multi-supplier rates.
+      <p class="text-slate-600 text-xs sm:text-sm mt-3 max-w-md mx-auto">
+        Start planning your ideal vacation today with live multi-supplier rates.
       </p>
 
       <!-- Capsule Quick Search Bar connected to Ortasys Engine -->
-      <form onsubmit="handleCapsuleSearch(event)" class="max-w-md mx-auto mt-8 bg-white rounded-full p-2 pl-6 shadow-xl border border-slate-200 flex items-center justify-between">
+      <form onsubmit="handleCapsuleSearch(event)" class="max-w-md mx-auto mt-8 bg-white rounded-lg p-2 pl-6 shadow-xl border border-slate-200 flex items-center justify-between">
         <input id="capsuleSearchInput" type="text" placeholder="Search destination (e.g. Safari, Waterfall, Alps)..."
-               class="w-full text-xs font-semibold text-zinc-900 bg-transparent focus:outline-none placeholder:text-slate-400" />
-        <button type="submit" class="w-10 h-10 rounded-full bg-[#273303] hover:bg-[#344405] text-white flex items-center justify-center font-bold shrink-0 shadow-sm transition active:scale-95 cursor-pointer" aria-label="Submit Search">
+               class="w-full text-xs font-semibold text-zinc-900 bg-transparent focus:outline-none placeholder:text-slate-600" />
+        <button type="submit" class="w-10 h-10 rounded-full bg-[#273303] hover:bg-[#344405] text-white flex items-center justify-center font-medium shrink-0 shadow-sm transition active:scale-[0.98] cursor-pointer" aria-label="Submit Search">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
           </svg>
@@ -1008,14 +1008,14 @@
       </form>
 
       <!-- Scenic Mountain Horizon Image Backdrop -->
-      <div class="relative mt-12 rounded-3xl overflow-hidden h-60 sm:h-72 shadow-lg">
+      <div class="relative mt-12 rounded-2xl overflow-hidden h-60 sm:h-72 shadow-lg">
         <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80"
              onerror="this.src='../../assets/khatulistiwa_explorer/padar.jpg'"
              alt="Scenic lush green alpine valley with distant peaks"
              class="w-full h-full object-cover object-center" />
         <div class="absolute inset-0 bg-gradient-to-t from-[#273303]/90 via-[#273303]/40 to-transparent flex items-center justify-center">
-          <span class="text-white font-display font-extrabold text-lg sm:text-2xl drop-shadow-md">
-            Your Next Nature Chapter Begins With Zelatan
+          <span class="text-white font-display font-medium text-lg sm:text-2xl">
+            Plan your next nature trip with Zelatan
           </span>
         </div>
       </div>
@@ -1033,11 +1033,11 @@
 
         <!-- Kolom 1 (Brand Profile - 4 Cols) -->
         <div class="md:col-span-4 space-y-3">
-          <a href="#hero-section" class="font-display font-extrabold text-2xl tracking-wider text-white inline-block">
+          <a href="#hero-section" class="font-display font-medium text-2xl text-white inline-block">
             ZELATAN
           </a>
           <p class="text-white/70 text-xs leading-relaxed max-w-xs">
-            Your premier destination for breathtaking overseas adventures and curated nature holidays across the globe. Powered by Ortasys Storefront Engine.
+            Overseas adventures and nature holidays across the globe. Powered by Ortasys Storefront Engine.
           </p>
           <div class="pt-2 text-xs text-white/80 space-y-1 font-mono">
             <p><a href="mailto:hello@zelatan.travel" class="hover:text-emerald-300 transition">hello@zelatan.travel</a></p>
@@ -1047,7 +1047,7 @@
 
         <!-- Kolom 2 (Menu - 2 Cols) -->
         <div class="md:col-span-2 space-y-3 text-xs">
-          <span class="font-bold text-xs uppercase tracking-wider text-white block">Menu</span>
+          <span class="font-medium text-xs text-white block">Menu</span>
           <ul class="space-y-2 text-white/70">
             <li><a href="#hero-section" class="hover:text-white transition">Home</a></li>
             <li><a href="#beautiful-places-section" class="hover:text-white transition">Destinations</a></li>
@@ -1059,7 +1059,7 @@
 
         <!-- Kolom 3 (Support - 3 Cols) -->
         <div class="md:col-span-3 space-y-3 text-xs">
-          <span class="font-bold text-xs uppercase tracking-wider text-white block">Support</span>
+          <span class="font-medium text-xs text-white block">Support</span>
           <ul class="space-y-2 text-white/70">
             <li><button type="button" onclick="showToast('Help Center available 24/7 via WhatsApp')" class="hover:text-white transition cursor-pointer">Help Center</button></li>
             <li><button type="button" onclick="showToast('FAQ: All bookings confirmed live via Ortasys engine')" class="hover:text-white transition cursor-pointer">FAQ</button></li>
@@ -1070,19 +1070,19 @@
 
         <!-- Kolom 4 (Locations & Socials - 3 Cols) -->
         <div class="md:col-span-3 space-y-3 text-xs">
-          <span class="font-bold text-xs uppercase tracking-wider text-white block">Locations</span>
+          <span class="font-medium text-xs text-white block">Locations</span>
           <div class="space-y-2">
-            <span class="inline-flex items-center gap-1.5 bg-white/10 px-3 py-1 rounded-full text-white/90 text-[11px] font-semibold">
+            <span class="inline-flex items-center gap-1.5 bg-white/10 px-3 py-1 rounded-lg text-white/90 text-xs font-semibold">
               <span>🇫🇷</span> French Alps
             </span>
             <br />
-            <span class="inline-flex items-center gap-1.5 bg-white/10 px-3 py-1 rounded-full text-white/90 text-[11px] font-semibold">
+            <span class="inline-flex items-center gap-1.5 bg-white/10 px-3 py-1 rounded-lg text-white/90 text-xs font-semibold">
               <span>🇮🇩</span> Indonesia Safari
             </span>
           </div>
 
           <div class="pt-3">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-white/50 block mb-2">Connect</span>
+            <span class="text-xs font-medium text-white/50 block mb-2">Connect</span>
             <div class="flex items-center gap-2">
               <button type="button" onclick="showToast('Opening Instagram...')" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white text-white hover:text-[#273303] flex items-center justify-center transition cursor-pointer text-xs" aria-label="Instagram">IG</button>
               <button type="button" onclick="showToast('Opening Facebook...')" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white text-white hover:text-[#273303] flex items-center justify-center transition cursor-pointer text-xs" aria-label="Facebook">FB</button>
@@ -1113,13 +1113,13 @@
 
   <!-- 1. Tour Booking & Order Process Modal -->
   <div id="tourModal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-xs hidden flex items-center justify-center p-4 overflow-y-auto" role="dialog" aria-modal="true">
-    <div class="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-slate-200 my-8">
+    <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl border border-slate-200 my-8">
       <!-- Modal Header with Photo -->
       <div class="relative h-48 bg-zinc-900 text-white p-6 flex flex-col justify-between overflow-hidden">
         <img id="tourModalImg" src="" alt="Tour landscape" class="absolute inset-0 w-full h-full object-cover opacity-65" />
         <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent"></div>
         <div class="relative z-10 flex items-center justify-between">
-          <span class="bg-[#273303] text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+          <span class="bg-[#273303] text-white text-xs font-medium px-3 py-1 rounded-lg">
             Eco-Adventure Luxury
           </span>
           <button type="button" onclick="closeTourModal()" class="w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 text-white flex items-center justify-center transition cursor-pointer" aria-label="Close modal">
@@ -1128,7 +1128,7 @@
         </div>
         <div class="relative z-10">
           <p id="tourModalLoc" class="text-xs text-emerald-300 font-semibold">Tea Plantation Highlands</p>
-          <h3 id="tourModalTitle" class="font-display font-extrabold text-xl sm:text-2xl text-white">Off-Road Safari Expedition</h3>
+          <h3 id="tourModalTitle" class="font-display font-medium text-xl sm:text-2xl text-white">Off-Road Safari Expedition</h3>
         </div>
       </div>
 
@@ -1136,53 +1136,53 @@
       <div id="tourModalForm" class="p-6 space-y-4 text-xs">
         <div class="p-4 bg-slate-50 rounded-2xl border border-slate-200 space-y-2.5">
           <div class="flex items-center justify-between">
-            <span class="text-slate-500 font-medium">Rate per Explorer:</span>
-            <span id="tourModalBasePrice" class="font-mono font-bold text-zinc-900">$180 / pax</span>
+            <span class="text-slate-600 font-medium">Rate per Explorer:</span>
+            <span id="tourModalBasePrice" class="font-mono font-medium text-zinc-900">$180 / pax</span>
           </div>
           <div class="flex items-center justify-between border-t border-slate-200/70 pt-2">
-            <span class="text-slate-500 font-medium">Number of Travelers:</span>
+            <span class="text-slate-600 font-medium">Number of Travelers:</span>
             <div class="flex items-center gap-2">
-              <button type="button" onclick="stepTourPax(-1)" class="w-7 h-7 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 font-bold flex items-center justify-center transition cursor-pointer">−</button>
-              <span id="tourModalPax" class="font-mono font-bold w-5 text-center text-zinc-900">2</span>
-              <button type="button" onclick="stepTourPax(1)" class="w-7 h-7 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 font-bold flex items-center justify-center transition cursor-pointer">+</button>
+              <button type="button" onclick="stepTourPax(-1)" class="w-7 h-7 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 font-medium flex items-center justify-center transition cursor-pointer">−</button>
+              <span id="tourModalPax" class="font-mono font-medium w-5 text-center text-zinc-900">2</span>
+              <button type="button" onclick="stepTourPax(1)" class="w-7 h-7 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 font-medium flex items-center justify-center transition cursor-pointer">+</button>
             </div>
           </div>
           <div class="flex items-center justify-between border-t border-slate-200/70 pt-2 font-mono">
             <div>
-              <span class="font-bold text-zinc-900 block">Total Settlement:</span>
-              <span class="text-[10px] text-slate-400">Incl. 11% eco conservation &amp; gear</span>
+              <span class="font-medium text-zinc-900 block">Total Settlement:</span>
+              <span class="text-xs text-slate-600">Incl. 11% eco conservation &amp; gear</span>
             </div>
-            <span id="tourModalTotalPrice" class="font-extrabold text-base text-[#273303]">$399</span>
+            <span id="tourModalTotalPrice" class="font-medium text-base text-[#273303]">$399</span>
           </div>
         </div>
 
         <form onsubmit="handleTourBookingSubmit(event)" class="space-y-3">
           <div class="grid grid-cols-2 gap-3">
             <label class="block">
-              <span class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Lead Traveler</span>
+              <span class="block text-xs font-medium text-slate-600 mb-1">Lead Traveler</span>
               <input id="tourLeadName" type="text" required value="Alex Rivera" class="w-full h-10 px-3 rounded-xl border border-slate-200 font-semibold focus:outline-none focus:border-[#273303]" />
             </label>
             <label class="block">
-              <span class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Email for E-Ticket</span>
+              <span class="block text-xs font-medium text-slate-600 mb-1">Email for E-Ticket</span>
               <input id="tourLeadEmail" type="email" required value="alex@zelatan.travel" class="w-full h-10 px-3 rounded-xl border border-slate-200 font-semibold focus:outline-none focus:border-[#273303]" />
             </label>
           </div>
 
           <label class="block">
-            <span class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Settlement Gateway</span>
+            <span class="block text-xs font-medium text-slate-600 mb-1">Settlement Gateway</span>
             <div class="grid grid-cols-2 gap-2">
               <label class="border border-slate-200 rounded-xl p-2.5 text-center cursor-pointer hover:border-[#273303] flex items-center justify-center gap-2">
                 <input type="radio" name="payGateway" value="snap" checked class="accent-[#273303]" />
-                <span class="font-bold text-xs">SNAP BI QRIS</span>
+                <span class="font-medium text-xs">SNAP BI QRIS</span>
               </label>
               <label class="border border-slate-200 rounded-xl p-2.5 text-center cursor-pointer hover:border-[#273303] flex items-center justify-center gap-2">
                 <input type="radio" name="payGateway" value="doku" class="accent-[#273303]" />
-                <span class="font-bold text-xs">DOKU Global</span>
+                <span class="font-medium text-xs">DOKU Global</span>
               </label>
             </div>
           </label>
 
-          <button type="submit" class="w-full bg-[#273303] hover:bg-[#344405] text-white font-display font-bold py-3.5 rounded-full shadow-md transition active:scale-95 cursor-pointer">
+          <button type="submit" class="w-full bg-[#273303] hover:bg-[#344405] text-white font-display font-medium py-3.5 rounded-lg shadow-md transition active:scale-[0.98] cursor-pointer">
             Issue Verified Ticket &amp; Itinerary
           </button>
         </form>
@@ -1190,23 +1190,23 @@
 
       <!-- Confirmation Screen -->
       <div id="tourModalSuccess" class="hidden p-6 text-center space-y-4 text-xs">
-        <div class="w-14 h-14 rounded-full bg-emerald-100 text-[#273303] flex items-center justify-center mx-auto text-xl font-bold">✓</div>
+        <div class="w-14 h-14 rounded-full bg-emerald-100 text-[#273303] flex items-center justify-center mx-auto text-xl font-medium">✓</div>
         <div>
-          <span class="text-[10px] font-mono uppercase tracking-widest text-emerald-700 font-bold">RESERVATION SECURED</span>
-          <h4 class="font-display font-extrabold text-xl text-zinc-900 mt-0.5">Electronic Ticket Issued!</h4>
-          <p class="text-slate-500 mt-1">Your spot is guaranteed live via the Ortasys distribution network.</p>
+          <span class="text-xs font-mono text-emerald-700 font-medium">RESERVATION SECURED</span>
+          <h4 class="font-display font-medium text-xl text-zinc-900 mt-0.5">Electronic ticket issued</h4>
+          <p class="text-slate-600 mt-1">Your spot is guaranteed live via the Ortasys distribution network.</p>
         </div>
         <div class="p-4 bg-slate-50 rounded-2xl border border-slate-200 font-mono text-left space-y-1.5">
-          <div class="flex justify-between"><span class="text-slate-400">Booking Ref:</span><span id="resVoucherCode" class="font-bold text-zinc-900">ZLT-2026-7841</span></div>
-          <div class="flex justify-between"><span class="text-slate-400">Expedition:</span><span id="resTourName" class="font-bold text-zinc-900">Off-Road Safari</span></div>
-          <div class="flex justify-between"><span class="text-slate-400">Travelers:</span><span id="resPaxSummary" class="font-bold text-zinc-900">2 Travelers</span></div>
-          <div class="flex justify-between border-t border-slate-200 pt-1.5"><span class="text-slate-400">Status:</span><span class="font-bold text-emerald-700">Allotment Confirmed</span></div>
+          <div class="flex justify-between"><span class="text-slate-600">Booking Ref:</span><span id="resVoucherCode" class="font-medium text-zinc-900">ZLT-2026-7841</span></div>
+          <div class="flex justify-between"><span class="text-slate-600">Expedition:</span><span id="resTourName" class="font-medium text-zinc-900">Off-Road Safari</span></div>
+          <div class="flex justify-between"><span class="text-slate-600">Travelers:</span><span id="resPaxSummary" class="font-medium text-zinc-900">2 Travelers</span></div>
+          <div class="flex justify-between border-t border-slate-200 pt-1.5"><span class="text-slate-600">Status:</span><span class="font-medium text-emerald-700">Allotment Confirmed</span></div>
         </div>
         <div class="flex gap-3">
-          <button type="button" onclick="showToast('Downloading Official Zelatan PDF Voucher...')" class="w-1/2 py-2.5 rounded-full border border-slate-200 hover:bg-slate-50 font-bold transition cursor-pointer">
+          <button type="button" onclick="showToast('Downloading Official Zelatan PDF Voucher...')" class="w-1/2 py-2.5 rounded-lg border border-slate-200 hover:bg-slate-50 font-medium transition cursor-pointer">
             Download Ticket
           </button>
-          <button type="button" onclick="closeTourModal()" class="w-1/2 py-2.5 rounded-full bg-[#273303] text-white font-bold transition cursor-pointer">
+          <button type="button" onclick="closeTourModal()" class="w-1/2 py-2.5 rounded-lg bg-[#273303] text-white font-medium transition cursor-pointer">
             Close &amp; Continue
           </button>
         </div>
@@ -1216,28 +1216,28 @@
 
   <!-- 2. Custom Trip Request Modal -->
   <div id="customPlanModal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-xs hidden flex items-center justify-center p-4" role="dialog" aria-modal="true">
-    <div class="bg-white rounded-3xl max-w-md w-full overflow-hidden shadow-2xl border border-slate-200">
+    <div class="bg-white rounded-2xl max-w-md w-full overflow-hidden shadow-2xl border border-slate-200">
       <div class="p-6 bg-[#273303] text-white flex items-center justify-between">
         <div>
-          <span class="text-[10px] font-mono uppercase tracking-widest text-emerald-300 font-bold">BESPOKE EXPEDITION</span>
-          <h3 class="font-display font-bold text-lg mt-0.5">Design Your Overseas Holiday</h3>
+          <span class="text-xs font-mono text-emerald-300 font-medium">BESPOKE EXPEDITION</span>
+          <h3 class="font-display font-medium text-lg mt-0.5">Design Your Overseas Holiday</h3>
         </div>
         <button type="button" onclick="closeCustomPlanModal()" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center text-white cursor-pointer">✕</button>
       </div>
       <form onsubmit="handleCustomPlanSubmit(event)" class="p-6 space-y-3.5 text-xs">
         <label class="block">
-          <span class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Your Name</span>
+          <span class="block text-xs font-medium text-slate-600 mb-1">Your Name</span>
           <input type="text" required value="Alex Rivera" class="w-full h-10 px-3 rounded-xl border border-slate-200 font-semibold focus:outline-none focus:border-[#273303]" />
         </label>
         <label class="block">
-          <span class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Contact Email / Phone</span>
+          <span class="block text-xs font-medium text-slate-600 mb-1">Contact Email / Phone</span>
           <input type="text" required value="alex@zelatan.travel" class="w-full h-10 px-3 rounded-xl border border-slate-200 font-semibold focus:outline-none focus:border-[#273303]" />
         </label>
         <label class="block">
-          <span class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Destinations Wishlist</span>
+          <span class="block text-xs font-medium text-slate-600 mb-1">Destinations Wishlist</span>
           <textarea rows="3" class="w-full p-3 rounded-xl border border-slate-200 font-medium focus:outline-none focus:border-[#273303]">We want to explore a combination of Alpine Conifer Chalet and Emerald River Rafting for 7 days.</textarea>
         </label>
-        <button type="submit" class="w-full bg-[#273303] hover:bg-[#344405] text-white font-display font-bold py-3.5 rounded-full shadow-md transition cursor-pointer">
+        <button type="submit" class="w-full bg-[#273303] hover:bg-[#344405] text-white font-display font-medium py-3.5 rounded-lg shadow-md transition cursor-pointer">
           Send Custom Itinerary Request
         </button>
       </form>
@@ -1246,24 +1246,24 @@
 
   <!-- 3. Auth (Sign In / Register) Modal -->
   <div id="authModal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-xs hidden flex items-center justify-center p-4" role="dialog" aria-modal="true">
-    <div class="bg-white rounded-3xl max-w-md w-full overflow-hidden shadow-2xl border border-slate-200">
+    <div class="bg-white rounded-2xl max-w-md w-full overflow-hidden shadow-2xl border border-slate-200">
       <div class="p-6 pb-2 flex items-center justify-between border-b border-slate-100">
-        <div class="flex gap-4 text-sm font-display font-bold">
+        <div class="flex gap-4 text-sm font-display font-medium">
           <button id="authTabSignIn" type="button" onclick="switchAuthTab('signin')" class="pb-2 border-b-2 border-[#273303] text-[#273303] cursor-pointer">Sign In</button>
-          <button id="authTabRegister" type="button" onclick="switchAuthTab('register')" class="pb-2 border-b-2 border-transparent text-slate-400 hover:text-zinc-900 cursor-pointer">Register</button>
+          <button id="authTabRegister" type="button" onclick="switchAuthTab('register')" class="pb-2 border-b-2 border-transparent text-slate-600 hover:text-zinc-900 cursor-pointer">Register</button>
         </div>
-        <button type="button" onclick="closeAuthModal()" class="w-7 h-7 rounded-full bg-slate-100 text-slate-500 hover:bg-slate-200 flex items-center justify-center cursor-pointer">✕</button>
+        <button type="button" onclick="closeAuthModal()" class="w-7 h-7 rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200 flex items-center justify-center cursor-pointer">✕</button>
       </div>
       <form onsubmit="handleAuthSubmit(event)" class="p-6 space-y-3.5 text-xs">
         <label class="block">
-          <span class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Email Address</span>
+          <span class="block text-xs font-medium text-slate-600 mb-1">Email Address</span>
           <input id="authEmailInput" type="email" required value="alex@zelatan.travel" class="w-full h-10 px-3.5 rounded-xl border border-slate-200 font-semibold focus:outline-none focus:border-[#273303]" />
         </label>
         <label class="block">
-          <span class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Password</span>
+          <span class="block text-xs font-medium text-slate-600 mb-1">Password</span>
           <input type="password" required value="••••••••••••" class="w-full h-10 px-3.5 rounded-xl border border-slate-200 font-semibold focus:outline-none focus:border-[#273303]" />
         </label>
-        <button type="submit" id="authSubmitBtn" class="w-full bg-[#273303] hover:bg-[#344405] text-white font-display font-bold py-3.5 rounded-full shadow-md transition cursor-pointer">
+        <button type="submit" id="authSubmitBtn" class="w-full bg-[#273303] hover:bg-[#344405] text-white font-display font-medium py-3.5 rounded-lg shadow-md transition cursor-pointer">
           Sign In to Zelatan
         </button>
       </form>
@@ -1271,7 +1271,7 @@
   </div>
 
   <!-- Toast Notification Feedback -->
-  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-[#273303] text-white px-5 py-2.5 rounded-full text-xs font-semibold shadow-2xl flex items-center gap-2 border border-emerald-900">
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-[#273303] text-white px-5 py-2.5 rounded-lg text-xs font-semibold shadow-2xl flex items-center gap-2 border border-emerald-900">
     <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
     <span id="toastMsg">Notification</span>
   </div>
@@ -1357,13 +1357,13 @@
       const input = document.getElementById('searchDestInput');
 
       if (mode === 'activities') {
-        btnAct.className = 'search-mode-pill pb-2 border-b-2 border-[#273303] text-[#273303] font-bold flex items-center gap-2 cursor-pointer transition';
-        btnChalet.className = 'search-mode-pill pb-2 border-b-2 border-transparent text-slate-400 hover:text-zinc-900 flex items-center gap-2 cursor-pointer transition';
+        btnAct.className = 'search-mode-pill pb-2 border-b-2 border-[#273303] text-[#273303] font-medium flex items-center gap-2 cursor-pointer transition';
+        btnChalet.className = 'search-mode-pill pb-2 border-b-2 border-transparent text-slate-600 hover:text-zinc-900 flex items-center gap-2 cursor-pointer transition';
         input.placeholder = 'Where to explore? (e.g. Cameron, Rapids, Alps)';
         showToast('Switched to Eco-Activities & Expeditions inventory');
       } else {
-        btnChalet.className = 'search-mode-pill pb-2 border-b-2 border-[#273303] text-[#273303] font-bold flex items-center gap-2 cursor-pointer transition';
-        btnAct.className = 'search-mode-pill pb-2 border-b-2 border-transparent text-slate-400 hover:text-zinc-900 flex items-center gap-2 cursor-pointer transition';
+        btnChalet.className = 'search-mode-pill pb-2 border-b-2 border-[#273303] text-[#273303] font-medium flex items-center gap-2 cursor-pointer transition';
+        btnAct.className = 'search-mode-pill pb-2 border-b-2 border-transparent text-slate-600 hover:text-zinc-900 flex items-center gap-2 cursor-pointer transition';
         input.placeholder = 'Search Alpine Chalet or Lodge...';
         showToast('Switched to Alpine Chalets & Lodges allotment');
       }
@@ -1472,9 +1472,9 @@
         const isInRange = calStartDate && calEndDate && dStr > calStartDate && dStr < calEndDate;
 
         if (isStart || isEnd) {
-          btn.className += 'bg-[#273303] text-white font-bold shadow-xs scale-105';
+          btn.className += 'bg-[#273303] text-white font-medium shadow-xs scale-105';
         } else if (isInRange) {
-          btn.className += 'bg-[#273303]/15 text-[#273303] font-bold rounded-none';
+          btn.className += 'bg-[#273303]/15 text-[#273303] font-medium rounded-none';
         } else {
           btn.className += 'hover:bg-slate-100 text-zinc-800';
         }
@@ -1594,7 +1594,7 @@
         const itemVal = it.getAttribute('data-val');
         const check = it.querySelector('.budget-check');
         if (itemVal === val) {
-          it.className = 'budget-option-item px-3 py-2 rounded-2xl cursor-pointer flex items-center justify-between bg-[#273303]/10 text-[#273303] font-bold transition';
+          it.className = 'budget-option-item px-3 py-2 rounded-2xl cursor-pointer flex items-center justify-between bg-[#273303]/10 text-[#273303] font-medium transition';
           check.classList.remove('hidden');
         } else {
           it.className = 'budget-option-item px-3 py-2 rounded-2xl cursor-pointer flex items-center justify-between hover:bg-slate-50 text-zinc-800 transition font-medium';
@@ -1722,7 +1722,7 @@
         countLabel.textContent = `Found ${matchedCount} verified eco-adventures matching your search`;
         document.getElementById('searchActiveTag').textContent = destQuery ? `"${destQuery}"` : `Tier: ${budgetFilter}`;
       } else {
-        countLabel.textContent = `Showing all ${matchedCount} curated overseas tours`;
+        countLabel.textContent = `Showing all ${matchedCount} overseas tours`;
         document.getElementById('searchActiveTag').textContent = 'All Sanctuaries';
       }
 
@@ -1765,7 +1765,7 @@
 
     function showAllToursAlert() {
       resetAllFilters();
-      showToast('All curated overseas tours and safari packages displayed.');
+      showToast('All overseas tours and safari packages displayed.');
     }
 
     // Step Activator in Section 5
@@ -1773,11 +1773,11 @@
       document.querySelectorAll('.step-card').forEach(c => {
         c.className = 'step-card bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-xs flex items-start gap-4 hover:border-slate-300 transition cursor-pointer';
         const badge = c.querySelector('.step-badge');
-        badge.className = 'step-badge w-9 h-9 rounded-full bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 font-bold text-xs shadow-xs';
+        badge.className = 'step-badge w-9 h-9 rounded-full bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 font-medium text-xs shadow-xs';
       });
       el.className = 'step-card bg-white rounded-2xl p-4 sm:p-5 border-2 border-[#273303] shadow-sm flex items-start gap-4 transition cursor-pointer';
       const activeBadge = el.querySelector('.step-badge');
-      activeBadge.className = 'step-badge w-9 h-9 rounded-full bg-[#273303] text-white flex items-center justify-center shrink-0 font-bold text-xs shadow-xs';
+      activeBadge.className = 'step-badge w-9 h-9 rounded-full bg-[#273303] text-white flex items-center justify-center shrink-0 font-medium text-xs shadow-xs';
       showToast(`Step ${stepNum} selected: ${el.querySelector('h3').textContent}`);
     }
 
@@ -1867,11 +1867,11 @@
 
       if (tab === 'signin') {
         signInBtn.className = 'pb-2 border-b-2 border-[#273303] text-[#273303] cursor-pointer';
-        regBtn.className = 'pb-2 border-b-2 border-transparent text-slate-400 hover:text-zinc-900 cursor-pointer';
+        regBtn.className = 'pb-2 border-b-2 border-transparent text-slate-600 hover:text-zinc-900 cursor-pointer';
         submitBtn.textContent = 'Sign In to Zelatan';
       } else {
         regBtn.className = 'pb-2 border-b-2 border-[#273303] text-[#273303] cursor-pointer';
-        signInBtn.className = 'pb-2 border-b-2 border-transparent text-slate-400 hover:text-zinc-900 cursor-pointer';
+        signInBtn.className = 'pb-2 border-b-2 border-transparent text-slate-600 hover:text-zinc-900 cursor-pointer';
         submitBtn.textContent = 'Create Zelatan Account';
       }
     }

@@ -59,8 +59,8 @@ p {
 }
 .mono {
   font: 11px/1.5 var(--mono);
-  letter-spacing: 0.045em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  
 }
 .arrow {
   width: 18px;
@@ -103,7 +103,7 @@ p {
 }
 .wordmark {
   font-size: 29px;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: -0.075em;
   line-height: 1;
 }
@@ -113,8 +113,8 @@ p {
 .identity-label {
   border-left: 1px solid var(--hairline);
   padding-left: 24px;
-  font-size: 9px;
-  letter-spacing: 0.12em;
+  font-size: 12px;
+  letter-spacing: 0;
 }
 .masthead nav {
   display: flex;
@@ -222,7 +222,7 @@ p {
 .button:hover .arrow,
 .text-link:hover .arrow,
 .nav-index:hover .arrow {
-  transform: translate(3px, -3px);
+  
 }
 .text-link {
   display: inline-flex;
@@ -235,7 +235,7 @@ p {
 .hero-note {
   margin-top: 24px;
   color: var(--secondary);
-  font-size: 10px;
+  font-size: 12px;
 }
 .hero-art {
   position: relative;
@@ -396,7 +396,7 @@ p {
 .hero-stats dd {
   margin: 0;
   color: var(--secondary);
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.5;
 }
 .collection {
@@ -452,7 +452,7 @@ p {
 }
 .collection-note {
   color: var(--secondary);
-  font-size: 10px;
+  font-size: 12px;
 }
 .template-grid {
   display: grid;
@@ -482,7 +482,7 @@ p {
   justify-content: space-between;
   gap: 6px 12px;
   margin-bottom: 14px;
-  font-size: 10px;
+  font-size: 12px;
   color: var(--secondary);
 }
 .template-topline .preset-number {
@@ -501,7 +501,7 @@ p {
     border-color 0.3s;
 }
 .preview-bezel:hover {
-  transform: translateY(-4px);
+  
   box-shadow: 0 16px 35px color-mix(in srgb, var(--primary) 9%, transparent);
   border-color: var(--border);
 }
@@ -526,7 +526,7 @@ p {
   transition: transform 0.85s var(--ease);
 }
 .preview-bezel:hover .template-screen img {
-  transform: translateY(-24px);
+  
 }
 .preview-open {
   position: absolute;
@@ -595,7 +595,7 @@ p {
   min-width: 0;
   max-width: calc(100% - 65px);
   color: var(--secondary);
-  font-size: 10px;
+  font-size: 12px;
   line-height: 1.6;
 }
 .swatches {
@@ -630,10 +630,10 @@ p {
   gap: 16px;
   min-height: 44px;
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
 }
 .storefront-link:hover .arrow {
-  transform: translate(3px, -3px);
+  
 }
 .document-links {
   display: flex;
@@ -655,7 +655,7 @@ p {
 .preview-disclaimer {
   margin-top: 44px;
   color: var(--secondary);
-  font-size: 10px;
+  font-size: 12px;
 }
 .system {
   padding: 64px 0;
@@ -709,7 +709,7 @@ p {
 }
 .system-note {
   margin-top: 20px;
-  font-size: 10px;
+  font-size: 12px;
 }
 .footer {
   padding: 32px 0;
@@ -722,10 +722,10 @@ p {
 }
 .footer-note {
   color: var(--secondary);
-  font-size: 10px;
+  font-size: 12px;
 }
 .footer .text-link {
-  font-size: 11px;
+  font-size: 12px;
 }
 @keyframes window-drift {
   0%,
@@ -845,7 +845,7 @@ p {
     font-size: 26px;
   }
   .hero-stats dd {
-    font-size: 10px;
+    font-size: 12px;
   }
   .collection {
     padding: 48px 0 64px;
@@ -917,7 +917,7 @@ p {
   }
   .masthead nav {
     gap: 18px;
-    font-size: 11px;
+    font-size: 12px;
   }
   .nav-index {
     display: none;
@@ -926,7 +926,7 @@ p {
     padding: 38px 0 24px;
   }
   .eyebrow {
-    font-size: 9px;
+    font-size: 12px;
     gap: 8px;
   }
   .hero h1 {
@@ -954,7 +954,7 @@ p {
     min-height: 48px;
   }
   .hero-note {
-    font-size: 9px;
+    font-size: 12px;
     margin-top: 17px;
   }
   .hero-art {
@@ -965,7 +965,7 @@ p {
     inset: 55px 0 15px;
   }
   .hero-art:after {
-    font-size: 7px;
+    font-size: 12px;
   }
   .hero-front {
     width: 82%;
@@ -993,11 +993,11 @@ p {
   .hero-art .window-bar {
     height: 22px;
     padding-inline: 8px;
-    font-size: 6px;
+    font-size: 12px;
   }
   .hero-art .window-caption {
     min-height: 28px;
-    font-size: 7px;
+    font-size: 12px;
     padding: 6px 8px;
     gap: 8px;
   }
@@ -1028,7 +1028,7 @@ p {
   }
   .hero-stats dd {
     margin-top: 8px;
-    font-size: 9px;
+    font-size: 12px;
   }
   .section-heading {
     display: block;
@@ -1069,7 +1069,7 @@ p {
     gap: 42px;
   }
   .template-topline {
-    font-size: 10px;
+    font-size: 12px;
   }
   .template-identity h3 {
     font-size: 23px;
@@ -1144,7 +1144,7 @@ p {
   }
   .window-bar {
     padding-inline: 8px;
-    font-size: 7px;
+    font-size: 12px;
   }
   .template-actions {
     flex-direction: column;

@@ -82,7 +82,7 @@ body .ui-select-option[data-active="true"] {
 body .ui-select-option:is([aria-selected="true"], [aria-pressed="true"]) {
   background: var(--primary);
   color: var(--onPrimary);
-  font-weight: 700;
+  font-weight: 600;
 }
 body .ui-select-empty {
   padding: 12px;

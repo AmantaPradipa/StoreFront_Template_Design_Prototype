@@ -7,7 +7,7 @@
   <meta name="description" content="Khatulistiwa Explorer — Overland volcanic tours, dive expeditions, and custom multi-supplier trips across Indonesia. Powered by Ortasys S4.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     /* Ortasys S4 Storefront #4 · Khatulistiwa Explorer Tokens (design/khatulistiwa_explorer_design.md) */
@@ -48,6 +48,7 @@
     };
   </script>
   <style>
+    html input::placeholder, html textarea::placeholder { color: #6b7280; opacity: 1; }
     :root { color-scheme: light; }
     body { font-family: 'Public Sans', system-ui, sans-serif; background-color: #FEFCE8; color: #09090B; }
     .tnum { font-variant-numeric: tabular-nums; font-feature-settings: 'tnum' on; }
@@ -61,7 +62,7 @@
       transition: transform 0.1s ease, box-shadow 0.1s ease;
     }
     .neo-btn:hover {
-      transform: translate(2px, 2px);
+      
       box-shadow: 2px 2px 0px #18181B;
     }
     .neo-btn:active {
@@ -86,13 +87,13 @@
   <header class="border-b-2 border-borderStrong bg-surface sticky top-0 z-40">
     <div class="max-w-container mx-auto grid grid-cols-12 items-stretch min-h-[64px]">
       <div class="col-span-8 sm:col-span-4 px-5 py-3 border-r-2 border-borderStrong flex items-center gap-3">
-        <a href="#home" class="flex items-center gap-2.5 font-display text-[20px] font-bold tracking-tight text-ink">
-          <span class="w-8 h-8 rounded-sm bg-tertiary text-white flex items-center justify-center font-mono font-bold text-base border-2 border-borderStrong shadow-hardSm">K</span>
+        <a href="#home" class="flex items-center gap-2.5 font-display text-[20px] font-medium tracking-tight text-ink">
+          <span class="w-8 h-8 rounded-sm bg-tertiary text-white flex items-center justify-center font-mono font-medium text-base border-2 border-borderStrong shadow-hardSm">K</span>
           KHATULISTIWA
         </a>
       </div>
 
-      <nav class="hidden md:flex col-span-5 px-4 items-center justify-center gap-1 font-display text-[14px] font-bold" aria-label="Main Navigation">
+      <nav class="hidden md:flex col-span-5 px-4 items-center justify-center gap-1 font-display text-[14px] font-medium" aria-label="Main Navigation">
         <a href="#workbench" class="px-3 py-2 rounded-sm bg-surface-muted border-2 border-borderStrong shadow-hardSm text-ink">Workbench</a>
         <a href="#hotels" class="px-3 py-2 rounded-sm text-secondary hover:text-ink">Expeditions</a>
         <a href="#tours" class="px-3 py-2 rounded-sm text-secondary hover:text-ink">Tours &amp; Activities</a>
@@ -100,12 +101,12 @@
       </nav>
 
       <div class="col-span-4 sm:col-span-8 md:col-span-3 px-4 py-2 border-l-2 border-borderStrong flex items-center justify-end gap-3 bg-canvas">
-        <div class="hidden sm:flex flex-col text-right font-mono text-[11px] text-secondary">
-          <span class="font-bold text-ink">TELEMETRY: LIVE</span>
+        <div class="hidden sm:flex flex-col text-right font-mono text-xs text-secondary">
+          <span class="font-medium text-ink">TELEMETRY: LIVE</span>
           <span>CURRENCY: IDR</span>
         </div>
-        <a href="#tripRail" class="neo-btn h-10 px-4 rounded-sm bg-tertiary text-white font-display text-[13px] font-bold flex items-center gap-2">
-          Trip <span class="bg-black/30 px-1.5 py-0.5 rounded font-mono text-[11px]" data-trip-count>0</span>
+        <a href="#tripRail" class="neo-btn h-10 px-4 rounded-sm bg-tertiary text-white font-display text-[13px] font-medium flex items-center gap-2">
+          Trip <span class="bg-black/30 px-1.5 py-0.5 rounded font-mono text-xs" data-trip-count>0</span>
         </a>
       </div>
     </div>
@@ -118,16 +119,16 @@
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b-2 border-borderStrong">
         <div>
           <div class="flex items-center gap-2">
-            <span class="w-3 h-3 rounded-full bg-success animate-ping"></span>
-            <span class="font-mono text-[12px] font-bold text-success uppercase tracking-wider">Multi-Supplier Engine Active</span>
+            <span class="w-3 h-3 rounded-full bg-success hidden"></span>
+            <span class="font-mono text-[12px] font-medium text-success">Multi-Supplier Engine Active</span>
           </div>
-          <h1 id="benchTitle" class="mt-1 font-display text-[28px] sm:text-[34px] font-bold tracking-tight text-ink">Expedition Search Workbench</h1>
+          <h1 id="benchTitle" class="mt-1 font-display text-[28px] sm:text-[34px] font-medium tracking-tight text-ink">Expedition Search Workbench</h1>
           <p class="font-mono text-[12px] text-secondary mt-0.5">DIRECT CONNECTION // FLIGHTLESS OVERLAND, DIVE &amp; ECO STAYS</p>
         </div>
 
         <div class="inline-flex rounded-sm border-2 border-borderStrong bg-surface-muted p-1 self-start sm:self-auto" role="tablist">
-          <button type="button" role="tab" data-mode="hotels" aria-selected="true" class="mode-tab px-5 py-2 font-display text-[13px] font-bold rounded-sm transition-all bg-primary text-white">Hotels &amp; Basecamps</button>
-          <button type="button" role="tab" data-mode="activities" aria-selected="false" class="mode-tab px-5 py-2 font-display text-[13px] font-bold rounded-sm transition-all text-secondary">Tours &amp; Activities</button>
+          <button type="button" role="tab" data-mode="hotels" aria-selected="true" class="mode-tab px-5 py-2 font-display text-[13px] font-medium rounded-sm transition-colors bg-primary text-white">Hotels &amp; Basecamps</button>
+          <button type="button" role="tab" data-mode="activities" aria-selected="false" class="mode-tab px-5 py-2 font-display text-[13px] font-medium rounded-sm transition-colors text-secondary">Tours &amp; Activities</button>
         </div>
       </div>
 
@@ -135,69 +136,69 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4">
           <!-- Destination Field -->
           <label class="lg:col-span-4 flex flex-col gap-1">
-            <span class="font-mono text-[12px] font-bold text-ink uppercase" data-dest-label>Target Destination</span>
+            <span class="font-mono text-[12px] font-medium text-ink" data-dest-label>Target Destination</span>
             <input id="dest" list="destList" placeholder="Bromo, Komodo, Kawah Ijen, Raja Ampat…" autocomplete="off" class="h-12 px-3.5 rounded-sm bg-canvas border-2 border-borderStrong font-mono text-[13px] focus:bg-white focus:outline-none">
             <datalist id="destList"></datalist>
           </label>
 
           <!-- Dates -->
           <label class="lg:col-span-2 flex flex-col gap-1" data-hotel-only>
-            <span class="font-mono text-[12px] font-bold text-ink uppercase">Check-in</span>
+            <span class="font-mono text-[12px] font-medium text-ink">Check-in</span>
             <input id="checkIn" type="date" aria-describedby="dateCapHint" class="tnum h-12 px-3 rounded-sm bg-canvas border-2 border-borderStrong font-mono text-[13px] focus:bg-white focus:outline-none">
           </label>
           <label class="lg:col-span-2 flex flex-col gap-1" data-hotel-only>
-            <span class="font-mono text-[12px] font-bold text-ink uppercase">Check-out</span>
+            <span class="font-mono text-[12px] font-medium text-ink">Check-out</span>
             <input id="checkOut" type="date" aria-describedby="dateCapHint" class="tnum h-12 px-3 rounded-sm bg-canvas border-2 border-borderStrong font-mono text-[13px] focus:bg-white focus:outline-none">
           </label>
 
           <label class="lg:col-span-4 flex flex-col gap-1 hidden" data-activity-only>
-            <span class="font-mono text-[12px] font-bold text-ink uppercase">Activity Departure Date</span>
+            <span class="font-mono text-[12px] font-medium text-ink">Activity Departure Date</span>
             <input id="actDate" type="date" class="tnum h-12 px-3.5 rounded-sm bg-canvas border-2 border-borderStrong font-mono text-[13px] focus:bg-white focus:outline-none">
           </label>
 
           <!-- Stepper Matrix -->
           <div class="lg:col-span-4 grid grid-cols-3 gap-2">
             <div class="flex flex-col gap-1" data-hotel-only>
-              <span id="lbl-rooms" class="font-mono text-[11px] font-bold text-secondary uppercase">Rooms</span>
+              <span id="lbl-rooms" class="font-mono text-xs font-medium text-secondary">Rooms</span>
               <div class="stepper flex items-center h-12 rounded-sm bg-canvas border-2 border-borderStrong" role="group" aria-labelledby="lbl-rooms">
-                <button type="button" class="w-8 h-full font-bold text-[18px] text-ink hover:bg-surface-muted" data-step="rooms" data-dir="-1" aria-label="Decrease rooms">−</button>
-                <input id="rooms" type="number" min="1" max="9" value="1" inputmode="numeric" aria-labelledby="lbl-rooms" class="tnum font-mono w-full min-w-0 text-center bg-transparent text-[13px] font-bold focus:outline-none">
-                <button type="button" class="w-8 h-full font-bold text-[18px] text-ink hover:bg-surface-muted" data-step="rooms" data-dir="1" aria-label="Increase rooms">+</button>
+                <button type="button" class="w-8 h-full font-medium text-[18px] text-ink hover:bg-surface-muted" data-step="rooms" data-dir="-1" aria-label="Decrease rooms">−</button>
+                <input id="rooms" type="number" min="1" max="9" value="1" inputmode="numeric" aria-labelledby="lbl-rooms" class="tnum font-mono w-full min-w-0 text-center bg-transparent text-[13px] font-medium focus:outline-none">
+                <button type="button" class="w-8 h-full font-medium text-[18px] text-ink hover:bg-surface-muted" data-step="rooms" data-dir="1" aria-label="Increase rooms">+</button>
               </div>
             </div>
             <div class="flex flex-col gap-1">
-              <span id="lbl-adults" class="font-mono text-[11px] font-bold text-secondary uppercase" data-adults-label>Adults</span>
+              <span id="lbl-adults" class="font-mono text-xs font-medium text-secondary" data-adults-label>Adults</span>
               <div class="stepper flex items-center h-12 rounded-sm bg-canvas border-2 border-borderStrong" role="group" aria-labelledby="lbl-adults">
-                <button type="button" class="w-8 h-full font-bold text-[18px] text-ink hover:bg-surface-muted" data-step="adults" data-dir="-1" aria-label="Decrease adults">−</button>
-                <input id="adults" type="number" min="1" max="20" value="2" inputmode="numeric" aria-labelledby="lbl-adults" class="tnum font-mono w-full min-w-0 text-center bg-transparent text-[13px] font-bold focus:outline-none">
-                <button type="button" class="w-8 h-full font-bold text-[18px] text-ink hover:bg-surface-muted" data-step="adults" data-dir="1" aria-label="Increase adults">+</button>
+                <button type="button" class="w-8 h-full font-medium text-[18px] text-ink hover:bg-surface-muted" data-step="adults" data-dir="-1" aria-label="Decrease adults">−</button>
+                <input id="adults" type="number" min="1" max="20" value="2" inputmode="numeric" aria-labelledby="lbl-adults" class="tnum font-mono w-full min-w-0 text-center bg-transparent text-[13px] font-medium focus:outline-none">
+                <button type="button" class="w-8 h-full font-medium text-[18px] text-ink hover:bg-surface-muted" data-step="adults" data-dir="1" aria-label="Increase adults">+</button>
               </div>
             </div>
             <div class="flex flex-col gap-1">
-              <span id="lbl-children" class="font-mono text-[11px] font-bold text-secondary uppercase" data-children-label>Kids</span>
+              <span id="lbl-children" class="font-mono text-xs font-medium text-secondary" data-children-label>Kids</span>
               <div class="stepper flex items-center h-12 rounded-sm bg-canvas border-2 border-borderStrong" role="group" aria-labelledby="lbl-children">
-                <button type="button" class="w-8 h-full font-bold text-[18px] text-ink hover:bg-surface-muted" data-step="children" data-dir="-1" aria-label="Decrease children">−</button>
-                <input id="qChildren" type="number" min="0" max="20" value="0" inputmode="numeric" aria-labelledby="lbl-children" class="tnum font-mono w-full min-w-0 text-center bg-transparent text-[13px] font-bold focus:outline-none">
-                <button type="button" class="w-8 h-full font-bold text-[18px] text-ink hover:bg-surface-muted" data-step="children" data-dir="1" aria-label="Increase children">+</button>
+                <button type="button" class="w-8 h-full font-medium text-[18px] text-ink hover:bg-surface-muted" data-step="children" data-dir="-1" aria-label="Decrease children">−</button>
+                <input id="qChildren" type="number" min="0" max="20" value="0" inputmode="numeric" aria-labelledby="lbl-children" class="tnum font-mono w-full min-w-0 text-center bg-transparent text-[13px] font-medium focus:outline-none">
+                <button type="button" class="w-8 h-full font-medium text-[18px] text-ink hover:bg-surface-muted" data-step="children" data-dir="1" aria-label="Increase children">+</button>
               </div>
             </div>
           </div>
         </div>
 
         <p id="dateCapHint" class="mt-3 font-mono text-[12px] text-secondary" data-hotel-only>PROTOCOL: MAXIMUM 30 NIGHTS PER BOOKING // UNIFORM ROOM OCCUPANCY ENFORCED</p>
-        <div id="formErrors" class="mt-2 font-mono text-[13px] font-bold text-danger" role="alert" aria-live="assertive"></div>
+        <div id="formErrors" class="mt-2 font-mono text-[13px] font-medium text-danger" role="alert" aria-live="assertive"></div>
 
         <!-- Perforated Live Stamp Bar -->
         <div class="mt-6 pt-5 border-t-2 border-dashed border-borderStrong flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div class="flex items-center gap-3">
-            <div class="w-3 h-3 rounded-full bg-success animate-pulse"></div>
+            <div class="w-3 h-3 rounded-full bg-success"></div>
             <div>
-              <p class="font-mono text-[13px] font-bold text-ink">Every price is checked live when you ask for it</p>
+              <p class="font-mono text-[13px] font-medium text-ink">Every price is checked live when you ask for it</p>
               <p id="summary" class="font-mono text-[12px] text-secondary">Awaiting date telemetry parameters</p>
             </div>
           </div>
 
-          <button id="checkBtn" type="submit" class="neo-btn h-12 px-8 rounded-sm bg-tertiary text-white font-display text-[14px] font-bold tracking-wide flex items-center justify-center gap-2">
+          <button id="checkBtn" type="submit" class="neo-btn h-12 px-8 rounded-sm bg-tertiary text-white font-display text-[14px] font-medium flex items-center justify-center gap-2">
             <span data-btn-label>EXECUTE LIVE PRICE CHECK</span>
           </button>
         </div>
@@ -211,17 +212,17 @@
       <section id="hotels" class="lg:col-span-8" aria-labelledby="inventoryTitle">
         <div class="flex items-center justify-between gap-4 mb-6">
           <div>
-            <h2 id="inventoryTitle" class="font-display text-[26px] font-bold tracking-tight text-ink">Field Inventory &amp; Expeditions</h2>
+            <h2 id="inventoryTitle" class="font-display text-[26px] font-medium tracking-tight text-ink">Field Inventory &amp; Expeditions</h2>
             <p id="resultsNote" class="font-mono text-[12px] text-secondary">SAMPLE MOCKUP DATA ONLY // DYNAMIC RETAIL TOTALS</p>
           </div>
-          <span class="px-2.5 py-1 rounded-sm bg-surface border border-borderStrong font-mono text-[11px] font-bold">Illustrative Sample Data</span>
+          <span class="px-2.5 py-1 rounded-sm bg-surface border border-borderStrong font-mono text-xs font-medium">Illustrative Sample Data</span>
         </div>
 
         <div id="results" class="grid sm:grid-cols-2 gap-6"></div>
 
         <!-- TOURS & ACTIVITIES EXPANDED LIST -->
         <div id="tours" class="mt-14 pt-10 border-t-2 border-borderStrong">
-          <h3 class="font-display text-[22px] font-bold text-ink mb-4">Adrenaline Overland Expeditions</h3>
+          <h3 class="font-display text-[22px] font-medium text-ink mb-4">Adrenaline Overland Expeditions</h3>
           <div id="tourList" class="grid sm:grid-cols-2 gap-4"></div>
         </div>
       </section>
@@ -230,23 +231,23 @@
       <aside id="tripRail" class="lg:col-span-4 lg:sticky lg:top-24 neo-card rounded-lg bg-surface p-5 sm:p-6" aria-labelledby="railTitle">
         <div class="flex items-center justify-between pb-4 border-b-2 border-borderStrong">
           <div>
-            <h2 id="railTitle" class="font-display text-[20px] font-bold text-ink">Build Your Trip Rail</h2>
-            <p class="font-mono text-[11px] text-secondary">MULTI-SUPPLIER ITINERARY BUILDER</p>
+            <h2 id="railTitle" class="font-display text-[20px] font-medium text-ink">Build Your Trip Rail</h2>
+            <p class="font-mono text-xs text-secondary">MULTI-SUPPLIER ITINERARY BUILDER</p>
           </div>
-          <span class="w-7 h-7 rounded-full bg-primary text-white font-mono text-[12px] font-bold flex items-center justify-center" data-trip-count>0</span>
+          <span class="w-7 h-7 rounded-full bg-primary text-white font-mono text-[12px] font-medium flex items-center justify-center" data-trip-count>0</span>
         </div>
 
         <div id="railItems" class="py-4 divide-y border-dashed border-borderStrong min-h-[160px] flex flex-col gap-3"></div>
 
         <div class="pt-4 border-t-2 border-borderStrong flex flex-col gap-3">
           <div class="flex items-baseline justify-between font-mono">
-            <span class="text-[12px] font-bold text-secondary uppercase">Consolidated Total:</span>
-            <span id="railTotal" class="text-[20px] font-bold text-ink">Rp 0</span>
+            <span class="text-[12px] font-medium text-secondary">Consolidated Total:</span>
+            <span id="railTotal" class="text-[20px] font-medium text-ink">Rp 0</span>
           </div>
-          <button id="railPayBtn" type="button" class="neo-btn h-12 w-full rounded-sm bg-primary text-white font-display text-[14px] font-bold tracking-wide disabled:opacity-40 disabled:cursor-not-allowed">
+          <button id="railPayBtn" type="button" class="neo-btn h-12 w-full rounded-sm bg-primary text-white font-display text-[14px] font-medium disabled:opacity-40 disabled:cursor-not-allowed">
             PROCEED TO SETTLEMENT
           </button>
-          <div class="font-mono text-[11px] text-secondary text-center">
+          <div class="font-mono text-xs text-secondary text-center">
             RAILS: DOKU &amp; SNAP BI GUARANTEED
           </div>
           <p id="railNote" class="text-[12px] font-mono text-tertiary text-center" aria-live="polite"></p>
@@ -256,21 +257,21 @@
 
     <!-- ============ 3-BOX BORDERED "WHY TRAVEL WITH US" STRIP ============ -->
     <section id="why" class="mt-20 pt-10 border-t-2 border-borderStrong" aria-labelledby="whyTitle">
-      <h2 id="whyTitle" class="font-display text-[26px] font-bold text-ink mb-6">Expedition Dispatch · Why Khatulistiwa</h2>
+      <h2 id="whyTitle" class="font-display text-[26px] font-medium text-ink mb-6">Expedition Dispatch · Why Khatulistiwa</h2>
       <div class="grid md:grid-cols-3 gap-6">
         <div class="neo-card rounded-lg bg-surface p-6 flex flex-col gap-3">
-          <span class="font-mono text-[14px] font-bold text-tertiary bg-surface-muted px-2 py-0.5 rounded-sm self-start border border-borderStrong">FIELD PROTOCOL 01</span>
-          <h3 class="font-display text-[20px] font-bold text-ink">Zero Generic Soft Tourism</h3>
+          <span class="font-mono text-[14px] font-medium text-tertiary bg-surface-muted px-2 py-0.5 rounded-sm self-start border border-borderStrong">FIELD PROTOCOL 01</span>
+          <h3 class="font-display text-[20px] font-medium text-ink">Zero Generic Soft Tourism</h3>
           <p class="text-[14px] text-secondary leading-relaxed">Direct partnerships with volcano park guides, dive masters in Komodo and Raja Ampat, and overland 4WD drivers.</p>
         </div>
         <div class="neo-card rounded-lg bg-surface p-6 flex flex-col gap-3">
-          <span class="font-mono text-[14px] font-bold text-tertiary bg-surface-muted px-2 py-0.5 rounded-sm self-start border border-borderStrong">FIELD PROTOCOL 02</span>
-          <h3 class="font-display text-[20px] font-bold text-ink">Live Checked Rates</h3>
+          <span class="font-mono text-[14px] font-medium text-tertiary bg-surface-muted px-2 py-0.5 rounded-sm self-start border border-borderStrong">FIELD PROTOCOL 02</span>
+          <h3 class="font-display text-[20px] font-medium text-ink">Live Checked Rates</h3>
           <p class="text-[14px] text-secondary leading-relaxed">"Every price is checked live when you ask for it". All prices calculated in real-time across your exact rooms and nights.</p>
         </div>
         <div class="neo-card rounded-lg bg-surface p-6 flex flex-col gap-3">
-          <span class="font-mono text-[14px] font-bold text-tertiary bg-surface-muted px-2 py-0.5 rounded-sm self-start border border-borderStrong">FIELD PROTOCOL 03</span>
-          <h3 class="font-display text-[20px] font-bold text-ink">B2B Wholesale Shield</h3>
+          <span class="font-mono text-[14px] font-medium text-tertiary bg-surface-muted px-2 py-0.5 rounded-sm self-start border border-borderStrong">FIELD PROTOCOL 03</span>
+          <h3 class="font-display text-[20px] font-medium text-ink">B2B Wholesale Shield</h3>
           <p class="text-[14px] text-secondary leading-relaxed">Operated on the Ortasys multi-supplier core. Net rates are locked; guests receive clean, deterministic retail vouchers.</p>
         </div>
       </div>
@@ -280,8 +281,8 @@
     <section id="contact" class="mt-20 neo-card rounded-lg bg-primary text-white p-8" aria-labelledby="contactTitle">
       <div class="grid md:grid-cols-12 gap-8 items-center">
         <div class="md:col-span-5">
-          <span class="font-mono text-[12px] font-bold text-tertiary uppercase">Communications Station</span>
-          <h2 id="contactTitle" class="mt-1 font-display text-[30px] font-bold">Custom Expedition Inquiries</h2>
+          <span class="font-mono text-[12px] font-medium text-tertiary">Communications Station</span>
+          <h2 id="contactTitle" class="mt-1 font-display text-[30px] font-medium">Custom Expedition Inquiries</h2>
           <p class="mt-3 text-[14px] text-white/80 leading-relaxed">Planning a 14-day trans-Flores overland or deep Raja Ampat liveaboard? Submit your coordinates to our field leaders.</p>
         </div>
         <form id="contactForm" class="md:col-span-7 grid sm:grid-cols-2 gap-4" novalidate>
@@ -289,7 +290,7 @@
           <input required type="email" name="email" placeholder="Radio Email Address" class="h-11 px-3 rounded-sm bg-white text-ink font-mono text-[13px] border-2 border-borderStrong focus:outline-none">
           <textarea required name="msg" rows="3" placeholder="Expedition route details, group size, equipment needs..." class="sm:col-span-2 p-3 rounded-sm bg-white text-ink font-mono text-[13px] border-2 border-borderStrong focus:outline-none"></textarea>
           <div class="sm:col-span-2 flex items-center justify-between">
-            <button class="neo-btn h-11 px-6 rounded-sm bg-tertiary hover:bg-tertiary-hover text-white font-display text-[13px] font-bold">TRANSMIT BRIEF</button>
+            <button class="neo-btn h-11 px-6 rounded-sm bg-tertiary hover:bg-tertiary-hover text-white font-display text-[13px] font-medium">TRANSMIT BRIEF</button>
             <p id="contactNote" class="font-mono text-[12px] text-tertiary" aria-live="polite"></p>
           </div>
         </form>
@@ -302,14 +303,14 @@
     <div class="max-w-container mx-auto px-4 sm:px-6">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
         <div>
-          <span class="font-display text-[24px] font-bold text-ink">KHATULISTIWA EXPLORER</span>
+          <span class="font-display text-[24px] font-medium text-ink">KHATULISTIWA EXPLORER</span>
           <p class="font-mono text-[12px] text-secondary mt-1">ORTASYS S4 WHITE-LABEL EXPEDITION ENGINE // SECURED DOKU &amp; SNAP BI</p>
         </div>
         <div class="font-mono text-[12px] text-secondary">
           © <span id="year"></span> KHATULISTIWA EXPLORER. ALL MOCKUP RATES ARE ILLUSTRATIVE.
         </div>
       </div>
-      <p class="mt-6 text-[11px] font-mono text-secondary/70 leading-relaxed">
+      <p class="mt-6 text-xs font-mono text-secondary/70 leading-relaxed">
         Photography credits:
         <a class="underline" href="https://commons.wikimedia.org/wiki/File:Mount_Bromo,_Java,_Indonesia,_20220820_0611_9485.jpg">“Mount Bromo”</a> by Jakub Hałun, <a class="underline" href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>;
         <a class="underline" href="https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0929_2659.jpg">“Padar Island”</a> by Jakub Hałun, <a class="underline" href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>;
@@ -321,7 +322,7 @@
     </div>
   </footer>
 
-  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-primary text-white border-2 border-borderStrong shadow-hard px-6 py-2.5 font-mono text-[13px] font-bold" role="status" aria-live="polite"></div>
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-primary text-white border-2 border-borderStrong shadow-hard px-6 py-2.5 font-mono text-[13px] font-medium" role="status" aria-live="polite"></div>
 
   <script>
   (() => {
@@ -402,7 +403,7 @@
       $$('.mode-tab').forEach(t => {
         const on = t.dataset.mode === state.mode;
         t.setAttribute('aria-selected', on);
-        t.className = `mode-tab px-5 py-2 font-display text-[13px] font-bold rounded-sm transition-all ${on ? 'bg-primary text-white shadow-hardSm' : 'text-secondary'}`;
+        t.className = `mode-tab px-5 py-2 font-display text-[13px] font-medium rounded-sm transition-colors ${on ? 'bg-primary text-white shadow-hardSm' : 'text-secondary'}`;
       });
       const hotels = state.mode === 'hotels';
       $$('[data-hotel-only]').forEach(n => n.classList.toggle('hidden', !hotels));
@@ -422,23 +423,23 @@
         const total = isHotels ? stayTotal(it) : actTotal(it);
         const sub = isHotels ? `${idr.format(roomRate(it))} / rm / nt` : `${idr.format(it.perPerson)} / person`;
         const priceHTML = state.checking
-          ? `<div class="h-8 w-28 bg-surface-muted animate-pulse"></div>`
+          ? `<div class="h-8 w-28 bg-surface-muted"></div>`
           : state.priced
-            ? `<div class="font-mono"><p class="text-[18px] font-bold text-ink">${idr.format(total)}</p><p class="text-[11px] text-secondary">${sub}</p></div>`
-            : `<p class="font-mono text-[11px] text-secondary uppercase">[ Check Live Price ]</p>`;
+            ? `<div class="font-mono"><p class="text-[18px] font-medium text-ink">${idr.format(total)}</p><p class="text-xs text-secondary">${sub}</p></div>`
+            : `<p class="font-mono text-xs text-secondary">[ Check Live Price ]</p>`;
 
         return `
         <article class="neo-card rounded-md bg-surface overflow-hidden flex flex-col">
           <div class="relative aspect-[16/10] bg-surface-muted border-b-2 border-borderStrong">
             <img src="${it.img}" alt="${it.alt}" loading="lazy" class="w-full h-full object-cover">
-            <span class="absolute top-2 left-2 px-2 py-0.5 rounded-sm bg-white border border-borderStrong font-mono text-[10px] font-bold uppercase tracking-wider">${it.area}</span>
+            <span class="absolute top-2 left-2 px-2 py-0.5 rounded-sm bg-white border border-borderStrong font-mono text-xs font-medium">${it.area}</span>
           </div>
           <div class="p-4 flex flex-col flex-1 gap-2">
-            <h3 class="font-display text-[18px] font-bold text-ink leading-snug">${it.name}</h3>
+            <h3 class="font-display text-[18px] font-medium text-ink leading-snug">${it.name}</h3>
             <p class="font-mono text-[12px] text-secondary">${isHotels ? `${it.room}` : it.duration}</p>
             <div class="mt-auto pt-3 border-t-2 border-dashed border-borderStrong flex items-center justify-between gap-2">
               ${priceHTML}
-              <button type="button" data-select="${it.id}" class="neo-btn h-9 px-4 rounded-sm bg-tertiary text-white font-display text-[12px] font-bold">ADD TO TRIP</button>
+              <button type="button" data-select="${it.id}" class="neo-btn h-9 px-4 rounded-sm bg-tertiary text-white font-display text-[12px] font-medium">ADD TO TRIP</button>
             </div>
           </div>
         </article>`;
@@ -449,13 +450,13 @@
       $('#tourList').innerHTML = ACTIVITIES.map(t => `
         <div class="neo-card rounded-md bg-surface p-4 flex flex-col justify-between gap-3">
           <div>
-            <span class="font-mono text-[10px] font-bold text-tertiary uppercase">${t.area}</span>
-            <h4 class="font-display text-[16px] font-bold text-ink mt-0.5">${t.name}</h4>
-            <p class="font-mono text-[11px] text-secondary mt-1">${t.duration}</p>
+            <span class="font-mono text-xs font-medium text-tertiary">${t.area}</span>
+            <h4 class="font-display text-[16px] font-medium text-ink mt-0.5">${t.name}</h4>
+            <p class="font-mono text-xs text-secondary mt-1">${t.duration}</p>
           </div>
           <div class="flex items-center justify-between border-t border-borderStrong pt-2">
-            <span class="font-mono text-[12px] font-bold text-ink">${idr.format(t.perPerson)}</span>
-            <button type="button" data-plan="${t.id}" class="neo-btn h-8 px-3 rounded-sm bg-canvas font-display text-[11px] font-bold">CONFIGURE</button>
+            <span class="font-mono text-[12px] font-medium text-ink">${idr.format(t.perPerson)}</span>
+            <button type="button" data-plan="${t.id}" class="neo-btn h-8 px-3 rounded-sm bg-canvas font-display text-xs font-medium">CONFIGURE</button>
           </div>
         </div>`).join('');
     }
@@ -540,12 +541,12 @@
         <div class="py-3 flex flex-col gap-1">
           <div class="flex items-start justify-between gap-2">
             <div>
-              <p class="font-display font-bold text-[14px] text-ink">${t.name}</p>
-              <p class="font-mono text-[10px] text-secondary">${t.area} · ${t.detail}</p>
+              <p class="font-display font-medium text-[14px] text-ink">${t.name}</p>
+              <p class="font-mono text-xs text-secondary">${t.area} · ${t.detail}</p>
             </div>
-            <button type="button" data-remove="${i}" class="font-mono text-[11px] font-bold text-danger hover:underline">DEL</button>
+            <button type="button" data-remove="${i}" class="font-mono text-xs font-medium text-danger hover:underline">DEL</button>
           </div>
-          <p class="font-mono text-[13px] font-bold text-tertiary">${idr.format(t.total)}</p>
+          <p class="font-mono text-[13px] font-medium text-tertiary">${idr.format(t.total)}</p>
         </div>`).join('')
         : `<p class="py-8 font-mono text-[12px] text-secondary text-center">NO ITEMS IN EXPEDITION RAIL<br>SELECT STAYS OR ACTIVITIES</p>`;
       const sum = state.trip.reduce((s, t) => s + t.total, 0);

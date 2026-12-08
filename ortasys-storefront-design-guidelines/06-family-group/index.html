@@ -8,7 +8,7 @@
   <meta name="description" content="TemanTrip Holidays — Spesialis liburan keluarga, vila connecting room, dan tur rombongan multigenerasi ramah anak &amp; lansia. Ditenagai oleh Ortasys S4.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito+Sans:wght@700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     /* Ortasys Storefront Preset 06 · Family & Group Travel (06-family-group/DESIGN.md) */
@@ -79,7 +79,7 @@
     .stepper input { padding: 0; border: 0; }
     #childAgeBox { display: grid; gap: 10px; margin-top: 16px; }
     #childAgeBox[hidden] { display: none; }
-    #childAgeBox label { display: grid; gap: 5px; font-size: 12px; font-weight: 700; }
+    #childAgeBox label { display: grid; gap: 5px; font-size: 12px; font-weight: 600; }
     #childAgeBox select { width: 100%; background: white; border: 1px solid var(--field-border); border-radius: 8px; padding: 0 12px; }
     #toast { max-width: calc(100% - 32px); width: max-content; }
     #tripDrawer[aria-hidden=true] { display: none; }
@@ -89,8 +89,8 @@
     .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; }
     .site-footer a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: 4px; }
     .site-footer p { line-height: 1.8; }
-    .footer-base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; border-top: 1px solid; margin-top: 40px; padding-top: 24px; font-size: 11px; }
-    .sample-note { display: inline-block; background: #F0C98B; color: #29362F; padding: 4px 9px; border-radius: 5px; font-size: 11px; font-weight: 700; }
+    .footer-base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; border-top: 1px solid; margin-top: 40px; padding-top: 24px; font-size: 12px; }
+    .sample-note { display: inline-block; background: #F0C98B; color: #29362F; padding: 4px 9px; border-radius: 5px; font-size: 12px; font-weight: 600; }
     .site-brand { flex: 0 1 auto; min-width: 0; }
     .site-brand > div { min-width: 0; }
     .site-brand img { flex: 0 0 40px; }
@@ -116,24 +116,24 @@
     @media(prefers-reduced-motion:reduce) { html { scroll-behavior: auto!important; } *, *::before, *::after { animation: none!important; transition: none!important; } }
 
     .family-hero { display: grid; grid-template-columns: 1.02fr 1fr; align-items: center; gap: 76px; padding-top: 64px; padding-bottom: 64px; }
-    .family-hero h1 { font-size: clamp(34px,3.5vw,50px); line-height: 1.08; letter-spacing: -.035em; font-weight: 900; margin-top: 20px; }
+    .family-hero h1 { font-size: clamp(34px,3.5vw,50px); line-height: 1.08; letter-spacing: -.035em; font-weight: 600; margin-top: 20px; }
     .family-hero-copy > p { color: #5F6963; line-height: 1.8; font-size: 14px; margin-top: 20px; max-width: 520px; }
     .family-comfort { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
-    .family-comfort span { padding: 6px 9px; background: #ECF0EE; border-radius: 6px; font-size: 10px; font-weight: 700; }
+    .family-comfort span { padding: 6px 9px; background: #ECF0EE; border-radius: 6px; font-size: 12px; font-weight: 600; }
     .family-scrapbook { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 14px 8px; }
     .family-scrapbook figure { position: relative; border: 7px solid white; border-radius: 20px; box-shadow: 0 8px 22px #315B4614; aspect-ratio: 1.15; }
     .family-scrapbook figure:nth-child(2) { transform: rotate(3deg); }.family-scrapbook figure:nth-child(3) { transform: rotate(-3deg); }
     .family-scrapbook figure::before { content:''; position:absolute; z-index:2; width:48px; height:17px; top:-15px; left:calc(50% - 24px); background:#F0C98B; opacity:.85; transform:rotate(-8deg); }
     .family-scrapbook img { width:100%; height:100%; object-fit:cover; border-radius:12px; }
-    .family-scrapbook figcaption { position:absolute; bottom:10px; left:8px; right:8px; width:max-content; max-width:calc(100% - 16px); padding:6px 8px; background:white; border-radius:7px; font-size:10px; font-weight:700; }
-    .family-primary { display:inline-flex; justify-content:center; align-items:center; min-height:48px; border-radius:999px; padding:12px 24px; background:#E58A55; color:#1F2A24; font-size:13px; font-weight:800; }
+    .family-scrapbook figcaption { position:absolute; bottom:10px; left:8px; right:8px; width:max-content; max-width:calc(100% - 16px); padding:6px 8px; background:white; border-radius:7px; font-size: 12px; font-weight: 600; }
+    .family-primary { display:inline-flex; justify-content:center; align-items:center; min-height:48px; border-radius: 10px; padding:12px 24px; background:#E58A55; color:#1F2A24; font-size:13px; font-weight: 600; }
     .family-primary:hover { background:#F0C98B; }
-    .family-back { min-height:48px; padding:10px 18px; border:1px solid #8F8981; border-radius:999px; font-size:13px; font-weight:700; }
+    .family-back { min-height:48px; padding:10px 18px; border:1px solid #8F8981; border-radius: 10px; font-size:13px; font-weight: 600; }
     .family-planner { background:white; border:1px solid #E2D9CC; border-radius:26px; padding:28px; box-shadow:0 15px 35px #315B4614; }
     .planner-heading { display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; }
-    .planner-modes { display:flex; flex-wrap:wrap; gap:4px; padding:4px; border:1px solid #E2D9CC; border-radius:999px; }
+    .planner-modes { display:flex; flex-wrap:wrap; gap:4px; padding:4px; border:1px solid #E2D9CC; border-radius: 10px; }
     .planner-progress { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:26px 0; padding:0; list-style:none; }
-    .planner-progress button { display:flex; align-items:center; gap:10px; width:100%; text-align:left; font-size:13px; font-weight:700; padding:12px; border-bottom:2px solid #E2D9CC; color:#5F6963; }
+    .planner-progress button { display:flex; align-items:center; gap:10px; width:100%; text-align:left; font-size:13px; font-weight: 600; padding:12px; border-bottom:2px solid #E2D9CC; color:#5F6963; }
     .planner-progress span { display:flex; align-items:center; justify-content:center; width:28px; height:28px; flex-shrink:0; border:1px solid #8F8981; border-radius:50%; }
     .planner-progress [aria-current=step] { color:#315B46; border-color:#315B46; background:#ECF0EE; border-radius:12px 12px 0 0; }
     .planner-progress [aria-current=step] span { background:#315B46; color:white; border-color:#315B46; }
@@ -141,20 +141,20 @@
     .planner-active { padding:24px; border:1px solid #E2D9CC; border-radius:18px; background:#FFFCF6; }
     .planner-active section { min-height:225px; }
     [data-planner-panel][hidden], #plannerBack[hidden], #plannerNext[hidden], #checkBtn[hidden] { display:none!important; }
-    .planner-kicker { color:#5F6963; font-size:10px; font-weight:700; letter-spacing:.12em; margin-bottom:10px; }
+    .planner-kicker { color:#5F6963; font-size: 12px; font-weight: 600; letter-spacing: 0; margin-bottom:10px; }
     .planner-input { border:1px solid #8F8981; border-radius:10px; background:white; padding:10px 14px; width:100%; }
     .planner-date-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
     .planner-overview { background:#FBF7EF; padding:24px; border-radius:18px; border:1px solid #E2D9CC; }
     .planner-summary { margin:20px 0; border-top:1px solid #E2D9CC; }
-    .planner-summary dt { font-size:10px; font-weight:700; text-transform:uppercase; color:#5F6963; margin-top:16px; }
-    .planner-summary dd { font-size:13px; font-weight:700; margin-top:5px; }
+    .planner-summary dt { font-size: 12px; font-weight: 600;  color:#5F6963; margin-top:16px; }
+    .planner-summary dd { font-size:13px; font-weight: 600; margin-top:5px; }
     .destination-chips { display:flex; gap:8px; flex-wrap:wrap; margin-top:16px; }
-    .destination-chips button { border:1px solid #8F8981; border-radius:999px; padding:8px 16px; font-size:12px; background:white; }
+    .destination-chips button { border:1px solid #8F8981; border-radius: 10px; padding:8px 16px; font-size:12px; background:white; }
     .planner-controls { display:flex; gap:12px; justify-content:space-between; margin-top:28px; border-top:1px solid #E2D9CC; padding-top:20px; }
     .planner-controls .family-primary { margin-left:auto; }
     .occupancy-rows { display:grid; gap:16px; }
     .occupancy-row { display:flex; justify-content:space-between; align-items:center; gap:14px; }
-    .occupancy-row .stepper { flex:0 0 140px; width:140px; border-color:#8F8981; border-radius:999px; }
+    .occupancy-row .stepper { flex:0 0 140px; width:140px; border-color:#8F8981; border-radius: 10px; }
     .family-headcount { display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; background:#F8E9D1; border:1px solid #F0C98B; border-radius:12px; padding:14px; margin-top:20px; font-size:12px; }
     #packages { background:white; padding-top:76px; padding-bottom:60px; margin-top:70px; }
     #results article { border:1px solid #E2D9CC; border-radius:24px; box-shadow:0 6px 18px #315B460A; }
@@ -163,18 +163,18 @@
     #results article .p-6 { padding:20px; }
     #results article > div:last-child { background:white; padding:16px 20px 20px; }
     .comfort-matrix { margin-top:18px; background:#FFFCF6; border:1px solid #E2D9CC; border-radius:16px; padding:14px; }
-    .comfort-matrix h4 { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; font-size:12px; font-weight:700; margin-bottom:10px; }
-    .comfort-matrix h4 small { font-size:9px; color:#5F6963; font-weight:400; }
-    .comfort-matrix dl > div { display:grid; grid-template-columns:110px 1fr; gap:12px; border-top:1px solid #E2D9CC; padding:12px 0; font-size:11px; }
-    .comfort-matrix dt { color:#5F6963; font-size:10px; text-transform:uppercase; }.comfort-matrix dd { font-weight:600; }
-    .cost-sharing { font-size:11px; background:#F8E9D1; padding:8px 10px; margin-top:7px; border-radius:8px; color:#29362F; }
+    .comfort-matrix h4 { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; font-size:12px; font-weight: 600; margin-bottom:10px; }
+    .comfort-matrix h4 small { font-size: 12px; color:#5F6963; font-weight:400; }
+    .comfort-matrix dl > div { display:grid; grid-template-columns:110px 1fr; gap:12px; border-top:1px solid #E2D9CC; padding:12px 0; font-size: 12px; }
+    .comfort-matrix dt { color:#5F6963; font-size: 12px;  }.comfort-matrix dd { font-weight:600; }
+    .cost-sharing { font-size: 12px; background:#F8E9D1; padding:8px 10px; margin-top:7px; border-radius:8px; color:#29362F; }
     .journey-steps { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:40px; }
     .journey-steps article { padding:24px; border:1px solid #E2D9CC; border-radius:20px; background:white; }
-    .journey-steps article > span { display:flex; justify-content:center; align-items:center; width:38px; height:38px; border-radius:50%; background:#315B46; color:white; font-weight:800; }
+    .journey-steps article > span { display:flex; justify-content:center; align-items:center; width:38px; height:38px; border-radius:50%; background:#315B46; color:white; font-weight: 600; }
     .family-help { display:flex; align-items:center; justify-content:space-between; gap:24px; margin-top:30px; padding:36px; border-radius:24px; background:#315B46; color:white; }
     .text-secondary:not(.bg-secondary) { color:#A1603C; }
     @media(max-width:1000px) { .family-hero { gap:30px; }.planner-workspace { grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); }.planner-active { padding:18px; }.family-planner { padding:20px; } }
-    @media(max-width:767px) { .family-hero { grid-template-columns:1fr; padding-top:40px; padding-bottom:40px; gap:32px; }.family-hero h1 { font-size:36px; }.family-scrapbook { gap:18px; }.family-planner { padding:18px; }.planner-progress { gap:4px; margin:22px 0; }.planner-progress button { font-size:10px; padding:8px 4px; gap:6px; flex-direction:column; text-align:center; }.planner-workspace { grid-template-columns:1fr; }.planner-overview { order:2; padding:20px; }.planner-overview h3 { font-size:18px; }.planner-overview h3 br { display:none; }.planner-active { padding:16px; }.planner-date-grid { grid-template-columns:1fr; }.planner-active section { min-height:250px; }.planner-controls { flex-wrap:wrap; }.planner-controls .family-primary { flex:1; padding:12px 14px; }.journey-steps { grid-template-columns:1fr; }.family-help { flex-direction:column; align-items:flex-start; padding:26px; }.comfort-matrix dl>div { grid-template-columns:90px 1fr; }.occupancy-row .stepper { flex-basis:130px; width:130px; }.occupancy-row .stepper button { flex-basis:40px; } }
+    @media(max-width:767px) { .family-hero { grid-template-columns:1fr; padding-top:40px; padding-bottom:40px; gap:32px; }.family-hero h1 { font-size:36px; }.family-scrapbook { gap:18px; }.family-planner { padding:18px; }.planner-progress { gap:4px; margin:22px 0; }.planner-progress button { font-size: 12px; padding:8px 4px; gap:6px; flex-direction:column; text-align:center; }.planner-workspace { grid-template-columns:1fr; }.planner-overview { order:2; padding:20px; }.planner-overview h3 { font-size:18px; }.planner-overview h3 br { display:none; }.planner-active { padding:16px; }.planner-date-grid { grid-template-columns:1fr; }.planner-active section { min-height:250px; }.planner-controls { flex-wrap:wrap; }.planner-controls .family-primary { flex:1; padding:12px 14px; }.journey-steps { grid-template-columns:1fr; }.family-help { flex-direction:column; align-items:flex-start; padding:26px; }.comfort-matrix dl>div { grid-template-columns:90px 1fr; }.occupancy-row .stepper { flex-basis:130px; width:130px; }.occupancy-row .stepper button { flex-basis:40px; } }
 
     @media(max-width:1100px) { header nav:not(#mobileNav) { display:none!important; } #menuBtn { display:flex!important; } #mobileNav:not(.hidden) { display:flex!important; } }
     @media(max-width:480px) { header [data-open-trip] span:not([data-trip-count]) { display:none!important; } header [data-open-trip] { min-width:52px; justify-content:center; } }
@@ -187,16 +187,16 @@
 
   <a href="#searchSection" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-primary focus:text-white focus:px-4 focus:py-2 focus:rounded-pill">Langsung ke pencarian</a>
 
-  <aside class="bg-primary text-white text-center text-[11px] py-2 px-4">Contoh konten agen · Katalog dan harga simulasi, bukan ketersediaan langsung</aside>
+  <aside class="bg-primary text-white text-center text-xs py-2 px-4">Contoh konten agen · Katalog dan harga simulasi, bukan ketersediaan langsung</aside>
 
   <!-- ============ HEADER ============ -->
   <header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-md border-b border-line shadow-xs">
     <div class="header-inner max-w-container mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
       <a href="#home" class="site-brand flex items-center gap-3 group">
-        <img src="./assets/logo-mark.png" alt="TemanTrip Holidays logo" class="w-10 h-10 object-contain transition-transform group-hover:scale-105">
+        <img src="./assets/logo-mark.png" alt="TemanTrip Holidays logo" class="w-10 h-10 object-contain transition-transform">
         <div>
-          <span class="brand-name font-display text-[22px] font-bold tracking-tight block leading-tight text-ink">TemanTrip Holidays</span>
-          <span class="brand-subline text-[10px] uppercase tracking-[0.14em] text-ink-muted font-bold block mt-0.5">Family &amp; Multigenerational Holidays</span>
+          <span class="brand-name font-display text-[22px] font-medium tracking-tight block leading-tight text-ink">TemanTrip Holidays</span>
+          <span class="brand-subline text-xs text-ink-muted font-medium block mt-0.5">Family &amp; Multigenerational Holidays</span>
         </div>
       </a>
 
@@ -208,10 +208,10 @@
       </nav>
 
       <div class="header-actions flex items-center gap-3">
-        <button type="button" data-open-trip aria-label="Buka rencana perjalanan" class="flex items-center gap-2 bg-surface-muted hover:bg-line text-primary px-4 py-2 rounded-pill text-sm font-bold transition">
+        <button type="button" data-open-trip aria-label="Buka rencana perjalanan" class="flex items-center gap-2 bg-surface-muted hover:bg-line text-primary px-4 py-2 rounded-pill text-sm font-medium transition">
           <svg class="w-4 h-4 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
-          <span class="font-heading tracking-wide">Rencana Trip</span>
-          <span data-trip-count class="w-5 h-5 rounded-full bg-primary text-white text-xs flex items-center justify-center font-bold">0</span>
+          <span class="font-heading">Rencana Trip</span>
+          <span data-trip-count class="w-5 h-5 rounded-full bg-primary text-white text-xs flex items-center justify-center font-medium">0</span>
         </button>
 
         <button id="menuBtn" type="button" class="md:hidden w-10 h-10 rounded-full flex items-center justify-center text-ink hover:bg-surface-muted" aria-label="Buka menu" aria-expanded="false">
@@ -234,33 +234,33 @@
 
     <!-- ============ 3-STEP GUIDED FAMILY PLANNER WIZARD (PRESET 06 DNA) ============ -->
     <section id="searchSection" class="max-w-container mx-auto px-4 sm:px-6" aria-labelledby="searchHeading"><div class="family-planner">
-      <div class="planner-heading"><div><h2 id="searchHeading" class="font-heading text-2xl font-extrabold">Asisten perencana rombongan</h2><p class="text-sm text-ink-muted mt-1">Tiga langkah. Isi satu per satu, rencana Anda tetap tersimpan.</p></div><div class="planner-modes" role="tablist" aria-label="Jenis liburan"><button type="button" role="tab" data-mode="hotels" aria-selected="true" class="mode-tab">Vila & kamar keluarga</button><button type="button" role="tab" data-mode="activities" aria-selected="false" class="mode-tab">Tur rombongan</button></div></div>
+      <div class="planner-heading"><div><h2 id="searchHeading" class="font-heading text-2xl font-medium">Asisten perencana rombongan</h2><p class="text-sm text-ink-muted mt-1">Tiga langkah. Isi satu per satu, rencana Anda tetap tersimpan.</p></div><div class="planner-modes" role="tablist" aria-label="Jenis liburan"><button type="button" role="tab" data-mode="hotels" aria-selected="true" class="mode-tab">Vila & kamar keluarga</button><button type="button" role="tab" data-mode="activities" aria-selected="false" class="mode-tab">Tur rombongan</button></div></div>
       <form id="searchForm" novalidate>
         <ol class="planner-progress" aria-label="Langkah perencanaan"><li><button type="button" data-planner-step="1" aria-current="step"><span>1</span>Destinasi</button></li><li><button type="button" data-planner-step="2"><span>2</span>Tanggal</button></li><li><button type="button" data-planner-step="3"><span>3</span>Rombongan & usia</button></li></ol>
         <div class="planner-workspace"><div class="planner-active">
-          <section data-planner-panel="1" aria-labelledby="plannerTitle1"><p class="planner-kicker">LANGKAH 01 / MAU KE MANA?</p><h3 id="plannerTitle1" class="font-heading text-2xl font-extrabold mb-5" tabindex="-1">Pilih tujuan keluarga</h3><label class="grid gap-2 text-sm font-bold"><span data-dest-label>Destinasi / kawasan</span><input id="dest" list="destList" autocomplete="off" placeholder="Misalnya Ubud, Bali" class="planner-input" required><datalist id="destList"></datalist></label><p class="text-xs text-ink-muted mt-3">Tulis kawasan atau pilih dari contoh berikut.</p><div class="destination-chips"><button type="button" data-family-dest="Ubud">Ubud</button><button type="button" data-family-dest="Mandalika">Mandalika</button><button type="button" data-family-dest="Nusa Dua">Nusa Dua</button><button type="button" data-family-dest="Toba">Danau Toba</button></div></section>
-          <section data-planner-panel="2" hidden aria-labelledby="plannerTitle2"><p class="planner-kicker">LANGKAH 02 / WAKTU BERSAMA</p><h3 id="plannerTitle2" class="font-heading text-2xl font-extrabold mb-5" tabindex="-1">Tentukan tanggal perjalanan</h3><div class="planner-date-grid"><label class="grid gap-2 text-sm font-bold">Check-in / mulai<input id="checkIn" type="date" class="planner-input" aria-describedby="dateRuleHint" required></label><label class="grid gap-2 text-sm font-bold">Check-out / selesai<input id="checkOut" type="date" class="planner-input" aria-describedby="dateRuleHint" required></label></div><p id="dateRuleHint" class="text-xs text-ink-muted mt-4">Minimal 1 malam, maksimal 30 malam. Tanggal mulai tidak boleh di masa lalu.</p></section>
-          <section data-planner-panel="3" hidden aria-labelledby="plannerTitle3"><p class="planner-kicker">LANGKAH 03 / SIAPA SAJA YANG IKUT?</p><h3 id="plannerTitle3" class="font-heading text-2xl font-extrabold mb-5" tabindex="-1">Atur kamar & anggota keluarga</h3><div class="occupancy-rows"><div class="occupancy-row"><div><label for="rooms" class="font-bold text-sm">Kamar / unit</label><p class="text-[11px] text-ink-muted">1–9 kamar</p></div><div class="stepper flex items-center border rounded-sm bg-surface" role="group" aria-label="Kamar / unit"><button type="button" data-step="rooms" data-dir="-1" aria-label="Kurangi kamar / unit">−</button><input id="rooms" type="number" min="1" max="9" value="1" inputmode="numeric" aria-label="Kamar / unit" class="w-10 text-center bg-transparent font-bold"><button type="button" data-step="rooms" data-dir="1" aria-label="Tambah kamar / unit">+</button></div></div><div class="occupancy-row"><div><label for="adults" class="font-bold text-sm">Dewasa per kamar</label><p class="text-[11px] text-ink-muted">1–20 dewasa</p></div><div class="stepper flex items-center border rounded-sm bg-surface" role="group" aria-label="Dewasa per kamar"><button type="button" data-step="adults" data-dir="-1" aria-label="Kurangi dewasa per kamar">−</button><input id="adults" type="number" min="1" max="20" value="2" inputmode="numeric" aria-label="Dewasa per kamar" class="w-10 text-center bg-transparent font-bold"><button type="button" data-step="adults" data-dir="1" aria-label="Tambah dewasa per kamar">+</button></div></div><div class="occupancy-row"><div><label for="qChildren" class="font-bold text-sm">Anak per kamar</label><p class="text-[11px] text-ink-muted">0–20 anak</p></div><div class="stepper flex items-center border rounded-sm bg-surface" role="group" aria-label="Anak per kamar"><button type="button" data-step="children" data-dir="-1" aria-label="Kurangi anak per kamar">−</button><input id="qChildren" type="number" min="0" max="20" value="0" inputmode="numeric" aria-label="Anak per kamar" class="w-10 text-center bg-transparent font-bold"><button type="button" data-step="children" data-dir="1" aria-label="Tambah anak per kamar">+</button></div></div></div><div id="childAgeBox" hidden></div><p class="text-xs text-ink-muted mt-4">Jumlah dewasa dan anak berlaku per kamar. Isi usia setiap anak pada masing-masing kamar.</p><div class="family-headcount"><span>Total anggota rombongan</span><strong id="totalHeadcountBadge">2 orang · 1 kamar</strong></div></section>
+          <section data-planner-panel="1" aria-labelledby="plannerTitle1"><p class="planner-kicker">LANGKAH 01 / MAU KE MANA?</p><h3 id="plannerTitle1" class="font-heading text-2xl font-medium mb-5" tabindex="-1">Pilih tujuan keluarga</h3><label class="grid gap-2 text-sm font-medium"><span data-dest-label>Destinasi / kawasan</span><input id="dest" list="destList" autocomplete="off" placeholder="Misalnya Ubud, Bali" class="planner-input" required><datalist id="destList"></datalist></label><p class="text-xs text-ink-muted mt-3">Tulis kawasan atau pilih dari contoh berikut.</p><div class="destination-chips"><button type="button" data-family-dest="Ubud">Ubud</button><button type="button" data-family-dest="Mandalika">Mandalika</button><button type="button" data-family-dest="Nusa Dua">Nusa Dua</button><button type="button" data-family-dest="Toba">Danau Toba</button></div></section>
+          <section data-planner-panel="2" hidden aria-labelledby="plannerTitle2"><p class="planner-kicker">LANGKAH 02 / WAKTU BERSAMA</p><h3 id="plannerTitle2" class="font-heading text-2xl font-medium mb-5" tabindex="-1">Tentukan tanggal perjalanan</h3><div class="planner-date-grid"><label class="grid gap-2 text-sm font-medium">Check-in / mulai<input id="checkIn" type="date" class="planner-input" aria-describedby="dateRuleHint" required></label><label class="grid gap-2 text-sm font-medium">Check-out / selesai<input id="checkOut" type="date" class="planner-input" aria-describedby="dateRuleHint" required></label></div><p id="dateRuleHint" class="text-xs text-ink-muted mt-4">Minimal 1 malam, maksimal 30 malam. Tanggal mulai tidak boleh di masa lalu.</p></section>
+          <section data-planner-panel="3" hidden aria-labelledby="plannerTitle3"><p class="planner-kicker">LANGKAH 03 / SIAPA SAJA YANG IKUT?</p><h3 id="plannerTitle3" class="font-heading text-2xl font-medium mb-5" tabindex="-1">Atur kamar & anggota keluarga</h3><div class="occupancy-rows"><div class="occupancy-row"><div><label for="rooms" class="font-medium text-sm">Kamar / unit</label><p class="text-xs text-ink-muted">1–9 kamar</p></div><div class="stepper flex items-center border rounded-sm bg-surface" role="group" aria-label="Kamar / unit"><button type="button" data-step="rooms" data-dir="-1" aria-label="Kurangi kamar / unit">−</button><input id="rooms" type="number" min="1" max="9" value="1" inputmode="numeric" aria-label="Kamar / unit" class="w-10 text-center bg-transparent font-medium"><button type="button" data-step="rooms" data-dir="1" aria-label="Tambah kamar / unit">+</button></div></div><div class="occupancy-row"><div><label for="adults" class="font-medium text-sm">Dewasa per kamar</label><p class="text-xs text-ink-muted">1–20 dewasa</p></div><div class="stepper flex items-center border rounded-sm bg-surface" role="group" aria-label="Dewasa per kamar"><button type="button" data-step="adults" data-dir="-1" aria-label="Kurangi dewasa per kamar">−</button><input id="adults" type="number" min="1" max="20" value="2" inputmode="numeric" aria-label="Dewasa per kamar" class="w-10 text-center bg-transparent font-medium"><button type="button" data-step="adults" data-dir="1" aria-label="Tambah dewasa per kamar">+</button></div></div><div class="occupancy-row"><div><label for="qChildren" class="font-medium text-sm">Anak per kamar</label><p class="text-xs text-ink-muted">0–20 anak</p></div><div class="stepper flex items-center border rounded-sm bg-surface" role="group" aria-label="Anak per kamar"><button type="button" data-step="children" data-dir="-1" aria-label="Kurangi anak per kamar">−</button><input id="qChildren" type="number" min="0" max="20" value="0" inputmode="numeric" aria-label="Anak per kamar" class="w-10 text-center bg-transparent font-medium"><button type="button" data-step="children" data-dir="1" aria-label="Tambah anak per kamar">+</button></div></div></div><div id="childAgeBox" hidden></div><p class="text-xs text-ink-muted mt-4">Jumlah dewasa dan anak berlaku per kamar. Isi usia setiap anak pada masing-masing kamar.</p><div class="family-headcount"><span>Total anggota rombongan</span><strong id="totalHeadcountBadge">2 orang · 1 kamar</strong></div></section>
           <div id="formErrors" class="text-sm text-danger font-semibold mt-4" role="alert" aria-live="assertive"></div>
           <div class="planner-controls"><button type="button" id="plannerBack" class="family-back" hidden>← Kembali</button><button type="button" id="plannerNext" class="family-primary">Lanjut: tanggal →</button><button type="submit" id="checkBtn" class="family-primary" hidden><span data-btn-label>Cari contoh liburan →</span></button></div>
-        </div><aside class="planner-overview" aria-label="Ringkasan rencana"><span class="sample-note">Contoh konten agen</span><h3 class="font-heading text-xl font-extrabold mt-5">Rencana kecil,<br>kenangan besar.</h3><dl class="planner-summary"><dt>Tujuan keluarga</dt><dd id="plannerDest">Belum dipilih</dd><dt>Jadwal</dt><dd id="plannerDates">Belum dipilih</dd><dt>Rombongan</dt><dd id="summary" aria-live="polite">2 orang · 1 kamar</dd></dl><p class="text-xs font-semibold">Setiap harga dicek langsung saat Anda mencari</p><p class="text-xs text-ink-muted mt-3 leading-relaxed">Pada prototipe ini pencarian hanya memakai katalog dan harga simulasi lokal. Kamar terhubung dan fasilitas perlu dikonfirmasi kepada agen.</p></aside></div>
+        </div><aside class="planner-overview" aria-label="Ringkasan rencana"><span class="sample-note">Contoh konten agen</span><h3 class="font-heading text-xl font-medium mt-5">Rencana kecil,<br>kenangan besar.</h3><dl class="planner-summary"><dt>Tujuan keluarga</dt><dd id="plannerDest">Belum dipilih</dd><dt>Jadwal</dt><dd id="plannerDates">Belum dipilih</dd><dt>Rombongan</dt><dd id="summary" aria-live="polite">2 orang · 1 kamar</dd></dl><p class="text-xs font-semibold">Setiap harga dicek langsung saat Anda mencari</p><p class="text-xs text-ink-muted mt-3 leading-relaxed">Pada prototipe ini pencarian hanya memakai katalog dan harga simulasi lokal. Kamar terhubung dan fasilitas perlu dikonfirmasi kepada agen.</p></aside></div>
       </form></div></section>
 
     <!-- ============ 2-COLUMN WIDE FAMILY COMPARISON CARDS (PRESET 06 DNA) ============ -->
     <section id="packages" class="max-w-container mx-auto px-4 sm:px-6 pt-20">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-5 border-b border-line">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-secondary font-heading">Perbandingan Fasilitas Keluarga</span>
-          <h2 id="sectionHeading" class="font-heading text-3xl sm:text-4xl font-extrabold text-primary mt-1">Pilihan Kamar Terhubung &amp; Vila Rombongan</h2>
+          <span class="text-xs font-medium text-secondary font-heading">Perbandingan Fasilitas Keluarga</span>
+          <h2 id="sectionHeading" class="font-heading text-3xl sm:text-4xl font-medium text-primary mt-1">Pilihan Kamar Terhubung &amp; Vila Rombongan</h2>
           <p id="resultsNote" class="text-[13px] text-ink-muted mt-1">Dilengkapi matriks kapasitas keluarga dan estimasi biaya per anggota rombongan.</p>
         </div>
 
         <!-- Filter Pills -->
         <div id="filterBar" class="flex flex-wrap gap-2 items-center" role="group" aria-label="Filter Tipe Liburan">
-          <button type="button" data-filter="all" class="filter-btn h-9 px-4 rounded-pill text-[13px] font-bold bg-primary text-white shadow-xs transition">Semua Pilihan</button>
-          <button type="button" data-filter="connecting" class="filter-btn h-9 px-4 rounded-pill text-[13px] font-bold bg-surface border border-line text-ink-muted hover:text-ink transition">Connecting Rooms</button>
-          <button type="button" data-filter="beach" class="filter-btn h-9 px-4 rounded-pill text-[13px] font-bold bg-surface border border-line text-ink-muted hover:text-ink transition">Tepi Pantai &amp; Waterpark</button>
-          <button type="button" data-filter="multigen" class="filter-btn h-9 px-4 rounded-pill text-[13px] font-bold bg-surface border border-line text-ink-muted hover:text-ink transition">Ramah Lansia &amp; Kursi Roda</button>
+          <button type="button" data-filter="all" class="filter-btn h-9 px-4 rounded-pill text-[13px] font-medium bg-primary text-white shadow-xs transition">Semua Pilihan</button>
+          <button type="button" data-filter="connecting" class="filter-btn h-9 px-4 rounded-pill text-[13px] font-medium bg-surface border border-line text-ink-muted hover:text-ink transition">Connecting Rooms</button>
+          <button type="button" data-filter="beach" class="filter-btn h-9 px-4 rounded-pill text-[13px] font-medium bg-surface border border-line text-ink-muted hover:text-ink transition">Tepi Pantai &amp; Waterpark</button>
+          <button type="button" data-filter="multigen" class="filter-btn h-9 px-4 rounded-pill text-[13px] font-medium bg-surface border border-line text-ink-muted hover:text-ink transition">Ramah Lansia &amp; Kursi Roda</button>
         </div>
       </div>
 
@@ -269,42 +269,42 @@
     </section>
 
     <!-- ============ 3-STEP HORIZONTAL FAMILY JOURNEY TIMELINE (PRESET 06 DNA) ============ -->
-    <section id="whyUs" class="family-journey max-w-container mx-auto px-4 sm:px-6 pt-20"><span class="sample-note">Dari rencana sampai perjalanan</span><h2 class="font-heading text-3xl sm:text-4xl font-extrabold mt-4 max-w-2xl">Dari memilih vila terhubung hingga rencana liburan bersama.</h2><div class="journey-steps"><article><span>1</span><h3 class="font-heading text-xl font-extrabold mt-6">Pilih tempat untuk berkumpul</h3><p class="text-sm text-ink-muted leading-relaxed mt-3">Bandingkan konfigurasi kamar, tempat tidur, dan fasilitas. Catat kebutuhan anak serta anggota keluarga yang lebih tua.</p></article><article><span>2</span><h3 class="font-heading text-xl font-extrabold mt-6">Hitung rencana bersama</h3><p class="text-sm text-ink-muted leading-relaxed mt-3">Tentukan jumlah kamar dan anggota keluarga. Estimasi patungan membantu berdiskusi, bukan tarif pasti untuk setiap orang.</p></article><article><span>3</span><h3 class="font-heading text-xl font-extrabold mt-6">Konfirmasi kebutuhan keluarga</h3><p class="text-sm text-ink-muted leading-relaxed mt-3">Pastikan kamar terhubung, baby crib, dan akses lantai dasar bersama agen. Permintaan bukan jaminan ketersediaan.</p></article></div><div class="family-help"><div><h3 class="font-heading text-2xl font-extrabold">Bingung menata kamar<br>untuk rombongan besar?</h3><p class="text-sm mt-3">Catat jumlah keluarga, usia anak, dan kebutuhan akses sebelum menghubungi agen.</p></div><a href="#faq" class="family-primary">Lihat bantuan keluarga →</a></div></section>
+    <section id="whyUs" class="family-journey max-w-container mx-auto px-4 sm:px-6 pt-20"><span class="sample-note">Dari rencana sampai perjalanan</span><h2 class="font-heading text-3xl sm:text-4xl font-medium mt-4 max-w-2xl">Dari memilih vila terhubung hingga rencana liburan bersama.</h2><div class="journey-steps"><article><span>1</span><h3 class="font-heading text-xl font-medium mt-6">Pilih tempat untuk berkumpul</h3><p class="text-sm text-ink-muted leading-relaxed mt-3">Bandingkan konfigurasi kamar, tempat tidur, dan fasilitas. Catat kebutuhan anak serta anggota keluarga yang lebih tua.</p></article><article><span>2</span><h3 class="font-heading text-xl font-medium mt-6">Hitung rencana bersama</h3><p class="text-sm text-ink-muted leading-relaxed mt-3">Tentukan jumlah kamar dan anggota keluarga. Estimasi patungan membantu berdiskusi, bukan tarif pasti untuk setiap orang.</p></article><article><span>3</span><h3 class="font-heading text-xl font-medium mt-6">Konfirmasi kebutuhan keluarga</h3><p class="text-sm text-ink-muted leading-relaxed mt-3">Pastikan kamar terhubung, baby crib, dan akses lantai dasar bersama agen. Permintaan bukan jaminan ketersediaan.</p></article></div><div class="family-help"><div><h3 class="font-heading text-2xl font-medium">Bingung menata kamar<br>untuk rombongan besar?</h3><p class="text-sm mt-3">Catat jumlah keluarga, usia anak, dan kebutuhan akses sebelum menghubungi agen.</p></div><a href="#faq" class="family-primary">Lihat bantuan keluarga →</a></div></section>
 
     <!-- ============ FAQ SECTION ============ -->
     <section id="faq" class="max-w-container mx-auto px-4 sm:px-6 pt-16 pb-20">
       <div class="max-w-3xl mx-auto">
         <div class="text-center mb-10">
-          <span class="text-xs font-bold uppercase tracking-wider text-secondary font-heading">Seputar Pertanyaan Liburan</span>
-          <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-primary mt-1">FAQ Liburan Keluarga</h2>
+          <span class="text-xs font-medium text-secondary font-heading">Seputar Pertanyaan Liburan</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-medium text-primary mt-1">FAQ Liburan Keluarga</h2>
         </div>
 
         <div class="space-y-3">
           <details class="bg-surface rounded-2xl border border-line p-5">
-            <summary class="font-heading text-lg font-bold text-ink cursor-pointer flex justify-between items-center">
+            <summary class="font-heading text-lg font-medium text-ink cursor-pointer flex justify-between items-center">
               <span>Apakah kamar terhubung (connecting rooms) pasti didapatkan?</span>
-              <span class="faq-icon text-secondary text-xl font-bold transition-transform font-mono">+</span>
+              <span class="faq-icon text-secondary text-xl font-medium transition-transform font-mono">+</span>
             </summary>
             <p class="text-xs text-ink-muted mt-2 leading-relaxed">Tidak otomatis. Kamar terhubung pada katalog ini adalah contoh. Minta agen memeriksa konfigurasi dan ketersediaannya secara tertulis sebelum memesan.</p>
           </details>
 
           <details class="bg-surface rounded-2xl border border-line p-5">
-            <summary class="font-heading text-lg font-bold text-ink cursor-pointer flex justify-between items-center">
+            <summary class="font-heading text-lg font-medium text-ink cursor-pointer flex justify-between items-center">
               <span>Apakah tersedia fasilitas untuk orang tua lanjut usia?</span>
-              <span class="faq-icon text-secondary text-xl font-bold transition-transform font-mono">+</span>
+              <span class="faq-icon text-secondary text-xl font-medium transition-transform font-mono">+</span>
             </summary>
             <p class="text-xs text-ink-muted mt-2 leading-relaxed">Jelaskan kebutuhan akses, kamar lantai dasar, pegangan kamar mandi, atau kursi roda kepada agen. Fasilitas berbeda pada setiap properti dan perlu dikonfirmasi.</p>
           </details>
 
           <details class="bg-surface rounded-2xl border border-line p-5">
-            <summary class="font-heading text-lg font-bold text-ink cursor-pointer flex justify-between items-center">
+            <summary class="font-heading text-lg font-medium text-ink cursor-pointer flex justify-between items-center">
               <span>Bagaimana jika membawa anak di bawah usia 5 tahun?</span>
-              <span class="faq-icon text-secondary text-xl font-bold transition-transform font-mono">+</span>
+              <span class="faq-icon text-secondary text-xl font-medium transition-transform font-mono">+</span>
             </summary>
             <p class="text-xs text-ink-muted mt-2 leading-relaxed">Isi usia anak saat check-in untuk setiap kamar. Biaya anak, tempat tidur tambahan, dan baby crib mengikuti kebijakan properti yang dikonfirmasi agen, bukan otomatis gratis.</p>
           </details>
         </div>
-<div class="mt-10 space-y-3"><details id="policyTerms" class="bg-surface border border-line rounded-lg p-5"><summary class="font-bold cursor-pointer">Syarat & kebijakan pembatalan</summary><p class="text-sm text-ink-muted mt-3 leading-relaxed">Semua produk, fasilitas, dan harga pada halaman ini adalah contoh konten agen. Prototipe tidak mengunci kamar, kuota, maupun izin. Untuk pemesanan nyata, minta rincian inklusi, biaya, dan batas pembatalan tertulis dari agen sebelum menyetujui transaksi.</p></details><details id="policyPrivacy" class="bg-surface border border-line rounded-lg p-5"><summary class="font-bold cursor-pointer">Privasi & data prototipe</summary><p class="text-sm text-ink-muted mt-3 leading-relaxed">Formulir demo diproses di halaman ini saja dan tidak dikirim ke server. Gunakan data contoh, bukan data pribadi atau kartu pembayaran. Rencana tidak disimpan setelah halaman dimuat ulang.</p></details><p class="text-sm text-ink-muted pt-4">Butuh bantuan? halo@temantrip-contoh.id · +62 21 5000 1234 (contoh kontak agen).</p></div>
+<div class="mt-10 space-y-3"><details id="policyTerms" class="bg-surface border border-line rounded-lg p-5"><summary class="font-medium cursor-pointer">Syarat & kebijakan pembatalan</summary><p class="text-sm text-ink-muted mt-3 leading-relaxed">Semua produk, fasilitas, dan harga pada halaman ini adalah contoh konten agen. Prototipe tidak mengunci kamar, kuota, maupun izin. Untuk pemesanan nyata, minta rincian inklusi, biaya, dan batas pembatalan tertulis dari agen sebelum menyetujui transaksi.</p></details><details id="policyPrivacy" class="bg-surface border border-line rounded-lg p-5"><summary class="font-medium cursor-pointer">Privasi & data prototipe</summary><p class="text-sm text-ink-muted mt-3 leading-relaxed">Formulir demo diproses di halaman ini saja dan tidak dikirim ke server. Gunakan data contoh, bukan data pribadi atau kartu pembayaran. Rencana tidak disimpan setelah halaman dimuat ulang.</p></details><p class="text-sm text-ink-muted pt-4">Butuh bantuan? halo@temantrip-contoh.id · +62 21 5000 1234 (contoh kontak agen).</p></div>
       </div>
     </section>
   
@@ -322,9 +322,9 @@
 
   <!-- ============ FOOTER ============ -->
   <footer class="site-footer"><div class="max-w-container mx-auto px-4 sm:px-6">
-      <div class="footer-grid"><div><img src="./assets/logo-mark.png" alt="" width="40" height="40"><h2 class="font-display text-2xl font-bold mt-3">TemanTrip</h2><p class="text-sm mt-3">Liburan keluarga yang tertata, dari balita sampai kakek-nenek.</p><p class="text-xs mt-3">halo@temantrip-contoh.id<br>+62 21 5000 1234 · Contoh kontak agen</p></div>
-      <div><h3 class="font-bold mb-3">Rencanakan perjalanan</h3><a href="#searchSection">Cari vila & tur</a><br><a href="#whyUs">Tentang pendekatan kami</a><br><a href="#faq">Kontak & pertanyaan</a></div>
-      <div><h3 class="font-bold mb-3">Sebelum memesan</h3><a href="#policyTerms">Syarat & pembatalan</a><br><a href="#policyPrivacy">Privasi</a><p class="text-xs mt-3">Prototipe lokal. Tidak menerima pembayaran atau menerbitkan pemesanan nyata.</p></div></div>
+      <div class="footer-grid"><div><img src="./assets/logo-mark.png" alt="" width="40" height="40"><h2 class="font-display text-2xl font-medium mt-3">TemanTrip</h2><p class="text-sm mt-3">Liburan keluarga yang tertata, dari balita sampai kakek-nenek.</p><p class="text-xs mt-3">halo@temantrip-contoh.id<br>+62 21 5000 1234 · Contoh kontak agen</p></div>
+      <div><h3 class="font-medium mb-3">Rencanakan perjalanan</h3><a href="#searchSection">Cari vila & tur</a><br><a href="#whyUs">Tentang pendekatan kami</a><br><a href="#faq">Kontak & pertanyaan</a></div>
+      <div><h3 class="font-medium mb-3">Sebelum memesan</h3><a href="#policyTerms">Syarat & pembatalan</a><br><a href="#policyPrivacy">Privasi</a><p class="text-xs mt-3">Prototipe lokal. Tidak menerima pembayaran atau menerbitkan pemesanan nyata.</p></div></div>
       <div class="footer-base"><span>© <span id="year"></span> TemanTrip · Contoh konten agen</span><a href="guidelines.html">Panduan merek</a><span>Didukung sistem pemesanan Ortasys</span></div>
     </div></footer>
 
@@ -333,7 +333,7 @@
   <aside id="tripDrawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-[420px] bg-surface shadow-elevated translate-x-full transition-transform duration-300 flex flex-col border-l border-line" role="dialog" aria-modal="true" aria-labelledby="tripTitle" aria-hidden="true">
     <div class="bg-primary text-white px-6 h-20 flex items-center justify-between border-b border-primary-hover">
       <div>
-        <h2 id="tripTitle" class="font-heading text-2xl font-bold">Rencana Liburan Keluarga</h2>
+        <h2 id="tripTitle" class="font-heading text-2xl font-medium">Rencana Liburan Keluarga</h2>
         <p class="text-xs text-tertiary">Build Your Trip — Paket Rombongan</p>
       </div>
       <button type="button" data-close-trip class="w-8 h-8 flex items-center justify-center text-white/70 hover:text-white" aria-label="Tutup rencana liburan">
@@ -347,22 +347,22 @@
       <div class="space-y-1.5 text-[12px] font-mono text-ink-muted">
         <div class="flex justify-between">
           <span>Subtotal Rombongan:</span>
-          <span id="tripSubtotal" class="font-bold text-ink">Rp 0</span>
+          <span id="tripSubtotal" class="font-medium text-ink">Rp 0</span>
         </div>
-        <div class="flex justify-between text-[11px]">
+        <div class="flex justify-between text-xs">
           <span>Pajak &amp; Sarapan Prasmanan:</span>
           <span class="text-success font-semibold">Termasuk (Harga contoh)</span>
         </div>
         <div class="flex items-baseline justify-between pt-2 border-t border-line/60 text-[14px]">
-          <span class="font-bold text-ink font-heading text-base">Total contoh:</span>
-          <span id="tripTotal" class="text-2xl font-extrabold text-primary">Rp 0</span>
+          <span class="font-medium text-ink font-heading text-base">Total contoh:</span>
+          <span id="tripTotal" class="text-2xl font-medium text-primary">Rp 0</span>
         </div>
       </div>
 
-      <button id="payBtn" type="button" class="mt-4 w-full py-3.5 bg-secondary hover:bg-[#244735] text-white rounded-pill font-heading text-base font-bold transition shadow-soft disabled:opacity-40">
+      <button id="payBtn" type="button" class="mt-4 w-full py-3.5 bg-secondary hover:bg-[#244735] text-white rounded-pill font-heading text-base font-medium transition shadow-soft disabled:opacity-40">
         Lanjut ke simulasi pemesanan
       </button>
-      <p id="payNote" class="mt-2 text-[11px] text-center text-ink-muted" aria-live="polite">Simulasi lokal, tanpa transaksi atau data kartu.</p>
+      <p id="payNote" class="mt-2 text-xs text-center text-ink-muted" aria-live="polite">Simulasi lokal, tanpa transaksi atau data kartu.</p>
     </div>
   </aside>
 
@@ -392,27 +392,27 @@
         <button type="button" data-close-modal class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface/90 flex items-center justify-center text-ink hover:bg-surface transition shadow-xs" aria-label="Tutup detail">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
         </button>
-        <span id="modalBadge" class="absolute bottom-3 left-3 px-3 py-1 rounded-pill bg-primary text-white text-[11px] font-heading font-bold shadow-xs"></span>
+        <span id="modalBadge" class="absolute bottom-3 left-3 px-3 py-1 rounded-pill bg-primary text-white text-xs font-heading font-medium shadow-xs"></span>
       </div>
       <div class="p-6 overflow-y-auto flex-1 flex flex-col gap-3">
-        <span id="modalArea" class="text-[11px] font-bold uppercase tracking-wider text-secondary font-heading"></span>
-        <h3 id="modalTitle" class="font-heading text-2xl font-extrabold text-primary leading-tight"></h3>
+        <span id="modalArea" class="text-xs font-medium text-secondary font-heading"></span>
+        <h3 id="modalTitle" class="font-heading text-2xl font-medium text-primary leading-tight"></h3>
         <p id="modalDesc" class="text-[13px] text-ink-muted leading-relaxed font-normal"></p>
         <div class="pt-3 border-t border-line">
-          <h4 class="text-[12px] font-bold uppercase tracking-wider text-ink font-heading mb-2">Fasilitas keluarga (contoh):</h4>
+          <h4 class="text-[12px] font-medium text-ink font-heading mb-2">Fasilitas keluarga (contoh):</h4>
           <div id="modalAmenities" class="flex flex-wrap gap-1.5 text-[12px]"></div>
         </div>
         <div class="pt-3 border-t border-line">
-          <h4 class="text-[12px] font-bold uppercase tracking-wider text-ink font-heading mb-1">Kebijakan Pemesanan &amp; Pembatalan:</h4>
+          <h4 class="text-[12px] font-medium text-ink font-heading mb-1">Kebijakan Pemesanan &amp; Pembatalan:</h4>
           <p id="modalPolicy" class="text-[12px] text-ink-muted"></p>
         </div>
       </div>
       <div class="p-5 border-t border-line bg-canvas flex items-center justify-between gap-4 shrink-0">
         <div>
-          <p class="text-[11px] text-ink-muted font-mono">Harga jual contoh · IDR</p>
-          <p id="modalPrice" class="font-mono text-[20px] font-extrabold text-primary"></p>
+          <p class="text-xs text-ink-muted font-mono">Harga jual contoh · IDR</p>
+          <p id="modalPrice" class="font-mono text-[20px] font-medium text-primary"></p>
         </div>
-        <button id="modalSelectBtn" type="button" class="h-11 px-6 rounded-pill bg-secondary hover:bg-[#244735] text-white font-heading text-sm font-bold transition shadow-xs">
+        <button id="modalSelectBtn" type="button" class="h-11 px-6 rounded-pill bg-secondary hover:bg-[#244735] text-white font-heading text-sm font-medium transition shadow-xs">
           Pilih Paket Ini
         </button>
       </div>
@@ -424,7 +424,7 @@
     <div class="bg-surface rounded-2xl max-w-lg w-full overflow-hidden border border-line shadow-elevated flex flex-col max-h-[92vh]">
       <div class="bg-primary text-white flex items-center justify-between px-6 py-4 border-b border-primary-hover">
         <div>
-          <h3 id="checkoutHeading" class="font-heading text-2xl font-bold">Simulasi pemesanan rombongan</h3>
+          <h3 id="checkoutHeading" class="font-heading text-2xl font-medium">Simulasi pemesanan rombongan</h3>
           <p class="text-xs text-tertiary">Simulasi pembayaran · Tidak terhubung ke penyedia</p>
         </div>
         <button type="button" data-close-checkout class="w-8 h-8 flex items-center justify-center text-white/70 hover:text-white" aria-label="Tutup checkout">
@@ -433,28 +433,28 @@
       </div>
 
       
-      <div class="px-6 py-3 bg-surface-muted/60 border-b border-line flex items-center justify-between text-[11px] font-bold">
-        <span class="inline-flex items-center gap-1.5 text-primary"><span class="w-5 h-5 rounded-full bg-primary text-white flex items-center justify-center text-[10px]">1</span> Data Tamu</span>
+      <div class="px-6 py-3 bg-surface-muted/60 border-b border-line flex items-center justify-between text-xs font-medium">
+        <span class="inline-flex items-center gap-1.5 text-primary"><span class="w-5 h-5 rounded-full bg-primary text-white flex items-center justify-center text-xs">1</span> Data Tamu</span>
         <span class="text-ink-muted">→</span>
-        <span class="inline-flex items-center gap-1.5 text-primary"><span class="w-5 h-5 rounded-full bg-primary text-white flex items-center justify-center text-[10px]">2</span> Simulasi pembayaran</span>
+        <span class="inline-flex items-center gap-1.5 text-primary"><span class="w-5 h-5 rounded-full bg-primary text-white flex items-center justify-center text-xs">2</span> Simulasi pembayaran</span>
         <span class="text-ink-muted">→</span>
-        <span class="inline-flex items-center gap-1.5 text-ink-muted"><span class="w-5 h-5 rounded-full border border-line flex items-center justify-center text-[10px]">3</span> Ringkasan contoh</span>
+        <span class="inline-flex items-center gap-1.5 text-ink-muted"><span class="w-5 h-5 rounded-full border border-line flex items-center justify-center text-xs">3</span> Ringkasan contoh</span>
       </div>
       <div id="checkoutFormContent" class="p-6 overflow-y-auto flex-1 flex flex-col gap-4">
         <div class="p-4 rounded-xl bg-canvas border border-line text-[13px]">
-          <div class="flex justify-between font-bold text-ink font-heading text-sm">
+          <div class="flex justify-between font-medium text-ink font-heading text-sm">
             <span>Ringkasan Item Liburan:</span>
             <span id="coItemCount" class="font-mono">0 Item</span>
           </div>
           <div id="coItemList" class="mt-2 space-y-1 text-[12px] text-ink-muted"></div>
-          <div class="mt-3 pt-2 border-t border-line/60 flex justify-between font-mono font-bold text-ink text-[14px]">
+          <div class="mt-3 pt-2 border-t border-line/60 flex justify-between font-mono font-medium text-ink text-[14px]">
             <span>Total contoh:</span>
-            <span id="coTotal" class="text-primary font-extrabold text-base">Rp 0</span>
+            <span id="coTotal" class="text-primary font-medium text-base">Rp 0</span>
           </div>
         </div>
 
         <form id="coForm" class="flex flex-col gap-3">
-          <h4 class="text-[12px] font-bold uppercase tracking-wider text-ink font-heading">Data Penanggung Jawab Rombongan</h4>
+          <h4 class="text-[12px] font-medium text-ink font-heading">Data Penanggung Jawab Rombongan</h4>
           <label class="flex flex-col gap-1 text-[12px] font-semibold text-ink">
             Nama pemesan (gunakan data contoh)
             <input id="coName" type="text" required placeholder="Contoh: Hendra Gunawan" class="h-10 px-3 rounded-xl bg-white border border-line text-[13px] focus:border-secondary focus:outline-none">
@@ -470,25 +470,25 @@
             </label>
           </div>
 
-          <h4 class="text-[12px] font-bold uppercase tracking-wider text-ink font-heading mt-2">Simulasi metode pembayaran</h4>
+          <h4 class="text-[12px] font-medium text-ink font-heading mt-2">Simulasi metode pembayaran</h4>
           <div class="space-y-2 text-[12px]">
             <label class="flex items-center gap-3 p-3 rounded-xl bg-white border border-line cursor-pointer hover:border-secondary">
               <input type="radio" name="payMethod" value="qris" checked class="accent-secondary">
               <div class="flex-1">
-                <span class="font-bold text-ink block font-heading text-sm">QRIS SNAP BI (Semua Bank &amp; E-Wallet)</span>
-                <span class="text-[11px] text-ink-muted block">BCA, Mandiri, BRI, BNI, GoPay, OVO, ShopeePay</span>
+                <span class="font-medium text-ink block font-heading text-sm">QRIS SNAP BI (Semua Bank &amp; E-Wallet)</span>
+                <span class="text-xs text-ink-muted block">BCA, Mandiri, BRI, BNI, GoPay, OVO, ShopeePay</span>
               </div>
             </label>
             <label class="flex items-center gap-3 p-3 rounded-xl bg-white border border-line cursor-pointer hover:border-secondary">
               <input type="radio" name="payMethod" value="va" class="accent-secondary">
               <div class="flex-1">
-                <span class="font-bold text-ink block font-heading text-sm">DOKU Virtual Account Multi-Bank</span>
-                <span class="text-[11px] text-ink-muted block">Contoh alur virtual account, bukan nomor pembayaran aktif</span>
+                <span class="font-medium text-ink block font-heading text-sm">DOKU Virtual Account Multi-Bank</span>
+                <span class="text-xs text-ink-muted block">Contoh alur virtual account, bukan nomor pembayaran aktif</span>
               </div>
             </label>
           </div>
 
-          <button type="submit" id="coSubmitBtn" class="mt-3 w-full py-3.5 bg-secondary hover:bg-[#244735] text-white rounded-pill font-heading text-base font-bold transition shadow-soft flex items-center justify-center gap-2">
+          <button type="submit" id="coSubmitBtn" class="mt-3 w-full py-3.5 bg-secondary hover:bg-[#244735] text-white rounded-pill font-heading text-base font-medium transition shadow-soft flex items-center justify-center gap-2">
             <span>Selesaikan simulasi · tanpa pembayaran</span>
           </button>
         </form>
@@ -500,26 +500,26 @@
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>
         </div>
         <div>
-          <span class="text-[11px] font-bold uppercase tracking-wider text-success font-heading">Simulasi selesai · Tidak ada pembayaran</span>
-          <h4 class="font-heading text-3xl font-extrabold text-primary mt-1">Ringkasan simulasi siap</h4>
+          <span class="text-xs font-medium text-success font-heading">Simulasi selesai · Tidak ada pembayaran</span>
+          <h4 class="font-heading text-3xl font-medium text-primary mt-1">Ringkasan simulasi siap</h4>
           <p class="text-[13px] text-ink-muted mt-1">Tidak ada kamar yang dipesan. Hubungi agen untuk memeriksa kamar dan kebutuhan keluarga.</p>
         </div>
         <div class="w-full p-4 rounded-xl bg-canvas border border-line text-left text-[12px] space-y-1.5 font-mono">
           <div class="flex justify-between">
             <span class="text-ink-muted">Referensi simulasi:</span>
-            <span id="successRef" class="font-bold text-ink">TEMAN-2026-0001</span>
+            <span id="successRef" class="font-medium text-ink">TEMAN-2026-0001</span>
           </div>
           <div class="flex justify-between">
             <span class="text-ink-muted">Nama Pemesan:</span>
-            <span id="successGuest" class="font-bold text-ink">-</span>
+            <span id="successGuest" class="font-medium text-ink">-</span>
           </div>
           <div class="flex justify-between">
             <span class="text-ink-muted">Total contoh:</span>
-            <span id="successAmount" class="font-bold text-primary font-bold">Rp 0</span>
+            <span id="successAmount" class="font-medium text-primary font-medium">Rp 0</span>
           </div>
         </div>
         <div class="w-full flex flex-col gap-2 pt-2">
-          <button type="button" id="btnDownloadVoucher" class="w-full py-3 rounded-pill bg-primary hover:bg-primary-hover text-white font-heading text-sm font-bold transition">
+          <button type="button" id="btnDownloadVoucher" class="w-full py-3 rounded-pill bg-primary hover:bg-primary-hover text-white font-heading text-sm font-medium transition">
             Unduh ringkasan simulasi (.txt)
           </button>
           <button type="button" data-finish-checkout class="w-full py-2.5 rounded-pill bg-surface-muted hover:bg-line text-ink font-heading text-sm font-semibold transition">
@@ -530,7 +530,7 @@
     </div>
   </div>
 
-  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-primary text-white rounded-pill px-6 py-3 text-[13px] font-bold shadow-elevated" role="status" aria-live="polite"></div>
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-primary text-white rounded-pill px-6 py-3 text-[13px] font-medium shadow-elevated" role="status" aria-live="polite"></div>
 
   <script>
   (() => {
@@ -672,7 +672,7 @@
       $$('.mode-tab').forEach(t => {
         const on = t.dataset.mode === state.mode;
         t.setAttribute('aria-selected', on);
-        t.className = `mode-tab h-9 px-5 rounded-pill font-heading text-sm font-bold transition ${on ? 'bg-primary text-white' : 'text-ink-muted hover:text-ink'}`;
+        t.className = `mode-tab h-9 px-5 rounded-pill font-heading text-sm font-medium transition ${on ? 'bg-primary text-white' : 'text-ink-muted hover:text-ink'}`;
       });
       const hotels = state.mode === 'hotels';
       $$('[data-hotel-only]').forEach(n => n.classList.remove('hidden'));
@@ -698,9 +698,9 @@
 
       if (!list.length) {
         el.results.innerHTML = `
-          <div class="col-span-full py-12 text-center text-ink-muted bg-surface rounded-3xl border border-line">
-            <p class="font-heading text-2xl font-bold text-primary">Tidak ada contoh liburan yang cocok. Ubah tujuan atau reset filter.</p>
-            <button type="button" data-reset-filter class="mt-3 px-5 py-2.5 rounded-pill bg-secondary text-white font-heading text-sm font-bold">Tampilkan Semua Pilihan</button>
+          <div class="col-span-full py-12 text-center text-ink-muted bg-surface rounded-2xl border border-line">
+            <p class="font-heading text-2xl font-medium text-primary">Tidak ada contoh liburan yang cocok. Ubah tujuan atau reset filter.</p>
+            <button type="button" data-reset-filter class="mt-3 px-5 py-2.5 rounded-pill bg-secondary text-white font-heading text-sm font-medium">Tampilkan Semua Pilihan</button>
           </div>`;
         return;
       }
@@ -712,32 +712,32 @@
         const perPersonEst = Math.round(total / totalPeople);
         const sub = isHotels ? `${idr.format(roomRate(it))} / malam / unit` : `${idr.format(it.perPerson)} / peserta`;
         const priceHTML = state.checking
-          ? `<div class="h-10 w-36 bg-surface-muted animate-pulse rounded-xl"></div>`
+          ? `<div class="h-10 w-36 bg-surface-muted rounded-xl"></div>`
           : state.priced
             ? `<div>
-                <p class="tnum font-mono text-[22px] font-extrabold text-primary">${idr.format(total)}</p>
-                <p class="text-[11px] text-ink-muted">${sub}</p><p class="cost-sharing">Estimasi patungan ${idr.format(perPersonEst)} / orang</p>
+                <p class="tnum font-mono text-[22px] font-medium text-primary">${idr.format(total)}</p>
+                <p class="text-xs text-ink-muted">${sub}</p><p class="cost-sharing">Estimasi patungan ${idr.format(perPersonEst)} / orang</p>
               </div>`
             : `<div>
-                <p class="text-[11px] text-ink-muted">Harga contoh / mulai</p>
-                <p class="text-xl font-bold text-primary">${idr.format(isHotels ? it.nightly : it.perPerson)}</p><p class="text-[11px] text-ink-muted">${isHotels ? "per kamar / malam" : "per orang"}</p>
+                <p class="text-xs text-ink-muted">Harga contoh / mulai</p>
+                <p class="text-xl font-medium text-primary">${idr.format(isHotels ? it.nightly : it.perPerson)}</p><p class="text-xs text-ink-muted">${isHotels ? "per kamar / malam" : "per orang"}</p>
               </div>`;
 
         return `
-        <article class="bg-surface rounded-3xl border-2 border-line hover:border-secondary/60 overflow-hidden shadow-soft flex flex-col justify-between transition duration-200 group">
+        <article class="bg-surface rounded-2xl border-2 border-line hover:border-secondary/60 overflow-hidden shadow-soft flex flex-col justify-between transition duration-200 group">
           <div>
             <!-- Top Image & Family Badges -->
             <div class="relative aspect-[16/9] bg-surface-muted overflow-hidden">
-              <img src="${it.img}" alt="${it.alt}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+              <img src="${it.img}" alt="${it.alt}" class="w-full h-full object-cover transition duration-500">
               <div class="absolute top-3.5 left-3.5 flex flex-wrap gap-1.5">
-                <span class="bg-primary text-white text-xs font-heading font-bold px-3.5 py-1 rounded-pill shadow-xs">
+                <span class="bg-primary text-white text-xs font-heading font-medium px-3.5 py-1 rounded-pill shadow-xs">
                   ${isHotels ? 'Contoh vila keluarga' : 'Contoh tur rombongan'}
                 </span>
-                <span class="bg-surface/95 text-ink text-xs font-heading font-bold px-3 py-1 rounded-pill shadow-xs">
+                <span class="bg-surface/95 text-ink text-xs font-heading font-medium px-3 py-1 rounded-pill shadow-xs">
                   ${it.filter === 'connecting' ? 'Connecting Door' : it.filter === 'beach' ? 'Kids Waterpark / Pantai' : 'Ramah Lansia & Stroller'}
                 </span>
               </div>
-              <span class="absolute bottom-3 right-3 bg-secondary text-white text-[11px] font-bold px-3 py-1 rounded-pill font-mono shadow-xs">
+              <span class="absolute bottom-3 right-3 bg-secondary text-white text-xs font-medium px-3 py-1 rounded-pill font-mono shadow-xs">
                 Contoh konten agen
               </span>
             </div>
@@ -745,12 +745,12 @@
             <!-- Card Body & Family Comfort Matrix -->
             <div class="p-6 sm:p-7">
               <div class="flex items-center justify-between">
-                <span class="text-[11px] font-bold uppercase tracking-wider text-secondary font-heading">${it.area}</span>
-                <button type="button" data-detail="${it.id}" class="text-[12px] font-bold text-primary hover:text-secondary underline font-heading">
+                <span class="text-xs font-medium text-secondary font-heading">${it.area}</span>
+                <button type="button" data-detail="${it.id}" class="text-[12px] font-medium text-primary hover:text-secondary underline font-heading">
                   Lihat Rincian &amp; Foto →
                 </button>
               </div>
-              <h3 class="font-heading text-2xl font-extrabold text-ink leading-snug mt-1">${it.name}</h3>
+              <h3 class="font-heading text-2xl font-medium text-ink leading-snug mt-1">${it.name}</h3>
               <p class="text-[13px] text-ink-muted mt-1.5 leading-relaxed line-clamp-2">${it.desc}</p>
 
               <div class="comfort-matrix"><h4>Matriks kenyamanan keluarga <small>contoh data properti</small></h4><dl><div><dt>Kamar / durasi</dt><dd>${isHotels ? it.room : it.duration}</dd></div><div><dt>Makan & layanan</dt><dd>${isHotels ? it.meal : 'Contoh makan & pendamping'}</dd></div><div><dt>Anak & orang tua</dt><dd>${(it.amenities || []).slice(0,2).join(' · ')}</dd></div></dl></div>
@@ -759,7 +759,7 @@
 
           <div class="px-6 sm:px-7 py-4 bg-canvas/70 border-t border-line flex items-center justify-between gap-4">
             ${priceHTML}
-            <button type="button" data-select="${it.id}" class="h-11 px-6 rounded-pill ${state.priced ? 'bg-secondary hover:bg-[#244735] text-white' : 'bg-primary hover:bg-primary-hover text-white'} font-heading text-xs font-extrabold transition shadow-xs shrink-0">
+            <button type="button" data-select="${it.id}" class="h-11 px-6 rounded-pill ${state.priced ? 'bg-secondary hover:bg-[#244735] text-white' : 'bg-primary hover:bg-primary-hover text-white'} font-heading text-xs font-medium transition shadow-xs shrink-0">
               ${state.priced ? '+ Masukkan Rencana' : 'Pilih liburan'}
             </button>
           </div>
@@ -806,7 +806,7 @@
         state.filter = btn.dataset.filter;
         $$('.filter-btn').forEach(b => {
           const active = b === btn;
-          b.className = `filter-btn h-9 px-4 rounded-pill text-[13px] font-bold transition ${active ? 'bg-primary text-white shadow-xs' : 'bg-surface border border-line text-ink-muted hover:text-ink'}`;
+          b.className = `filter-btn h-9 px-4 rounded-pill text-[13px] font-medium transition ${active ? 'bg-primary text-white shadow-xs' : 'bg-surface border border-line text-ink-muted hover:text-ink'}`;
         });
         renderResults();
       });
@@ -842,7 +842,7 @@
       const rm = e.target.closest('[data-remove]'); if (rm) { state.trip.splice(Number(rm.dataset.remove), 1); renderTrip(); }
       const rst = e.target.closest('[data-reset-filter]'); if (rst) {
         state.filter = 'all'; el.dest.value = '';
-        $$('.filter-btn').forEach((b, i) => b.className = `filter-btn h-9 px-4 rounded-pill text-[13px] font-bold transition ${i === 0 ? 'bg-primary text-white shadow-xs' : 'bg-surface border border-line text-ink-muted hover:text-ink'}`);
+        $$('.filter-btn').forEach((b, i) => b.className = `filter-btn h-9 px-4 rounded-pill text-[13px] font-medium transition ${i === 0 ? 'bg-primary text-white shadow-xs' : 'bg-surface border border-line text-ink-muted hover:text-ink'}`);
         renderResults();
       }
     });
@@ -883,12 +883,12 @@
         <div class="p-3.5 rounded-xl bg-canvas border border-line flex flex-col gap-1">
           <div class="flex items-start justify-between gap-2">
             <div>
-              <p class="font-heading font-bold text-primary text-[15px] leading-snug">${t.name}</p>
-              <p class="text-[11px] text-ink-muted">${t.area} · ${t.detail}</p>
+              <p class="font-heading font-medium text-primary text-[15px] leading-snug">${t.name}</p>
+              <p class="text-xs text-ink-muted">${t.area} · ${t.detail}</p>
             </div>
-            <button type="button" data-remove="${i}" class="text-[11px] font-bold text-danger hover:underline">Hapus</button>
+            <button type="button" data-remove="${i}" class="text-xs font-medium text-danger hover:underline">Hapus</button>
           </div>
-          <p class="tnum font-mono text-[14px] font-bold text-primary mt-1">${idr.format(t.total)}</p>
+          <p class="tnum font-mono text-[14px] font-medium text-primary mt-1">${idr.format(t.total)}</p>
         </div>`).join('')
         : `<p class="py-12 text-center text-[13px] text-ink-muted font-medium">Rencana liburan keluarga Anda masih kosong.<br>Lihat harga contoh dan pilih vila atau tur.</p>`;
       
@@ -944,7 +944,7 @@
       $('#modalArea').textContent = it.area;
       $('#modalTitle').textContent = it.name;
       $('#modalDesc').textContent = it.desc;
-      $('#modalAmenities').innerHTML = (it.amenities || []).map(a => `<span class="px-2.5 py-1 rounded-pill bg-surface-muted text-ink font-semibold text-[11px]">${a}</span>`).join('');
+      $('#modalAmenities').innerHTML = (it.amenities || []).map(a => `<span class="px-2.5 py-1 rounded-pill bg-surface-muted text-ink font-semibold text-xs">${a}</span>`).join('');
       $('#modalPolicy').textContent = it.policy;
 
       const total = isHotel ? stayTotal(it) : actTotal(it);
@@ -967,7 +967,7 @@
       if (!state.trip.length) return;
       closeTrip();
       $('#coItemCount').textContent = `${state.trip.length} Paket Terpilih`;
-      $('#coItemList').innerHTML = state.trip.map(t => `<div class="flex justify-between font-heading text-sm"><span>• ${t.name}</span><span class="font-mono font-bold">${idr.format(t.total)}</span></div>`).join('');
+      $('#coItemList').innerHTML = state.trip.map(t => `<div class="flex justify-between font-heading text-sm"><span>• ${t.name}</span><span class="font-mono font-medium">${idr.format(t.total)}</span></div>`).join('');
       const totalVal = state.trip.reduce((s, t) => s + t.total, 0);
       $('#coTotal').textContent = idr.format(totalVal);
       $('#checkoutFormContent').classList.remove('hidden');
@@ -1085,7 +1085,7 @@
       const signature = `${roomCount}:${count}`;
       if (box.dataset.signature === signature) return;
       box.dataset.signature = signature;
-      box.innerHTML = count ? '<p class="font-bold text-xs">Usia saat check-in · wajib untuk setiap anak, 0–17 tahun</p>' + Array.from({length: roomCount}, (_, room) => `<div class="space-y-2"><p class="text-xs font-bold">Kamar / unit ${room + 1}</p>${Array.from({length: count}, (_, child) => {
+      box.innerHTML = count ? '<p class="font-medium text-xs">Usia saat check-in · wajib untuk setiap anak, 0–17 tahun</p>' + Array.from({length: roomCount}, (_, room) => `<div class="space-y-2"><p class="text-xs font-medium">Kamar / unit ${room + 1}</p>${Array.from({length: count}, (_, child) => {
         const key = `${room}-${child}`;
         return `<label>Usia anak ${child + 1}<select data-child-age="${key}" required aria-label="Usia anak ${child + 1}, kamar ${room + 1}"><option value="">Pilih usia</option>${Array.from({length:18}, (_, age) => `<option value="${age}" ${ageValues.get(key) === String(age) ? 'selected' : ''}>${age} tahun</option>`).join('')}</select></label>`;
       }).join('')}</div>`).join('') : '';
